@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
  * Two label styles used on the page:
  *
  * 1) <Eyebrow> — the sand "/ ABOUT US" kicker above headings.
- *    TASA 13px / 15px, ls 0.52px, uppercase, color #B38A4A (rgb 230,189,151), wrapper opacity .8
+ *    TASA 13px / 15px, ls 0.52px, uppercase, color #B59A73 (rgb 230,189,151), wrapper opacity .8
  *    (desktop & mobile identical)
  *
  * 2) <SectionRule> — full-width label row with a 1px top hairline, e.g. "EVERY MOVE MATTERS",

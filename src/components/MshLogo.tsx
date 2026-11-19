@@ -1,31 +1,53 @@
 import { cn } from "@/lib/utils";
 
 /**
- * Interim word mark for MSH Sachwerte (final logo/brandbook still pending — briefing "offene Entscheidung 01").
- * "MSH" in Source Serif + gold hairline divider + letter-spaced "SACHWERTE" in Manrope.
- * Color follows `currentColor`; the divider is always gold (#B38A4A).
+ * Official MSH Sachwerte logo (champagne/bronze master, "ohne Rahmen") — paths taken 1:1 from
+ * MSH-Sachwerte-champagne-bronze-light.svg / -dark.svg (Illustrator export, viewBox 0 0 727.7 206).
+ * "MSH" is always champagne #B59A73; "SACHWERTE" follows currentColor
+ * (white on dark navs/footer, navy on the cream sticky nav / mobile menu).
+ *
+ * Sizes: "md" = navbar (34px phone, 40px from 810px), "lg" = footer (64px phone, 80px from 810px).
+ * Below ~36px the thin SACHWERTE strokes lose legibility on 1x screens — keep it at or above that size.
  */
+const MSH_PATHS = [
+  "M139,116.3V0h17.2l60.3,62L280.3,0h12.1v96.5c0,4.6,2.9,6.9,8.6,6.9h106.8c6.9,0,10.3-3.4,10.3-9.5s-3.4-7.8-10.3-10.3l-89.6-34.5c-11.2-4.3-16.4-12.9-16.4-24.1S312.1,0,327.6,0h102.5v12.9h-101.6c-7.8,0-12.1,4.3-12.1,12.1s3.4,9.5,9.5,12.1l91.3,36.2c10.3,4.3,15.5,10.3,15.5,20.7s-8.6,22.4-25,22.4h-107.6c-15.5,0-23.3-6-23.3-19V23.3l-60.3,59.4-60.3-59.4v93.1h-17.2Z",
+  "M442.2,0h16.4v47.4h112V0h18.1v116.3h-18.1v-55.1h-112v55.1h-16.4V0Z"
+];
+
+const SACHWERTE_PATHS = [
+  "M24.1,206c-4.7,0-9.2-.7-13.3-2.2-4.1-1.5-7.7-3.6-10.8-6.3l3-1.9c2.8,2.5,6,4.4,9.6,5.7,3.6,1.3,7.4,2,11.5,2s6.4-.4,9.1-1.3,4.7-2.1,6.3-3.7c1.5-1.5,2.3-3.3,2.3-5.2s-1.2-4.6-3.5-5.9-6.3-2.4-11.8-3.1l-7.2-.9c-5.9-.7-10.3-2-13-3.7-2.8-1.8-4.1-4.2-4.1-7.3s.8-4.4,2.5-6.2c1.7-1.8,4-3.2,7-4.2,3-1,6.4-1.5,10.2-1.5s7.8.5,11.7,1.5,7.6,2.5,11.1,4.4l-2.4,2.4c-6.7-3.7-13.5-5.6-20.4-5.6s-5.8.4-8.1,1.1-4.2,1.8-5.6,3.2-2,3-2,4.7,1,4.1,3.1,5.4c2.1,1.3,5.6,2.2,10.5,2.8l7.2.9c6.7.8,11.5,2.1,14.5,4,2.9,1.9,4.4,4.6,4.4,8.1s-.9,4.6-2.8,6.6c-1.9,1.9-4.4,3.4-7.7,4.5-3.2,1.1-7,1.7-11.1,1.7Z",
+  "M79.9,205.3l24.7-44.5h4.8l24.6,44.5h-4.2l-8.2-15.1h-29.4l-8.3,15.1h-4.1ZM93.7,187.7h26.5l-13.2-24.1-13.3,24.1Z",
+  "M197.1,206c-4.3,0-8.3-.6-12-1.8-3.7-1.2-6.9-2.8-9.7-4.9-2.7-2.1-4.9-4.5-6.4-7.3-1.6-2.8-2.3-5.7-2.3-8.9s.8-6.2,2.3-8.9c1.6-2.8,3.7-5.2,6.4-7.3,2.7-2.1,6-3.7,9.7-4.9,3.7-1.2,7.7-1.8,12-1.8s5.8.3,8.5.8c2.7.5,5.3,1.3,7.7,2.3s4.6,2.3,6.6,3.8l-2.5,2.2c-2.4-2-5.5-3.5-9.1-4.7s-7.4-1.7-11.2-1.7-7.3.5-10.5,1.6c-3.2,1-6,2.5-8.4,4.3s-4.3,4-5.6,6.4c-1.3,2.4-2,5.1-2,7.9s.7,5.5,2,7.9c1.3,2.4,3.2,4.6,5.6,6.4s5.2,3.3,8.4,4.3c3.2,1,6.7,1.6,10.5,1.6s7.6-.6,11.2-1.7,6.7-2.7,9.1-4.6l2.5,2.2c-2,1.5-4.2,2.8-6.6,3.8s-5,1.8-7.7,2.3c-2.7.5-5.6.8-8.5.8Z",
+  "M257.8,205.3v-44.5h3.9v20.7h37.8v-20.7h3.9v44.5h-3.9v-21h-37.8v21h-3.9Z",
+  "M360.1,205.3l-15.8-44.5h3.9l13.9,39.6,15.6-39.6h3.9l15.3,39.8,14-39.8h3.7l-15.8,44.5h-3.7l-15.5-40.2-15.8,40.2h-3.7Z",
+  "M455.7,205.3v-44.5h41v2.7h-37.1v17.9h24.2v2.7h-24.2v18.4h37.4v2.7h-41.3Z",
+  "M532.9,205.3v-44.5h23.9c4,0,7.4.5,10.2,1.6s4.9,2.5,6.4,4.4,2.2,3.9,2.2,6.3-1.1,5.4-3.3,7.6-5.4,3.6-9.6,4.3l13.1,20.3h-4.2l-12.8-19.8h-21.9v19.8h-3.9ZM536.8,182.8h19.7c4.9,0,8.6-.9,11.1-2.8,2.6-1.8,3.9-4.1,3.9-6.8s-1.3-5-3.9-6.9c-2.6-1.8-6.3-2.7-11.1-2.7h-19.7v19.2Z",
+  "M625.7,205.3v-41.7h-22v-2.7h47.9v2.7h-22v41.7h-3.9Z",
+  "M686.4,205.3v-44.5h41v2.7h-37.1v17.9h24.2v2.7h-24.2v18.4h37.4v2.7h-41.3Z"
+];
+
 export function MshLogo({ className, size = "md" }: { className?: string; size?: "md" | "lg" }) {
-  const lg = size === "lg";
   return (
-    <span className={cn("inline-flex items-center", lg ? "gap-[14px]" : "gap-[10px]", className)}>
-      <span
-        className={cn(
-          "font-serif font-medium tracking-[0.02em]",
-          lg ? "text-[40px] leading-[40px]" : "text-[25px] leading-[23px]",
-        )}
-      >
-        MSH
-      </span>
-      <span aria-hidden="true" className={cn("w-px bg-sand", lg ? "h-[34px]" : "h-[20px]")} />
-      <span
-        className={cn(
-          "font-sans font-semibold uppercase",
-          lg ? "text-[13px] tracking-[0.32em]" : "text-[10.5px] tracking-[0.28em]",
-        )}
-      >
-        Sachwerte
-      </span>
-    </span>
+    <svg
+      viewBox="0 0 727.7 206"
+      role="img"
+      aria-label="MSH Sachwerte"
+      className={cn(
+        "block w-auto shrink-0",
+        size === "lg" ? "h-[64px] tablet:h-[80px]" : "h-[34px] tablet:h-[40px]",
+        className,
+      )}
+    >
+      <g fill="#B59A73">
+        {MSH_PATHS.map((d) => (
+          <path key={d.slice(0, 16)} d={d} />
+        ))}
+      </g>
+      <g fill="currentColor">
+        {SACHWERTE_PATHS.map((d) => (
+          <path key={d.slice(0, 16)} d={d} />
+        ))}
+      </g>
+    </svg>
   );
 }
