@@ -3,11 +3,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { MapPinIcon } from "@/components/icons";
+import { ArrowRightIcon, MapPinIcon } from "@/components/icons";
 import { cn } from "@/lib/utils";
 
 /**
- * Shared building blocks for the "Featured listings" (section 04) and "New launches" (section 09) blocks.
+ * Shared building blocks for the "Drei Säulen" (section 04) and "Projekte" (section 09) blocks.
  * Values from docs/research/dumps/{desktop,tablet,mobile}-0{4,9}-propreties.txt.
  */
 
@@ -40,7 +40,7 @@ export function SectionHeader({
         <p className="w-full font-sans text-[13px] leading-[17.55px] tracking-[0.26px] text-sand uppercase tablet:text-[15px] tablet:leading-[20.25px] tablet:tracking-[0.3px]">
           {eyebrow}
         </p>
-        <h2 className="w-full font-serif text-[40px] leading-[40px] font-light tracking-[-2.2px] text-white tablet:text-[46px] tablet:leading-[46px] tablet:tracking-[-2.53px] desktop:text-[60px] desktop:leading-[60px] desktop:tracking-[-3.3px]">
+        <h2 className="w-full text-balance font-serif text-[30px] leading-[32px] font-light tracking-[-1.4px] text-white tablet:text-[46px] tablet:leading-[46px] tablet:tracking-[-2.53px] desktop:text-[60px] desktop:leading-[60px] desktop:tracking-[-3.3px]">
           {title}
         </h2>
       </div>
@@ -80,7 +80,7 @@ export function PropertyCard({
 }: PropertyCardProps) {
   return (
     <motion.div initial="rest" animate="rest" whileHover="hover" className={cn("w-full min-w-0 tablet:flex-1", className)}>
-      <Link href={href} className="flex w-full flex-col items-start justify-end gap-[18px]">
+      <Link href={href} className="group flex w-full flex-col items-start justify-end gap-[18px]">
         <div className={cn("relative w-full overflow-hidden", frameClassName)}>
           <motion.div
             className="absolute inset-0"
@@ -98,7 +98,7 @@ export function PropertyCard({
           {/* bottom fade into the section background (visible in reference screenshots) */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0)_72%,#080808_100%)]"
+            className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(11,31,54,0)_72%,#0B1F36_100%)]"
           />
         </div>
         <div className="flex w-full flex-col items-center justify-center px-[12px]">{children}</div>
@@ -117,11 +117,28 @@ export function LocationRow({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** Location + Spectral title stack (6px gap). */
-export function CardHeading({ location, title }: { location: string; title: string }) {
+/** Small gold category label ("Anlageklasse 01") — replaces the location row on the pillar cards. */
+export function CategoryRow({ children }: { children: React.ReactNode }) {
+  return (
+    <p className="font-sans text-[13px] leading-[16.8px] tracking-[0.52px] whitespace-nowrap text-sand uppercase">
+      {children}
+    </p>
+  );
+}
+
+type CardHeadingProps = {
+  title: string;
+  /** location row with map pin (projects) */
+  location?: string;
+  /** gold category label without pin (pillars) — used instead of `location` */
+  category?: string;
+};
+
+/** Location/category + serif title stack (6px gap). */
+export function CardHeading({ location, category, title }: CardHeadingProps) {
   return (
     <div className="flex w-full flex-col items-start gap-[6px]">
-      <LocationRow>{location}</LocationRow>
+      {category ? <CategoryRow>{category}</CategoryRow> : location ? <LocationRow>{location}</LocationRow> : null}
       <h5 className="w-full font-serif text-[25px] leading-[27.5px] font-light tracking-[-1.25px] text-white tablet:text-[28px] tablet:leading-[30.8px] tablet:tracking-[-1.4px]">
         {title}
       </h5>
@@ -149,5 +166,23 @@ export function PriceText({ children, className }: { children: React.ReactNode; 
     >
       {children}
     </p>
+  );
+}
+
+/**
+ * "Mehr erfahren →" text link shown where the price used to be. Rendered as a span because the whole
+ * card is already wrapped in a <Link>; the arrow nudges right on card hover.
+ */
+export function MoreLink({ label = "Mehr erfahren", className }: { label?: string; className?: string }) {
+  return (
+    <span
+      className={cn(
+        "flex items-center gap-[6px] font-sans text-[15px] leading-[18px] whitespace-nowrap text-white tablet:text-[16px] tablet:leading-[19.2px]",
+        className,
+      )}
+    >
+      {label}
+      <ArrowRightIcon className="size-[14px] shrink-0 text-sand transition-transform duration-300 ease-out group-hover:translate-x-[3px]" />
+    </span>
   );
 }

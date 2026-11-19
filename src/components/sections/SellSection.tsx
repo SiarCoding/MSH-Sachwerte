@@ -13,31 +13,31 @@ type Feature = {
 const features: Feature[] = [
   {
     Icon: PresentationIcon,
-    title: "Strategic property positioning",
-    text: "Every home is prepared and presented with intent—ensuring it attracts the right buyers and commands attention in the market.",
+    title: "Wirtschaftlich geprüft",
+    text: "Standort, Objekt, Kaufpreis, Miete und Kosten werden gemeinsam betrachtet – nicht isoliert.",
   },
   {
     Icon: ChartBarIcon,
-    title: "Pricing built on market insight",
-    text: "We analyze local demand, timing, and comparable sales to position your home for maximum sales value and strong offer potential.",
+    title: "Transparent gerechnet",
+    text: "Finanzierung, Liquidität und Cashflow werden nachvollziehbar dargestellt, inklusive Annahmen und Risiken.",
   },
   {
     Icon: ShootingStarIcon,
-    title: "Negotiation focused on results",
-    text: "From first interest to final agreement, every step is handled with clarity and precision to secure the best possible outcome.",
+    title: "Im Netzwerk umgesetzt",
+    text: "Spezialisierte Partner übernehmen Finanzierung, Vermietung und Verwaltung – koordiniert über einen Ansprechpartner.",
   },
 ];
 
 const stats = [
-  { amount: "$1.2B+", label: "Closed sales volume" },
-  { amount: "120+", label: "Homes sold across California" },
-  { amount: "95%", label: "Listings sold above asking" },
+  { amount: "Ahrensfelde", label: "Hauptsitz" },
+  { amount: "Dresden", label: "Büro Dresden" },
+  { amount: "3", label: "Anlageklassen unter einer Dachmarke" },
 ];
 
 const vLine = "bg-[linear-gradient(rgba(255,255,255,0.4)_0%,rgba(255,255,255,0)_100%)]";
 
 /**
- * "Sell with us".
+ * "Investment-Check" (formerly "Sell with us").
  * desktop: section pad 100/16/0; container 1408x896 (pad 120/40/160, gap 80) over sell-bg.jpg (cover, left);
  *   header row (content flex-1 / right 455, gap 80), 3 white cards in a row (gap 20), stats row 940 (cards 286, gap 20, v-lines).
  * tablet: section pad 100/0/0 (image full-bleed), right 311, cards 2-col grid, smaller type.
@@ -53,7 +53,7 @@ export function SellSection() {
           {/* darkening + fade to ink (visible in reference, not captured in the computed-style dump) */}
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,8,8,0.72)_0%,rgba(8,8,8,0.82)_45%,rgba(8,8,8,1)_72%)]"
+            className="absolute inset-0 bg-[linear-gradient(180deg,rgba(11,31,54,0.72)_0%,rgba(11,31,54,0.82)_45%,rgba(11,31,54,1)_72%)]"
           />
         </div>
 
@@ -62,18 +62,18 @@ export function SellSection() {
           <div aria-hidden="true" className={cn("absolute top-0 left-0 z-[1] h-full w-px", vLine)} />
           <div className="flex flex-col justify-center gap-[6px] tablet:flex-1 tablet:pl-9">
             <p className="font-sans text-[13px] leading-[15px] tracking-[0.52px] text-white uppercase opacity-80">
-              sell with us
+              Investment-Check
             </p>
-            <h3 className="max-w-[560px] text-balance font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-white tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
-              Position your home to achieve the best result
+            <h3 className="max-w-[620px] text-balance font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-white tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
+              Finden wir heraus, welche Immobilien&shy;strategie zu Ihrer Situation passt.
             </h3>
           </div>
           <div className="flex shrink-0 flex-col items-start justify-center gap-5 overflow-clip tablet:w-[311px] desktop:w-[455px]">
             <p className="text-balance font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-white tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
-              We combine market insight, strategic positioning, and precise negotiation to ensure your property
-              stands out.
+              Im persönlichen Erstgespräch klären wir Ausgangssituation, Ziele und Finanzierungsrahmen – unverbindlich
+              und ohne pauschale Versprechen.
             </p>
-            <PillButton href="/sell" label="Sell your property" variant="dark" className="w-[275px]" />
+            <PillButton href="/kontakt" label="Investment-Check starten" variant="dark" className="w-[275px]" />
           </div>
         </div>
 
@@ -105,10 +105,10 @@ export function SellSection() {
                 />
               )}
               <div className="flex w-full flex-col items-center justify-center gap-[2px] tablet:w-[286px] tablet:shrink-0">
-                <h3 className="text-center font-serif text-[27px] leading-[28.62px] font-light tracking-[-1.35px] text-white tablet:text-[34px] tablet:leading-[36.04px] tablet:tracking-[-1.7px] desktop:text-[42px] desktop:leading-[44.52px] desktop:tracking-[-2.1px]">
+                <h3 className="text-center font-serif whitespace-nowrap text-[27px] leading-[28.62px] font-light tracking-[-1.35px] text-white tablet:text-[34px] tablet:leading-[36.04px] tablet:tracking-[-1.7px] desktop:text-[42px] desktop:leading-[44.52px] desktop:tracking-[-2.1px]">
                   {s.amount}
                 </h3>
-                <p className="text-center font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-white opacity-75 tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
+                <p className="text-balance text-center font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-white opacity-75 tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
                   {s.label}
                 </p>
               </div>

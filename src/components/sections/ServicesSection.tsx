@@ -7,7 +7,7 @@ import { Eyebrow } from "@/components/Eyebrow";
 import { LongArrowIcon } from "@/components/icons";
 
 /**
- * Services ("/ Our services") — dark section with 3 full-bleed hover rows.
+ * Services ("/ Zusammenarbeit") — dark section with 4 full-bleed hover rows.
  *
  * Extracted (desktop 1440):
  *  - Top: padding 40 40 0, container 1340 with top hairline rgba(255,255,255,.15), padding 120 0 80.
@@ -18,6 +18,13 @@ import { LongArrowIcon } from "@/components/icons";
  *  - Hover: image strip opacity 0 -> 1, inset 15px -> 0 (full bleed), overlay rgba(0,0,0,.7);
  *    arrow slides right 71px. Spring ≈250ms.
  *  - Tablet: no arrow, text 14/18.9, word 106px. Phone: word first, no badge, paragraph 17/22.95 @ .8 opacity.
+ *
+ * MSH adaptation („Vier Schritte“, 4 rows): the German words are much wider than "Buy" — measured
+ * with Source Serif 4 Light, "Begleitung" is ≈584px at 130px. To keep one size for all four words:
+ *  - Desktop: word 112px (≈503px) in a 520px cell, gap 20px. Arrow cell 221px/150px arrow from 1380px,
+ *    100px arrow in a 150px cell at 1200–1379px so the paragraph keeps ≥280px. Slide = 47.33% (71px @150).
+ *  - Tablet: word 80px (≈359px) in a 370px column, row gap 40px. Phone: word stacks above the paragraph.
+ *  - Row heights are min-heights so longer German copy can never spill over the hairline.
  */
 
 type Service = {
@@ -31,24 +38,31 @@ type Service = {
 const SERVICES: Service[] = [
   {
     number: "1",
-    word: "Buy",
-    text: "Access carefully selected homes across California’s most desirable neighborhoods. From private listings to final negotiations, we guide every step with clarity & insight.",
-    href: "/listings",
+    word: "Analyse",
+    text: "Wir analysieren Ihre Ausgangssituation: Einkommen, Liquidität, bestehendes Vermögen und Ihre Ziele.",
+    href: "/kapitalanlageimmobilien",
     image: "/images/service-buy.jpg",
   },
   {
     number: "2",
-    word: "Rent",
-    text: "Discover refined rental opportunities that match your lifestyle and timing. We handle the search, viewings, and agreements with a smooth, well-managed process from start to finish.",
-    href: "/listings",
+    word: "Strategie",
+    text: "Gemeinsam definieren wir Strategie und Finanzierungsrahmen – nachvollziehbar gerechnet und auf Ihre Situation abgestimmt.",
+    href: "/kapitalanlageimmobilien",
     image: "/images/service-rent.jpg",
   },
   {
     number: "3",
-    word: "Sell",
-    text: "Position your home to stand out and achieve the strongest result. From pricing and presentation to negotiation and closing, every detail is handled with precision and intent.",
-    href: "/sell",
+    word: "Auswahl",
+    text: "Wir wählen die passende Immobilie aus Denkmal, Neubau & QNG oder Bestand und prüfen Standort, Objekt und Kaufpreis.",
+    href: "/kapitalanlageimmobilien",
     image: "/images/service-sell.jpg",
+  },
+  {
+    number: "4",
+    word: "Begleitung",
+    text: "Kauf, Vermietung und Verwaltung koordinieren wir mit unserem Partnernetzwerk – Sie behalten einen Ansprechpartner.",
+    href: "/kapitalanlageimmobilien",
+    image: "/images/service-buy.jpg",
   },
 ];
 
@@ -61,7 +75,8 @@ const imageVariants: Variants = {
 
 const arrowVariants: Variants = {
   rest: { x: 0, transition: spring },
-  hover: { x: 71, transition: spring },
+  // 71px at the 150px arrow (original), scales with the smaller 100px arrow at 1200–1379px.
+  hover: { x: "47.33%", transition: spring },
 };
 
 const MotionLink = motion.create(Link);
@@ -73,7 +88,7 @@ function ServiceRow({ service }: { service: Service }) {
       initial="rest"
       animate="rest"
       whileHover="hover"
-      className="relative flex w-full justify-center overflow-clip px-[15px] tablet:h-[198px] tablet:px-10 desktop:h-[250px]"
+      className="relative flex w-full justify-center overflow-clip px-[15px] tablet:min-h-[198px] tablet:px-10 desktop:min-h-[250px]"
     >
       {/* Background image strip */}
       <motion.div variants={imageVariants} className="pointer-events-none absolute z-0">
@@ -81,7 +96,7 @@ function ServiceRow({ service }: { service: Service }) {
         <div className="absolute inset-0 bg-[rgba(0,0,0,0.7)]" />
       </motion.div>
 
-      <div className="relative z-[1] flex w-full max-w-[1340px] items-start gap-10 border-b border-line-dark py-[30px] tablet:justify-center tablet:gap-[70px] tablet:py-[50px]">
+      <div className="relative z-[1] flex w-full max-w-[1340px] flex-col items-start gap-4 border-b border-line-dark py-[30px] tablet:flex-row tablet:justify-center tablet:gap-10 tablet:py-[50px] desktop:gap-[70px]">
         {/* Content: badge + paragraph */}
         <div className="flex min-w-0 flex-1 items-start gap-12">
           <div className="hidden size-8 shrink-0 items-center justify-center rounded-[50px] border border-[rgba(255,255,255,0.5)] tablet:flex">
@@ -93,14 +108,14 @@ function ServiceRow({ service }: { service: Service }) {
         </div>
 
         {/* Right: big word + arrow */}
-        <div className="order-first flex shrink-0 items-center gap-[50px] tablet:order-none tablet:w-[402px] desktop:w-[761px]">
-          <h4 className="font-serif text-[60px] leading-[55.2px] font-light tracking-[-3.3px] text-white tablet:w-full tablet:text-[106px] tablet:leading-[97.52px] tablet:tracking-[-5.83px] desktop:w-[490px] desktop:text-[130px] desktop:leading-[119.6px] desktop:tracking-[-7.15px]">
+        <div className="order-first flex shrink-0 items-center gap-5 tablet:order-none tablet:w-[370px] desktop:w-[690px] min-[1380px]:w-[761px]">
+          <h4 className="font-serif text-[60px] leading-[55.2px] font-light tracking-[-3.3px] whitespace-nowrap text-white tablet:w-full tablet:text-[80px] tablet:leading-[73.6px] tablet:tracking-[-4.4px] desktop:w-[520px] desktop:shrink-0 desktop:text-[112px] desktop:leading-[103.04px] desktop:tracking-[-6.16px]">
             {service.word}
           </h4>
-          <div className="hidden h-[150px] w-[221px] shrink-0 desktop:flex">
+          <div className="hidden h-[100px] w-[150px] shrink-0 desktop:flex min-[1380px]:h-[150px] min-[1380px]:w-[221px]">
             <motion.div variants={arrowVariants}>
               {/* Thinner stroke than the icon default to match the original's ~4px line at 150px */}
-              <LongArrowIcon strokeWidth={0.7} className="size-[150px] text-white" />
+              <LongArrowIcon strokeWidth={0.7} className="size-[100px] text-white min-[1380px]:size-[150px]" />
             </motion.div>
           </div>
         </div>
@@ -119,9 +134,9 @@ export function ServicesSection() {
           <div className="relative flex w-full flex-col items-start">
             <div className="absolute top-0 left-0 h-full w-px bg-[linear-gradient(rgba(255,255,255,0.25)_0%,rgba(255,255,255,0)_100%)]" />
             <div className="flex w-full flex-col gap-2.5 pl-8 tablet:w-[550px]">
-              <Eyebrow>/ Our services</Eyebrow>
+              <Eyebrow>/ Zusammenarbeit</Eyebrow>
               <h3 className="text-balance font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-white tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
-                Tailored realty services designed to deliver results
+                Vier Schritte. Ein Ansprechpartner.
               </h3>
             </div>
           </div>

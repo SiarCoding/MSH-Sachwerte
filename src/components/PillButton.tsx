@@ -11,13 +11,13 @@ import { cn } from "@/lib/utils";
  * Extracted (desktop):
  *  - a: 275x46 (fixed width 275 on desktop), radius 100px, padding 6px 6px 6px 21px, overflow hidden,
  *       flex row, space-between, items-center. Border drawn as ::after 1px —
- *       dark: rgba(255,255,255,.08) | light: rgba(22,35,27,.16)
- *  - label: TASA 17px / 22.1px, ls -0.17px. dark: white -> #080808 on hover | light: #080808 -> white
- *  - circle: 34x34, radius 50%, dark: bg white -> #080808 | light: bg #080808 -> white (z-2)
+ *       dark: rgba(255,255,255,.08) | light: rgba(11,31,54,0.14)
+ *  - label: TASA 17px / 22.1px, ls -0.17px. dark: white -> #0B1F36 on hover | light: #0B1F36 -> white
+ *  - circle: 34x34, radius 50%, dark: bg white -> #0B1F36 | light: bg #0B1F36 -> white (z-2)
  *  - arrow (Phosphor ArrowRight): 31x31 rotated -45deg at rest -> 22x22 rotate 0 on hover;
- *       dark: #080808 -> white | light: white -> #080808
+ *       dark: #0B1F36 -> white | light: white -> #0B1F36
  *  - "circle transition" fill (z-1): 35x35 circle centred on the circle, scales to 520x520 on hover;
- *       dark fill: white | light fill: #080808 — fills the whole pill (pill clips it).
+ *       dark fill: white | light fill: #0B1F36 — fills the whole pill (pill clips it).
  *  - Timing: Framer spring, settles ≈200–250ms (≈60% done at 80ms). We use a 0.35s spring-like ease.
  */
 type Props = {
@@ -32,8 +32,8 @@ const t = { duration: 0.4, ease };
 
 export function PillButton({ href, label, variant = "dark", className }: Props) {
   const dark = variant === "dark";
-  const fg = dark ? "#ffffff" : "#080808";
-  const bg = dark ? "#080808" : "#ffffff";
+  const fg = dark ? "#ffffff" : "#0B1F36";
+  const bg = dark ? "#0B1F36" : "#ffffff";
 
   return (
     <motion.div initial="rest" animate="rest" whileHover="hover" className={cn("inline-flex", className)}>
@@ -43,7 +43,7 @@ export function PillButton({ href, label, variant = "dark", className }: Props) 
           "hairline relative flex h-[46px] w-full items-center justify-between overflow-hidden rounded-[100px] py-[6px] pr-[6px] pl-[21px]",
           dark
             ? "[--hairline:rgba(255,255,255,0.08)]"
-            : "[--hairline:rgba(22,35,27,0.16)]",
+            : "[--hairline:rgba(11,31,54,0.14)]",
         )}
       >
         <span className="relative z-[2] grid">

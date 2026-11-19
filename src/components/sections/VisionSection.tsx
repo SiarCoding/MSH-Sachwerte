@@ -7,7 +7,7 @@ import { SectionRule } from "@/components/Eyebrow";
 import { cn } from "@/lib/utils";
 
 /**
- * Vision ("Every move matters") — SCROLL-DRIVEN.
+ * Vision ("Vermögensstrategie") — SCROLL-DRIVEN.
  *
  * Extracted (desktop 1440): section bg white, padding 100 40 40, container 1340 gap 80.
  *  - Left 663 wide, position sticky top 100px, padding-bottom 50; 3 stacked images 597x660.
@@ -23,9 +23,9 @@ import { cn } from "@/lib/utils";
  */
 
 const BLOCKS = [
-  "Access exceptional properties across California’s most sought-after neighborhoods with confidence.",
-  "Move forward with confidence, supported by insight, discretion, and proven experience.",
-  "Position every opportunity with strategy, precision, and deep understanding of market dynamics.",
+  "Ein gutes Einkommen ist noch keine Vermögensstrategie.",
+  "Je früher die Strategie steht, desto länger kann Ihr Sachwert für Sie arbeiten.",
+  "Steuerwirkung, Liquidität und Sachwertaufbau – individuell geprüft, nie pauschal versprochen.",
 ];
 
 /** Bottom→top stacking order; `visibleUntil` = highest active index for which the layer is shown. */
@@ -62,9 +62,9 @@ export function VisionSection() {
   }, [update]);
 
   return (
-    <section className="relative z-[1] flex w-full flex-col items-center bg-white py-[60px] tablet:px-10 tablet:pt-[100px] tablet:pb-10">
+    <section className="relative z-[1] flex w-full flex-col items-center bg-cream py-[60px] tablet:px-10 tablet:pt-[100px] tablet:pb-10">
       <div className="flex w-full max-w-[1340px] flex-col items-start gap-[60px] px-[15px] tablet:gap-20 tablet:px-4 desktop:px-0">
-        <SectionRule tone="light">Every move matters</SectionRule>
+        <SectionRule tone="light">Vermögensstrategie</SectionRule>
 
         <div className="flex w-full items-start gap-10">
           {/* Left: sticky image stack (desktop only) */}

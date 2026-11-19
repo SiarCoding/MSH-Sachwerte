@@ -1,33 +1,29 @@
 import type { Metadata } from "next";
-import { Spectral } from "next/font/google";
-import localFont from "next/font/local";
+import { Manrope, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 
-const spectral = Spectral({
-  variable: "--font-spectral",
+const sourceSerif = Source_Serif_4({
+  variable: "--font-source-serif",
   subsets: ["latin"],
-  weight: ["300", "400"],
+  weight: ["300", "400", "500"],
   display: "swap",
 });
 
-const tasa = localFont({
-  variable: "--font-tasa",
-  src: "../fonts/TASAOrbiter-Variable.woff2",
-  weight: "400 800",
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Ashford & Co — Real Estate Framer Template",
+  title: "MSH Sachwerte — Kapitalanlageimmobilien in Denkmal, Neubau & QNG und Bestand",
   description:
-    "Explore a curated selection of premium properties across the most desirable markets—carefully chosen for lifestyle, value, and long-term investment potential.",
-  icons: {
-    icon: "/seo/favicon.png",
-    apple: "/seo/apple-touch-icon.png",
-  },
+    "Aus gutem Einkommen bleibende Werte machen. Ausgewählte Kapitalanlageimmobilien in Denkmal, Neubau & QNG und Bestand — persönlich analysiert, strukturiert finanziert und langfristig begleitet.",
   openGraph: {
-    title: "Ashford & Co — Real Estate Framer Template",
-    images: ["/seo/og-image.webp"],
+    title: "MSH Sachwerte — Aus gutem Einkommen bleibende Werte machen.",
+    locale: "de_DE",
+    type: "website",
   },
 };
 
@@ -37,7 +33,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${spectral.variable} ${tasa.variable} antialiased`}>
+    <html lang="de" className={`${sourceSerif.variable} ${manrope.variable} antialiased`}>
       <body className="bg-ink text-white">{children}</body>
     </html>
   );

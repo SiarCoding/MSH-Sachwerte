@@ -14,26 +14,24 @@ type Testimonial = {
 };
 
 const TESTIMONIALS: Testimonial[] = [
+  // Placeholders until documented client approvals exist — no invented quotes or names.
   {
     image: "/images/testimonial-1.webp",
-    quote:
-      "Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish.",
-    name: "Daniela Collins",
-    role: "Founder & Investor",
+    quote: "Erfahrungen, die mehr sagen als ein Verkaufsversprechen.",
+    name: "Kundenstimme folgt",
+    role: "[Platzhalter – Freigabe ausstehend]",
   },
   {
     image: "/images/testimonial-2.webp",
-    quote:
-      "Daniel and his team handled every detail with precision and discretion. From positioning to negotiation, the process was clear & efficient and the outcome exceeded our expectations in both timing and value.",
-    name: "Lauren Mitchell",
-    role: "Private Client",
+    quote: "Hier erscheint eine freigegebene Stimme eines Kapitalanlegers – mit Beruf und Ort, sofern freigegeben.",
+    name: "Kundenstimme folgt",
+    role: "[Platzhalter – Freigabe ausstehend]",
   },
   {
     image: "/images/testimonial-3.webp",
-    quote:
-      "We were navigating a competitive market, but Daniel’s insight & negotiation approach made all the difference. Every step was handled with confidence, giving us a strong position and a smooth closing.",
-    name: "Jonathan Reed",
-    role: "Business Owner",
+    quote: "Text-, Video- und Google-Bewertungen werden nach dokumentierter Freigabe veröffentlicht.",
+    name: "Google-Bewertungen",
+    role: "[Platzhalter – Profil im Aufbau]",
   },
 ];
 
@@ -46,7 +44,7 @@ export function TestimonialSection() {
   return (
     <section className="flex flex-col items-center bg-ink px-[15px] pt-10 pb-[60px] tablet:px-10 tablet:pt-[120px] tablet:pb-[90px]">
       <div className="flex w-full max-w-[1340px] flex-col items-center justify-center gap-8 tablet:gap-[50px] desktop:gap-20">
-        <SectionRule tone="dark" className="pt-[29px]">What our clients say</SectionRule>
+        <SectionRule tone="dark" className="pt-[29px]">Kundenstimmen</SectionRule>
 
         <div className="flex w-full flex-col items-center gap-6 bg-ink tablet:h-[580px] tablet:flex-row tablet:gap-0">
           {/* Image */}
@@ -54,14 +52,14 @@ export function TestimonialSection() {
             <motion.div key={t.image} className="absolute inset-0" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={FADE}>
               <Image
                 src={t.image}
-                alt={t.name}
+                alt=""
                 fill
                 sizes="(min-width: 1200px) 650px, (min-width: 810px) 46vw, 100vw"
                 className="object-cover"
               />
             </motion.div>
-            {/* Radial vignette to #080808 (measured from the reference capture: linear falloff to the closest sides) */}
-            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(closest-side,rgba(8,8,8,0)_0%,#080808_100%)]" />
+            {/* Radial vignette to #0B1F36 (measured from the reference capture: linear falloff to the closest sides) */}
+            <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(closest-side,rgba(11,31,54,0)_0%,#0B1F36_100%)]" />
           </div>
 
           {/* Text column */}
@@ -89,14 +87,14 @@ export function TestimonialSection() {
               </motion.div>
 
               {/* Pager */}
-              <div className="flex flex-row items-start gap-3" role="tablist" aria-label="Testimonials">
+              <div className="flex flex-row items-start gap-3" role="tablist" aria-label="Kundenstimmen">
                 {TESTIMONIALS.map((item, i) => (
                   <motion.button
-                    key={item.name}
+                    key={item.image}
                     type="button"
                     role="tab"
                     aria-selected={i === active}
-                    aria-label={`Testimonial ${i + 1}: ${item.name}`}
+                    aria-label={`Kundenstimme ${i + 1}: ${item.name}`}
                     onClick={() => setActive(i)}
                     className="flex size-[37px] cursor-pointer items-center justify-center overflow-hidden rounded-[50px] border border-[rgba(255,255,255,0.5)] font-sans text-[20px] leading-[26px] tracking-[-0.5px] text-white"
                     initial={false}

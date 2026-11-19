@@ -9,10 +9,10 @@ type GalleryImage = {
 };
 
 const GALLERY: GalleryImage[] = [
-  { src: "/images/gallery-1.webp", alt: "Bright living room with panoramic sea view", tall: true },
-  { src: "/images/gallery-2.jpg", alt: "Agent shaking hands with a client", tall: false },
-  { src: "/images/gallery-3.webp", alt: "Infinity pool terrace overlooking the ocean at dusk", tall: true },
-  { src: "/images/gallery-4.jpg", alt: "Modern villa framed by greenery", tall: false },
+  { src: "/images/gallery-1.webp", alt: "Helles Wohnzimmer mit Panoramablick aufs Meer", tall: true },
+  { src: "/images/gallery-2.jpg", alt: "Handschlag bei einem Beratungsgespräch", tall: false },
+  { src: "/images/gallery-3.webp", alt: "Poolterrasse mit Meerblick in der Abenddämmerung", tall: true },
+  { src: "/images/gallery-4.jpg", alt: "Moderne Villa im Grünen", tall: false },
 ];
 
 /*
@@ -41,7 +41,7 @@ function Ticker() {
 
 export function PerspectiveSection() {
   return (
-    <section className="relative z-[1] flex flex-col items-center overflow-hidden bg-white desktop:px-4">
+    <section className="relative z-[1] flex flex-col items-center overflow-hidden bg-cream desktop:px-4">
       <div className="relative z-[1] flex w-full flex-row items-center justify-center px-[15px] pt-[120px] pb-[100px] tablet:px-0">
         {/* Background image card (tablet + desktop only) */}
         <div className="absolute inset-0 hidden overflow-hidden tablet:block">
@@ -53,7 +53,7 @@ export function PerspectiveSection() {
             className="object-cover object-[0%_50%]"
           />
           {/* White wash measured from the reference: 75% white at the top → solid white at ≈52% */}
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.75)_0%,#ffffff_52%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(247,244,238,0.78)_0%,#F7F4EE_52%)]" />
         </div>
 
         <div className="relative z-[1] flex w-full flex-col items-center justify-center gap-[60px] pb-20 tablet:px-10 desktop:gap-20">
@@ -62,19 +62,15 @@ export function PerspectiveSection() {
             <div className="absolute top-0 left-0 h-full w-px bg-[linear-gradient(rgba(0,0,0,0.25)_0%,rgba(0,0,0,0)_100%)] desktop:bg-[linear-gradient(rgba(0,0,0,0.4)_0%,rgba(0,0,0,0)_100%)]" />
             <div className="flex w-full flex-col items-start justify-center gap-[7px] tablet:w-auto tablet:flex-1 tablet:pl-[36px]">
               <p className="font-sans text-[13px] leading-[17.55px] tracking-[0.26px] text-ink uppercase opacity-80 tablet:text-[15px] tablet:leading-[20.25px] tablet:tracking-[0.3px]">
-                Our perspective
+                Unsere Prinzipien
               </p>
-              <h3 className="max-w-[520px] font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-ink tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
-                {/* Non-breaking spaces reproduce the original line breaks at every breakpoint */}
-                Defined by detail,&nbsp;shaped by&nbsp;experience &amp; guided by&nbsp;market understanding
+              <h3 className="max-w-[520px] text-balance font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-ink tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
+                Persönlich geführt. Wirtschaftlich geprüft. Transparent gerechnet.
               </h3>
             </div>
-            <p className="w-full font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-ink opacity-90 tablet:w-[311px] tablet:shrink-0 tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:w-[455px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
-              Every property is presented with intent—
-              <br />
-              balancing design, positioning, and timing
-              <br />
-              to achieve the strongest possible outcome.
+            <p className="w-full text-balance font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-ink opacity-90 tablet:w-[311px] tablet:shrink-0 tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:w-[455px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
+              Jede Immobilie wird auf Standort, Objekt, Kaufpreis, Finanzierung, Steuern, Vermietung und Exit geprüft – und im
+              Netzwerk umgesetzt.
             </p>
           </div>
 

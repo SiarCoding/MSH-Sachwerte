@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { LogoMark } from "@/components/icons";
+import { MshLogo } from "@/components/MshLogo";
 import { RollText } from "@/components/RollText";
 import { cn } from "@/lib/utils";
 
@@ -12,22 +12,24 @@ import { cn } from "@/lib/utils";
  *
  *  - Top nav: absolute over the hero, transparent, white content; scrolls away with the page.
  *  - Sticky nav: fixed, rendered only while scrollY > 2 (instant, no animation).
- *      desktop (>=1200): bg #080808, white content
+ *      desktop (>=1200): bg #0B1F36, white content
  *      tablet/phone (<1200): bg white, dark logo + dark hamburger
- *  - <1200: hamburger opens a white panel (Spectral 28px links + dark "Talk to us" pill).
+ *  - <1200: hamburger opens a cream panel (serif 28px links + dark "Investment-Check starten" pill).
  *
  * Measurements: desktop h68 / pad 0 40 / inner 18px 0; tablet h62 / pad 0 40 / inner 18px 0;
  * phone h50 / pad 0 15 / inner 12px 0.
  */
 
 const LINKS = [
-  { label: "Buy & Rent", href: "/listings" },
-  { label: "Sell", href: "/sell" },
-  { label: "Off-plan", href: "/off-plan" },
-  { label: "About", href: "/about" },
-  { label: "Agents", href: "/about#team" },
-  { label: "Blog", href: "/blog" },
+  { label: "Kapitalanlagen", href: "/kapitalanlageimmobilien" },
+  { label: "Projekte", href: "/projekte" },
+  { label: "Kundenstimmen", href: "/kundenstimmen" },
+  { label: "Wissen", href: "/wissen" },
+  { label: "Über MSH", href: "/ueber-msh" },
+  { label: "Kontakt", href: "/kontakt" },
 ] as const;
+
+const CTA = { label: "Investment-Check starten", href: "/kontakt" } as const;
 
 type Tone = "light" | "dark";
 
@@ -36,25 +38,24 @@ function Logo({ tone }: { tone: Tone }) {
   return (
     <Link
       href="/"
-      aria-label="Ashford & Co — home"
-      className={cn("flex h-[25px] w-[118px] shrink-0 items-start justify-center gap-[4px] pt-[2px]", color)}
+      aria-label="MSH Sachwerte – Startseite"
+      className={cn("flex h-[25px] shrink-0 items-center justify-self-start whitespace-nowrap", color)}
     >
-      <span className="-ml-px block w-[99px] font-serif text-[25px] leading-[23px] font-normal tracking-[-1px] whitespace-nowrap">
-        Ashford&amp;
-      </span>
-      <LogoMark className="size-[16px] shrink-0" />
+      <MshLogo />
     </Link>
   );
 }
 
 function DesktopLinks() {
+  // Centred column of a 1fr/auto/1fr grid (visually identical to absolute centring, but it can never
+  // collide with the logo or the wider German CTA). Slightly tighter link padding below 1440px.
   return (
-    <div className="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-[10px]">
+    <div className="flex items-center justify-center gap-[4px] min-[1440px]:gap-[10px]">
       {LINKS.map((l) => (
         <motion.div key={l.href} initial="rest" animate="rest" whileHover="hover" className="flex">
           <Link
             href={l.href}
-            className="flex items-center justify-center overflow-hidden rounded-[8px] px-[12px] py-[4px] font-sans text-[16px] leading-[17.6px] whitespace-nowrap text-white"
+            className="flex items-center justify-center overflow-hidden rounded-[8px] px-[10px] py-[4px] font-sans text-[16px] min-[1440px]:px-[12px] leading-[17.6px] whitespace-nowrap text-white"
           >
             <RollText>{l.label}</RollText>
           </Link>
@@ -64,7 +65,7 @@ function DesktopLinks() {
   );
 }
 
-function TalkPill() {
+function CtaPill() {
   return (
     <motion.div
       initial="rest"
@@ -72,13 +73,13 @@ function TalkPill() {
       whileHover="hover"
       variants={{ rest: { opacity: 1 }, hover: { opacity: 0.9 } }}
       transition={{ duration: 0.2 }}
-      className="flex"
+      className="flex justify-self-end"
     >
       <Link
-        href="/contact"
+        href={CTA.href}
         className="flex h-[32px] items-center justify-center overflow-hidden rounded-[40px] bg-white px-[24px] py-[7px] font-sans text-[16px] leading-[17.6px] whitespace-nowrap text-ink"
       >
-        <RollText>Talk to us</RollText>
+        <RollText>{CTA.label}</RollText>
       </Link>
     </motion.div>
   );
@@ -134,13 +135,13 @@ function MobilePanel({ onNavigate }: { onNavigate: () => void }) {
         ))}
       </nav>
       <div className="pt-[50px] pb-[24px]">
-        <motion.div initial="rest" animate="rest" whileHover="hover" className="flex w-[300px]">
+        <motion.div initial="rest" animate="rest" whileHover="hover" className="flex w-fit min-w-[300px] max-w-full">
           <Link
-            href="/contact"
+            href={CTA.href}
             onClick={onNavigate}
             className="flex h-[44px] w-full items-center justify-center overflow-hidden rounded-[40px] bg-ink px-[24px] py-[9px] font-sans text-[20px] leading-[26px] tracking-[-0.5px] whitespace-nowrap text-white"
           >
-            <RollText>Talk to us</RollText>
+            <RollText>{CTA.label}</RollText>
           </Link>
         </motion.div>
       </div>
@@ -156,7 +157,7 @@ type NavProps = {
 };
 
 function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
-  // Desktop content tone is always light (transparent top / #080808 sticky).
+  // Desktop content tone is always light (transparent top / #0B1F36 sticky).
   // Tablet/phone: top nav light, sticky nav (white bg) dark; open panel is white with dark content.
   const compactTone: Tone = sticky || open ? "dark" : "light";
 
@@ -166,17 +167,17 @@ function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
         "inset-x-0 top-0 z-[8]",
         sticky ? "fixed" : "absolute",
         // compact (<1200) background
-        open ? "bg-white" : sticky ? "bg-white" : "bg-transparent",
+        open ? "bg-cream" : sticky ? "bg-cream" : "bg-transparent",
         // desktop background
         sticky ? "desktop:bg-ink" : "desktop:bg-transparent",
       )}
     >
       {/* Desktop (>=1200) */}
       <div className="hidden h-[68px] px-[40px] desktop:flex desktop:items-center desktop:justify-center">
-        <div className="hairline relative mx-auto flex h-full w-full max-w-[1340px] items-center justify-between py-[18px] [--hairline-w:0_0_1px_0]">
+        <div className="hairline relative mx-auto grid h-full w-full max-w-[1340px] grid-cols-[1fr_auto_1fr] items-center gap-[16px] py-[18px] [--hairline-w:0_0_1px_0]">
           <Logo tone="light" />
           <DesktopLinks />
-          <TalkPill />
+          <CtaPill />
         </div>
       </div>
 

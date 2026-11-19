@@ -14,10 +14,11 @@ type Metric = {
 };
 
 const metrics: Metric[] = [
-  { amount: "18+", title: "expert personnel", heightClass: "tablet:h-[300px]" },
-  { amount: "85%", title: "sold above asking", heightClass: "tablet:h-[330px]" },
-  { amount: "350", title: "Homes sold", heightClass: "tablet:h-[360px]" },
-  { amount: "$1.9B", title: "Closed sales volume", heightClass: "tablet:h-[390px]" },
+  // „300+“: Kennzahl laut Briefing noch nachzuweisen
+  { amount: "300+", title: "Kapitalanleger begleitet", heightClass: "tablet:h-[300px]" },
+  { amount: "3", title: "Anlageklassen", heightClass: "tablet:h-[330px]" },
+  { amount: "1", title: "fester Ansprechpartner", heightClass: "tablet:h-[360px]" },
+  { amount: "2", title: "Standorte: Ahrensfelde & Dresden", heightClass: "tablet:h-[390px]" },
 ];
 
 function ParallaxPortrait() {
@@ -36,7 +37,7 @@ function ParallaxPortrait() {
       <motion.div className="absolute inset-x-0 top-0 h-[110.07%]" style={{ y }}>
         <Image
           src="/images/about-portrait.webp"
-          alt="Ashford & Co. advisor portrait"
+          alt="Porträt – MSH Sachwerte"
           fill
           sizes="(min-width: 1200px) 481px, (min-width: 810px) 37vw, 100vw"
           className="object-cover"
@@ -49,7 +50,7 @@ function ParallaxPortrait() {
 function MetricCard({ amount, title, heightClass }: Metric) {
   return (
     <div
-      className={`flex h-[220px] min-w-0 flex-col items-start justify-between hairline [--hairline-w:0_0_0_1px] [--hairline:rgba(255,255,255,0.08)] bg-[linear-gradient(271deg,rgba(15,15,15,0)_0%,#0f0f0f_100%)] p-[20px] tablet:flex-1 ${heightClass}`}
+      className={`flex h-[220px] min-w-0 flex-col items-start justify-between hairline [--hairline-w:0_0_0_1px] [--hairline:rgba(255,255,255,0.08)] bg-[linear-gradient(271deg,rgba(16,45,79,0)_0%,#102D4F_100%)] p-[20px] tablet:flex-1 ${heightClass}`}
     >
       <h2 className="font-serif text-[50px] leading-[51.25px] font-light tracking-[-2.75px] text-white tablet:text-[62px] tablet:leading-[63.55px] tablet:tracking-[-3.41px] desktop:text-[72px] desktop:leading-[73.8px] desktop:tracking-[-3.96px]">
         {amount}
@@ -81,18 +82,18 @@ export function AboutSection() {
             />
             <div className="flex w-full flex-col items-start gap-[28px]">
               <div className="flex w-full flex-col gap-[14px]">
-                <Eyebrow>/ About us</Eyebrow>
+                <Eyebrow>/ Über MSH</Eyebrow>
                 <h3 className="text-balance font-serif text-[40px] leading-[43.2px] font-light tracking-[-2px] text-white tablet:text-[44px] tablet:leading-[47.52px] tablet:tracking-[-2.2px] desktop:text-[50px] desktop:leading-[53px] desktop:tracking-[-2.5px]">
-                  Ashford &amp; Co. is an agency delivering trusted luxury real estate expertise in California
+                  Persönlich geführt. Im Netzwerk leistungsstark.
                 </h3>
               </div>
               <p className="w-full text-balance font-sans text-[17px] leading-[22.95px] tracking-[-0.34px] text-white opacity-80 tablet:text-[14px] tablet:leading-[18.9px] tablet:tracking-[-0.28px] desktop:max-w-[640px] desktop:text-[18px] desktop:leading-[24.3px] desktop:tracking-[-0.36px]">
-                We represent buyers and sellers across prime markets, combining deep local knowledge with a highly
-                personalized approach—ensuring every decision is informed and every transaction is handled with care.
-                Clients work with us for clarity, discretion, and results.
+                Bei MSH Sachwerte haben Sie mit Jacek Wnuk einen festen Ansprechpartner. Für die einzelnen Fachbereiche
+                werden spezialisierte Partner gezielt eingebunden. So bleiben Entscheidungswege kurz, Zuständigkeiten
+                klar und die Betreuung durchgängig.
               </p>
             </div>
-            <PillButton href="/about" label="More about us" variant="dark" className="w-[275px]" />
+            <PillButton href="/ueber-msh" label="Mehr über MSH" variant="dark" className="w-[275px]" />
           </div>
         </div>
 
@@ -105,7 +106,7 @@ export function AboutSection() {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           {metrics.map((m) => (
-            <MetricCard key={m.amount} {...m} />
+            <MetricCard key={m.title} {...m} />
           ))}
         </motion.div>
       </div>
