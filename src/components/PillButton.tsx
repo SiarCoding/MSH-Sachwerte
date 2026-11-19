@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils";
  *  - circle: 34x34, radius 50%, dark: bg white -> #0B1F36 | light: bg #0B1F36 -> white (z-2)
  *  - arrow (Phosphor ArrowRight): 31x31 rotated -45deg at rest -> 22x22 rotate 0 on hover;
  *       dark: #0B1F36 -> white | light: white -> #0B1F36
- *  - "circle transition" fill (z-1): 35x35 circle centred on the circle, scales to 520x520 on hover;
+ *  - "circle transition" fill (z-1): 35x35 circle centred on the circle, scales to 520x520 on hover in the original (275px pill); we use 900px so wider German pills (up to ~420px) are fully flooded;
  *       dark fill: white | light fill: #0B1F36 — fills the whole pill (pill clips it).
  *  - Timing: Framer spring, settles ≈200–250ms (≈60% done at 80ms). We use a 0.35s spring-like ease.
  */
@@ -72,8 +72,8 @@ export function PillButton({ href, label, variant = "dark", className }: Props) 
             aria-hidden="true"
             className="absolute top-1/2 left-1/2 z-[1] size-[35px] -translate-x-1/2 -translate-y-1/2 rounded-full"
             style={{ backgroundColor: fg }}
-            variants={{ rest: { scale: 1 }, hover: { scale: 520 / 35 } }}
-            transition={{ duration: 0.5, ease }}
+            variants={{ rest: { scale: 1 }, hover: { scale: 900 / 35 } }}
+            transition={{ duration: 0.6, ease }}
           />
           {/* circle */}
           <motion.span
