@@ -1,0 +1,47 @@
+# Video top=7990 h=1321 (viewport tablet 1024px)
+section«Video» [x0 y0 1024x1321] bg:rgb(8, 8, 8) | pad:40px 40px 80px | flex:column gap10px j:center a:center | tr:all
+  div«Inner» [x40 y40 944x1201] pad:20px 20px 10px | flex:column gap120px j:flex-start a:flex-start | ov:clip | tr:all
+    div [x0 y-100 0x0] tr:all
+      div«Video» [x60 y60 904x620] tr:all
+        div«Video Play» [x60 y60 904x620] ov:hidden | tr:all
+          div«Video Button» [x84 y628 90x32] z:3 | tr:all
+            div«Pause» [x84 y628 90x32] bg:rgba(255, 255, 255, 0.07) | rad:1000px | pad:7px 15px 7px 8px | flex:row gap3px j:center a:center | bdf:blur(25px) | ov:hidden | tr:all
+              div«Icon» [x92 y636 19x17] tr:all
+                div [x0 y-100 0x0] tr:all
+                  svg [x92 y636 19x17] color:rgb(255, 255, 255)
+              div [x114 y635 45x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                p [x114 y635 45x18] "Pause" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div«Video» [x60 y60 904x620] tr:all
+            video [x60 y60 904x620] ov:clip | tr:all | VIDEO rtt.mp4
+    div«Content» [x60 y800 904x431] pad:0px 24px 0px 32px | flex:column gap60px j:center a:flex-start | tr:all
+      div«Content» [x92 y800 636x131] pad:0px 0px 0px 36px | flex:column gap10px j:center a:flex-start | tr:all
+        div«Line» [x92 y800 1x131] bgi:linear-gradient(rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%) | op:0.8 | ov:clip | z:1 | tr:all
+        div [x128 y800 500x15] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+          p [x128 y800 500x15] "/ OUR partners" | SANSVAR 13px/15px w400 ls0.52px rgb(230, 189, 151) uppercase | tr:all
+        div [x128 y825 600x106] flex:column gapnormal j:flex-start a:normal | tr:all
+          h4 [x128 y825 600x106] "We collaborate with respected developers, brokerages, and private clients—building long-term relationships grounded in results." | SERIF 32px/35.2px w300 ls-1.6px rgb(255, 255, 255) | tr:all
+      div«Logos» [x92 y991 848x240] grid:424px 424px rows:120px 120px gap0px | ov:clip | tr:all
+        div [x0 y-100 0x0] tr:all
+          div [x92 y991 424x120] tr:all
+            div«Variant 1» [x92 y991 424x120] pad:20px | flex:column gap80px j:center a:center | tr:all
+              div«Image» [x244 y1016 120x70] tr:all
+                div [x244 y1016 120x70] tr:all
+                  img [x244 y1016 120x70] ov:clip | tr:all | IMG EqeyOfz1Cq50aHWGWWby9fgk.png fit:cover 50% 50%
+        div [x0 y-100 0x0] tr:all
+          div [x516 y991 424x120] tr:all
+            div«Right» [x516 y991 424x120] pad:20px | flex:column gap80px j:center a:center | tr:all
+              div«Image» [x668 y1016 120x70] tr:all
+                div [x668 y1016 120x70] tr:all
+                  img [x668 y1016 120x70] ov:clip | tr:all | IMG 4HZO8IgoMTwajepEXsRY6q08Y.png fit:cover 50% 50%
+        div [x0 y-100 0x0] tr:all
+          div [x92 y1111 424x120] tr:all
+            div«Variant 1» [x92 y1111 424x120] pad:20px | flex:column gap80px j:center a:center | tr:all
+              div«Image» [x244 y1136 120x70] tr:all
+                div [x244 y1136 120x70] tr:all
+                  img [x244 y1136 120x70] ov:clip | tr:all | IMG HCc6G7XQrjOL2wu9zq0qmsJum4.png fit:cover 50% 50%
+        div [x0 y-100 0x0] tr:all
+          div [x516 y1111 424x120] tr:all
+            div«Right» [x516 y1111 424x120] pad:20px | flex:column gap80px j:center a:center | tr:all
+              div«Image» [x668 y1136 120x70] tr:all
+                div [x668 y1136 120x70] tr:all
+                  img [x668 y1136 120x70] ov:clip | tr:all | IMG MDazCKektrT7Cigo4dcxxHM6w.png fit:cover 50% 50%

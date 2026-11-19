@@ -1,0 +1,32 @@
+# Vision top=4506 h=2118 (viewport desktop 1440px)
+section«Vision» [x0 y0 1440x2118] bg:rgb(255, 255, 255) | pad:100px 40px 40px | flex:column gap0px j:center a:center | ov:clip | z:1 | tr:all
+  div«Container» [x50 y100 1340x1978] flex:column gap80px j:center a:flex-start | ov:clip | z:1 | tr:all
+    div [x0 y-100 0x0] tr:all
+      div [x50 y100 1340x48] tr:all
+        div«Light» [x50 y100 1340x48] pad:30px 0px 0px | flex:row gap10px j:flex-start a:center | ov:clip | tr:all
+          div [x50 y130 1340x18] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+            p [x50 y130 1340x18] "Every move matters" | SANSVAR 15px/18px w400 ls0.3px rgb(8, 8, 8) uppercase | tr:all
+    div«Services Tabs» [x50 y228 1340x1850] flex:row gap40px j:flex-start a:flex-start | tr:all
+      div«Left» [x50 y228 663x900] pad:0px 0px 50px | flex:column gap10px j:flex-start a:flex-start | pos:sticky top100px | ov:clip | z:1 | tr:all
+        div [x50 y228 597x660] tr:all
+          div«Image 1» [x50 y228 597x660] tr:all
+            div«Image 3» [x50 y228 597x660] tr:all
+              div [x50 y228 597x660] tr:all
+                img [x50 y228 597x660] ov:clip | tr:all | IMG m3wKIr1fJzH2nJDlg2HiphHXA2Q.png fit:cover 50% 50%
+            div«Image 2» [x50 y228 597x660] tr:all
+              div [x50 y228 597x660] tr:all
+                img [x50 y228 597x660] ov:clip | tr:all | IMG AXy6BydQykBiecPigRMwFDTuJM.png fit:cover 50% 50%
+            div«Image 1» [x50 y228 597x660] tr:all
+              div [x50 y228 597x660] tr:all
+                img [x50 y228 597x660] ov:clip | tr:all | IMG VS2e8pJXi7fo5fUW9CzIm00XuIs.webp fit:cover 50% 0%
+      div«Right» [x753 y228 637x1850] pad:0px 0px 120px 40px | flex:column gap55px j:center a:flex-start | ov:clip | tr:all
+        div«Line» [x753 y228 1x1850] bgi:linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0) 79.179%) | ov:clip | z:1 | tr:all
+        div«1st» [x793 y228 597x540] pad:0px 30px 0px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x793 y409 567x178] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x793 y409 567x178] "Access exceptional properties across California’s most sought-after neighborhoods with confidence." | SERIF 42px/44.52px w300 ls-2.1px rgb(8, 8, 8) | tr:all
+        div«2nd» [x793 y823 597x540] pad:0px 30px 0px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x793 y1026 567x134] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x793 y1026 567x134] "Move forward with confidence, supported by insight, discretion, and proven experience." | SERIF 42px/44.52px w300 ls-2.1px rgb(8, 8, 8) | tr:all
+        div«3rd» [x793 y1418 597x540] pad:0px 30px 0px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x793 y1599 567x178] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x793 y1599 567x178] "Position every opportunity with strategy, precision, and deep understanding of market dynamics." | SERIF 42px/44.52px w300 ls-2.1px rgb(8, 8, 8) | tr:all

@@ -1,0 +1,55 @@
+# Desktop/On Scroll top=0 h=68 (viewport desktop 1440px)
+nav«Desktop/On Scroll» [x0 y0 1440x68] bg:rgb(8, 8, 8) | pad:0px 40px | flex:row gap10px j:center a:center | ov:hidden | tr:all
+  div«Inner» [x50 y0 1340x68] pad:18px 0px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all
+    div«Logo + Menu» [x50 y21 118x25] flex:row gap20px j:center a:center | tr:all
+      div [x50 y21 118x25] tr:all
+        a«White» [x50 y21 118x25] pad:2px 0px 0px | flex:row gap4px j:center a:flex-start | tr:all | href:./
+          div [x49 y23 99x23] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x49 y23 99x23] "Ashford&" | SERIF 25px/23px w400 ls-1px rgb(255, 255, 255) align:left | tr:all
+          div«Vector» [x153 y23 16x16] tr:all
+            div [x153 y23 16x16] tr:all
+              svg [x153 y23 16x16] color:rgb(0, 0, 0)
+    div«Navigation» [x472 y21 496x26] flex:row gap10px j:center a:center | ov:hidden | tr:all
+      div [x472 y21 106x26] tr:all
+        a«White» [x472 y21 106x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./listings
+          div [x484 y25 82x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x484 y25 82x18] "Buy & Rent" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x484 y54 82x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -40.8516, 0) | z:1 | tr:all
+            p [x484 y54 82x18] "Buy & Rent" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+      div [x588 y21 51x26] tr:all
+        a«White» [x588 y21 51x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./sell
+          div [x600 y25 27x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x600 y25 27x18] "Sell" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x600 y54 27x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -13.4219, 0) | z:1 | tr:all
+            p [x600 y54 27x18] "Sell" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+      div [x649 y21 86x26] tr:all
+        a«White» [x649 y21 86x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./off-plan
+          div [x661 y25 62x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x661 y25 62x18] "Off-plan" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x661 y54 62x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -30.8125, 0) | z:1 | tr:all
+            p [x661 y54 62x18] "Off-plan" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+      div [x744 y21 70x26] tr:all
+        a«White» [x744 y21 70x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./about
+          div [x756 y25 46x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x756 y25 46x18] "About" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x756 y54 46x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -22.7578, 0) | z:1 | tr:all
+            p [x756 y54 46x18] "About" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+      div [x824 y21 77x26] tr:all
+        a«White» [x824 y21 77x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./about#team
+          div [x836 y25 53x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x836 y25 53x18] "Agents" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x836 y54 53x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -26.4297, 0) | z:1 | tr:all
+            p [x836 y54 53x18] "Agents" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+      div [x911 y21 58x26] tr:all
+        a«White» [x911 y21 58x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 12px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./blog
+          div [x923 y25 34x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x923 y25 34x18] "Blog" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+          div [x923 y54 34x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -16.7812, 0) | z:1 | tr:all
+            p [x923 y54 34x18] "Blog" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+    div«Action» [x1272 y18 118x32] flex:row gap10px j:center a:center | ov:hidden | tr:all
+      div [x1272 y18 118x32] tr:all
+        a«White» [x1272 y18 118x32] bg:rgb(255, 255, 255) | rad:40px | pad:7px 24px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./contact
+          div [x1296 y25 70x18] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x1296 y25 70x18] "Talk to us" | SANS 16px/17.6px w400 lsnormal rgb(8, 8, 8) | tr:all
+          div [x1296 y57 70x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -34.7578, 0) | z:1 | tr:all
+            p [x1296 y57 70x18] "Talk to us" | SANS 16px/17.6px w400 lsnormal rgb(8, 8, 8) | tr:all

@@ -1,0 +1,190 @@
+##### 0 Desktop
+          div [x484 y54 82x18] op:1 tf:matrix(1, 0, 0, 1, -40.8516, 0)
+          div [x600 y54 27x18] op:1 tf:matrix(1, 0, 0, 1, -13.4219, 0)
+          div [x661 y54 62x18] op:1 tf:matrix(1, 0, 0, 1, -30.8125, 0)
+          div [x756 y54 46x18] op:1 tf:matrix(1, 0, 0, 1, -22.7578, 0)
+          div [x836 y54 53x18] op:1 tf:matrix(1, 0, 0, 1, -26.4297, 0)
+          div [x923 y54 34x18] op:1 tf:matrix(1, 0, 0, 1, -16.7812, 0)
+          div [x1296 y57 70x18] op:1 tf:matrix(1, 0, 0, 1, -34.7578, 0)
+
+##### 1 Desktop/Spacer
+  div«Inner» [x50 y0 1340x68] op:0 tf:none
+          div [x542 y54 82x18] op:1 tf:matrix(1, 0, 0, 1, -40.8516, 0)
+          div [x658 y54 27x18] op:1 tf:matrix(1, 0, 0, 1, -13.4219, 0)
+          div [x719 y54 62x18] op:1 tf:matrix(1, 0, 0, 1, -30.8125, 0)
+          div [x815 y54 46x18] op:1 tf:matrix(1, 0, 0, 1, -22.7578, 0)
+          div [x894 y54 53x18] op:1 tf:matrix(1, 0, 0, 1, -26.4297, 0)
+          div [x981 y54 34x18] op:1 tf:matrix(1, 0, 0, 1, -16.7812, 0)
+          div [x1378 y57 70x18] op:1 tf:matrix(1, 0, 0, 1, -34.7578, 0)
+
+##### 2 Hero
+              div [x137 y807 14x14] op:0.65 tf:none
+              div«Placeholder Text» [x161 y806 48x17] op:0.65 tf:none
+
+##### 3 About
+              img [x50 y139 481x590] op:1 tf:matrix(1, 0, 0, 1, 0, -61.1111)
+          div [x698 y444 640x97] op:0.8 tf:none
+              div«black text» [x719 y623 111x22] op:0 tf:none
+                  div«Arrow Icon» [x935 y619 31x31] op:1 tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0)
+    div«Metrics» [x50 y906 1340x390] op:0 tf:matrix(1, 0, 0, 1, 0, 20)
+
+##### 4 Propreties
+        div [x470 y224 500x49] op:0.8 tf:none
+              div«black text» [x1136 y325 110x22] op:0 tf:none
+                  div«Arrow Icon» [x1351 y320 31x31] op:1 tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0)
+                      div«Location» [x62 y757 144x17] op:0.85 tf:none
+                        div [x62 y759 12x12] op:0.75 tf:none
+                        div«Text» [x80 y757 126x17] op:0.7 tf:none
+                        div«1» [x62 y834 85x25] op:0.9 tf:none
+                          div [x72 y840 14x14] op:0.9 tf:none
+                          div«Text» [x92 y838 45x17] op:0.8 tf:none
+                        div«2» [x157 y834 89x25] op:0.9 tf:none
+                          div [x167 y840 14x14] op:0.9 tf:none
+                          div«Text» [x187 y838 49x17] op:0.8 tf:none
+                      div«Location» [x519 y757 163x17] op:0.85 tf:none
+                        div [x519 y759 12x12] op:0.75 tf:none
+                        div«Text» [x537 y757 145x17] op:0.7 tf:none
+                        div«1» [x519 y834 85x25] op:0.9 tf:none
+                          div [x529 y840 14x14] op:0.9 tf:none
+                          div«Text» [x549 y838 45x17] op:0.8 tf:none
+                        div«2» [x613 y834 89x25] op:0.9 tf:none
+                          div [x623 y840 14x14] op:0.9 tf:none
+                          div«Text» [x643 y838 49x17] op:0.8 tf:none
+                      div«Location» [x975 y757 183x17] op:0.85 tf:none
+                        div [x975 y759 12x12] op:0.75 tf:none
+                        div«Text» [x993 y757 165x17] op:0.7 tf:none
+                        div«1» [x975 y834 82x25] op:0.9 tf:none
+                          div [x985 y840 14x14] op:0.9 tf:none
+                          div«Text» [x1005 y838 42x17] op:0.8 tf:none
+                        div«2» [x1067 y834 86x25] op:0.9 tf:none
+                          div [x1077 y840 14x14] op:0.9 tf:none
+                          div«Text» [x1097 y838 46x17] op:0.8 tf:none
+
+##### 5 Services
+          div«Image» [x15 y386 1410x220] op:0 tf:none
+          div«Image» [x15 y636 1410x220] op:0 tf:none
+          div«Image» [x15 y886 1410x220] op:0 tf:none
+
+##### 6 Vision
+          div [x50 y130 1340x18] op:0.8 tf:none
+
+##### 7 Perspective
+          div [x92 y120 500x20] op:0.8 tf:none
+        div [x930 y233 455x73] op:0.9 tf:none
+          ul [x-430 y386 2244x380] op:0 tf:matrix(1, 0, 0, 1, -28, 0)
+
+##### 8 Testimonial
+          div [x50 y150 1340x18] op:0.8 tf:none
+                  div«Product Manager» [x720 y625 650x24] op:0.7 tf:none
+                div«2» [x769 y772 37x37] op:0.3 tf:none
+                div«3» [x818 y772 37x37] op:0.3 tf:none
+
+##### 9 Propreties
+        div [x470 y262 500x49] op:0.8 tf:none
+              div«black text» [x1136 y363 133x22] op:0 tf:none
+                  div«Arrow Icon» [x1351 y358 31x31] op:1 tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0)
+                      div«Location» [x62 y815 144x17] op:0.85 tf:none
+                        div [x62 y817 12x12] op:0.75 tf:none
+                        div«Text» [x80 y815 126x17] op:0.7 tf:none
+                        div«1» [x218 y923 156x25] op:0.9 tf:none
+                          div«Text» [x228 y927 91x17] op:0.7 tf:none
+                        div«2» [x62 y923 146x25] op:0.9 tf:none
+                          div«Text» [x72 y927 66x17] op:0.7 tf:none
+                      div«Price» [x62 y888 120x24] op:0.9 tf:none
+                      div«Location» [x519 y815 186x17] op:0.85 tf:none
+                        div [x519 y817 12x12] op:0.75 tf:none
+                        div«Text» [x537 y815 168x17] op:0.7 tf:none
+                        div«1» [x676 y923 155x25] op:0.9 tf:none
+                          div«Text» [x686 y927 91x17] op:0.7 tf:none
+                        div«2» [x519 y923 148x25] op:0.9 tf:none
+                          div«Text» [x529 y927 66x17] op:0.7 tf:none
+                      div«Price» [x519 y888 124x24] op:0.9 tf:none
+                      div«Location» [x975 y815 163x17] op:0.85 tf:none
+                        div [x975 y817 12x12] op:0.75 tf:none
+                        div«Text» [x993 y815 145x17] op:0.7 tf:none
+                        div«1» [x1132 y923 156x25] op:0.9 tf:none
+                          div«Text» [x1142 y927 91x17] op:0.7 tf:none
+                        div«2» [x975 y923 147x25] op:0.9 tf:none
+                          div«Text» [x985 y927 66x17] op:0.7 tf:none
+                      div«Price» [x975 y888 121x24] op:0.9 tf:none
+
+##### 10 Video
+        div [x138 y800 483x15] op:0.8 tf:none
+
+##### 11 Sell with us
+        div [x92 y220 500x15] op:0.8 tf:none
+              div«black text» [x951 y301 136x22] op:0 tf:none
+                  div«Arrow Icon» [x1166 y296 31x31] op:1 tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0)
+              div [x152 y533 309x88] op:0.8 tf:none
+              div [x601 y533 309x88] op:0.8 tf:none
+              div [x1051 y533 309x88] op:0.8 tf:none
+              div«Title» [x250 y797 286x24] op:0.75 tf:none
+              div«Title» [x577 y797 286x24] op:0.75 tf:none
+              div«Title» [x904 y797 286x24] op:0.75 tf:none
+
+##### 12 Blog
+        div [x86 y180 500x15] op:0.7 tf:none
+            div«black text» [x1136 y291 115x22] op:0 tf:none
+                div«Arrow Icon» [x1351 y286 31x31] op:1 tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0)
+                div [x74 y691 407x17] op:0.65 tf:none
+                div [x529 y691 407x17] op:0.65 tf:none
+                div [x983 y691 407x17] op:0.65 tf:none
+
+##### 13 Contact
+      div [x82 y332 400x73] op:0.75 tf:none
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+      input [x756 y210 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+
+##### 14 Desktop
+                  svg«2» [x358 y234 18x18] op:1 tf:matrix(1, 0, 0, 1, -9, -9)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+            input [x131 y243 0x0] op:1 tf:matrix(0, 0, 0, 0, 0, 0)
+          div [x50 y275 476x18] op:0.65 tf:none
+          div [x586 y140 159x20] op:0.6 tf:none
+                      div«Bottom» [x586 y221 278x18] op:1 tf:matrix(1, 0, 0, 1, -138.852, 0)
+                      div«Bottom» [x586 y248 247x18] op:1 tf:matrix(1, 0, 0, 1, -123.508, 0)
+                      div«Bottom» [x586 y274 229x18] op:1 tf:matrix(1, 0, 0, 1, -114.578, 0)
+                      div«Bottom» [x586 y301 249x18] op:1 tf:matrix(1, 0, 0, 1, -124.656, 0)
+                      div«Bottom» [x586 y328 277x18] op:1 tf:matrix(1, 0, 0, 1, -138.414, 0)
+                      div«Bottom» [x1013 y221 232x18] op:1 tf:matrix(1, 0, 0, 1, -115.781, 0)
+                      div«Bottom» [x1013 y248 246x18] op:1 tf:matrix(1, 0, 0, 1, -122.883, 0)
+                      div«Bottom» [x1013 y274 246x18] op:1 tf:matrix(1, 0, 0, 1, -123.031, 0)
+                      div«Bottom» [x1013 y301 272x18] op:1 tf:matrix(1, 0, 0, 1, -135.82, 0)
+                      div«Bottom» [x1013 y328 257x18] op:1 tf:matrix(1, 0, 0, 1, -128.43, 0)
+          div [x586 y510 45x20] op:0.6 tf:none
+                div [x586 y591 44x18] op:1 tf:matrix(1, 0, 0, 1, -21.8203, 0)
+                div [x586 y618 82x18] op:1 tf:matrix(1, 0, 0, 1, -40.8516, 0)
+                div [x586 y645 62x18] op:1 tf:matrix(1, 0, 0, 1, -30.8125, 0)
+                div [x586 y671 94x18] op:1 tf:matrix(1, 0, 0, 1, -47.2188, 0)
+                div [x586 y698 67x18] op:1 tf:matrix(1, 0, 0, 1, -33.5156, 0)
+                div [x586 y724 59x18] op:1 tf:matrix(1, 0, 0, 1, -29.625, 0)
+          div [x854 y510 45x20] op:0.6 tf:none
+                div [x854 y591 53x18] op:1 tf:matrix(1, 0, 0, 1, -26.4297, 0)
+                div [x854 y618 34x18] op:1 tf:matrix(1, 0, 0, 1, -16.7812, 0)
+                div [x854 y645 85x18] op:1 tf:matrix(1, 0, 0, 1, -42.4688, 0)
+                div [x854 y671 74x18] op:1 tf:matrix(1, 0, 0, 1, -36.9219, 0)
+                div [x854 y698 29x18] op:1 tf:matrix(1, 0, 0, 1, -14.5469, 0)
+          div [x1122 y510 66x20] op:0.6 tf:none
+                div [x1122 y591 52x18] op:1 tf:matrix(1, 0, 0, 1, -25.9766, 0)
+                div [x1122 y618 72x18] op:1 tf:matrix(1, 0, 0, 1, -35.9453, 0)
+                div [x1122 y645 62x18] op:1 tf:matrix(1, 0, 0, 1, -30.9688, 0)
+                div [x1122 y671 74x18] op:1 tf:matrix(1, 0, 0, 1, -37.0859, 0)
+                div [x1122 y698 46x18] op:1 tf:matrix(1, 0, 0, 1, -22.7969, 0)

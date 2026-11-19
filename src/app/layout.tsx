@@ -1,20 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Spectral } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const spectral = Spectral({
+  variable: "--font-spectral",
   subsets: ["latin"],
+  weight: ["300", "400"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const tasa = localFont({
+  variable: "--font-tasa",
+  src: "../fonts/TASAOrbiter-Variable.woff2",
+  weight: "400 800",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "Ashford & Co — Real Estate Framer Template",
+  description:
+    "Explore a curated selection of premium properties across the most desirable markets—carefully chosen for lifestyle, value, and long-term investment potential.",
+  icons: {
+    icon: "/seo/favicon.png",
+    apple: "/seo/apple-touch-icon.png",
+  },
+  openGraph: {
+    title: "Ashford & Co — Real Estate Framer Template",
+    images: ["/seo/og-image.webp"],
+  },
 };
 
 export default function RootLayout({
@@ -23,11 +37,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en" className={`${spectral.variable} ${tasa.variable} antialiased`}>
+      <body className="bg-ink text-white">{children}</body>
     </html>
   );
 }

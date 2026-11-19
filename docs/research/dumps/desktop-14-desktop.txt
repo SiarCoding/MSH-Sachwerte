@@ -1,0 +1,291 @@
+# Desktop top=13748 h=929 (viewport desktop 1440px)
+footer«Desktop» [x0 y0 1440x929] bg:rgb(8, 8, 8) | pad:0px 40px | flex:column gap80px j:center a:center | ov:hidden | tr:all
+  div«Container» [x50 y0 1340x929] pad:140px 0px 0px | flex:column gap130px j:center a:center | tr:all
+    div«Top» [x50 y140 1340x180] flex:row gap80px 60px j:center a:flex-start | ov:hidden | tr:all
+      div«Left Content» [x50 y140 476x152] flex:column gap22px j:flex-start a:flex-start | tr:all
+        div [x50 y140 476x60] flex:column gapnormal j:flex-start a:normal | tr:all
+          h6 [x50 y140 476x60] "Insights on market trends, opportunities, and key movements" | SERIF 25px/30px w300 ls-1.25px rgb(255, 255, 255) | tr:all
+        div [x50 y222 476x70] flex:column gap11px j:center a:flex-start | tr:all
+          form [x50 y222 340x42] bg:rgb(8, 8, 8) | rad:8px | pad:4px | flex:row gap4px j:flex-start a:center | ov:hidden | tr:all
+            label [x54 y226 290x34] flex:column gap10px j:flex-start a:flex-start | tr:all
+              div [x54 y226 290x34] pad:8px 2px 8px 14px | flex:row gapnormal j:normal a:center | ov:hidden | tr:background, box-shadow
+                input [x68 y234 274x18] ov:clip | tr:all | INPUT ph="Your email " SANS 16px rgb(255, 255, 255)
+            div [x348 y226 38x34] tr:all
+              button«Default» [x348 y226 38x34] flex:row gap0px j:center a:center | tr:all
+                div [x350 y226 34x34] bg:rgba(255, 255, 255, 0.08) | rad:6px | flex:row gap10px j:center a:center | ov:clip | tr:all
+                  svg [x335 y256 18x18] color:rgb(0, 0, 0)
+                  svg [x358 y234 18x18] color:rgb(0, 0, 0) tf:matrix(1, 0, 0, 1, -9, -9)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+            input [x131 y243 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+          div [x50 y275 476x18] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+            p [x50 y275 476x18] "Your data is handled with discretion" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) align:left | tr:all
+      div«Right» [x586 y140 804x180] flex:row gap10px j:flex-start a:center | tr:all
+        div«Footer Column» [x586 y140 804x180] flex:column gap28px j:center a:flex-start | ov:hidden | tr:all
+          div [x586 y140 159x20] flex:column gapnormal j:flex-start a:normal | op:0.6 | tr:all
+            p [x586 y140 159x20] "Common searches" | SANSVAR 15px/20.25px w400 ls0.3px rgb(255, 255, 255) uppercase | tr:all
+          div [x586 y188 804x132] flex:row gap50px j:flex-start a:flex-start | tr:all
+            div«Type» [x586 y188 377x132] flex:row gap10px j:flex-start a:center | tr:all
+              div [x586 y188 278x132] flex:column gap1px j:center a:flex-start | tr:all
+                div [x586 y188 278x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x586 y188 278x26] tr:all
+                    a«Type» [x586 y188 278x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./type/apartment
+                      div«Top» [x586 y192 278x18] flex:row gap4px j:center a:center | tr:all
+                        div [x669 y192 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x669 y192 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y192 79x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y192 79x18] "Apartment" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x586 y221 278x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -138.852, 0) | z:1 | tr:all
+                        div [x669 y221 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x669 y221 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y221 79x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y221 79x18] "Apartment" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y215 247x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x586 y215 247x26] tr:all
+                    a«Type» [x586 y215 247x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./type/condo
+                      div«Top» [x586 y219 247x18] flex:row gap4px j:center a:center | tr:all
+                        div [x639 y219 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x639 y219 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y219 49x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y219 49x18] "Condo" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x586 y248 247x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -123.508, 0) | z:1 | tr:all
+                        div [x639 y248 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x639 y248 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y248 49x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y248 49x18] "Condo" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y241 229x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x586 y241 229x26] tr:all
+                    a«Type» [x586 y241 229x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./type/villa
+                      div«Top» [x586 y245 229x18] flex:row gap4px j:center a:center | tr:all
+                        div [x621 y245 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x621 y245 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y245 31x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y245 31x18] "Villa" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x586 y274 229x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -114.578, 0) | z:1 | tr:all
+                        div [x621 y274 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x621 y274 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y274 31x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y274 31x18] "Villa" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y268 249x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x586 y268 249x26] tr:all
+                    a«Type» [x586 y268 249x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./type/duplex
+                      div«Top» [x586 y272 249x18] flex:row gap4px j:center a:center | tr:all
+                        div [x641 y272 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x641 y272 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y272 51x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y272 51x18] "Duplex" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x586 y301 249x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -124.656, 0) | z:1 | tr:all
+                        div [x641 y301 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x641 y301 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y301 51x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y301 51x18] "Duplex" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y295 277x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x586 y295 277x26] tr:all
+                    a«Type» [x586 y295 277x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./type/penthouse
+                      div«Top» [x586 y299 277x18] flex:row gap4px j:center a:center | tr:all
+                        div [x669 y299 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x669 y299 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y299 79x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y299 79x18] "Penthouse" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x586 y328 277x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -138.414, 0) | z:1 | tr:all
+                        div [x668 y328 194x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x668 y328 194x18] "for sale & rent in California" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x586 y328 79x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x586 y328 79x18] "Penthouse" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div«Cities» [x1013 y188 377x132] flex:row gap10px j:flex-start a:center | tr:all
+              div [x1013 y188 272x132] flex:column gap1px j:center a:flex-start | tr:all
+                div [x1013 y188 232x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x1013 y188 232x26] tr:all
+                    a«City» [x1013 y188 232x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./city/san-diego
+                      div«Top» [x1013 y192 232x18] flex:row gap4px j:center a:center | tr:all
+                        div [x1013 y192 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y192 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y192 75x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y192 75x18] "San Diego" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x1013 y221 232x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -115.781, 0) | z:1 | tr:all
+                        div [x1013 y221 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y221 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y221 75x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y221 75x18] "San Diego" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1013 y215 246x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x1013 y215 246x26] tr:all
+                    a«City» [x1013 y215 246x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./city/los-angeles
+                      div«Top» [x1013 y219 246x18] flex:row gap4px j:center a:center | tr:all
+                        div [x1013 y219 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y219 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y219 90x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y219 90x18] "Los Angeles" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x1013 y248 246x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -122.883, 0) | z:1 | tr:all
+                        div [x1013 y248 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y248 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y248 90x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y248 90x18] "Los Angeles" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1013 y241 246x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x1013 y241 246x26] tr:all
+                    a«City» [x1013 y241 246x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./city/beverly-hills
+                      div«Top» [x1013 y245 246x18] flex:row gap4px j:center a:center | tr:all
+                        div [x1013 y245 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y245 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y245 90x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y245 90x18] "Beverly Hills" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x1013 y274 246x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -123.031, 0) | z:1 | tr:all
+                        div [x1013 y274 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y274 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y274 90x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y274 90x18] "Beverly Hills" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1013 y268 272x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x1013 y268 272x26] tr:all
+                    a«City» [x1013 y268 272x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./city/newport-beach
+                      div«Top» [x1013 y272 272x18] flex:row gap4px j:center a:center | tr:all
+                        div [x1013 y272 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y272 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y272 116x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y272 116x18] "Newport Beach" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x1013 y301 272x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -135.82, 0) | z:1 | tr:all
+                        div [x1013 y301 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y301 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y301 116x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y301 116x18] "Newport Beach" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1013 y295 257x26] flex:row gap10px j:flex-start a:center | tr:all
+                  div [x1013 y295 257x26] tr:all
+                    a«City» [x1013 y295 257x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all | href:./city/santa-monica
+                      div«Top» [x1013 y299 257x18] flex:row gap4px j:center a:center | tr:all
+                        div [x1013 y299 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y299 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y299 101x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y299 101x18] "Santa Monica" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Bottom» [x1013 y328 257x18] flex:row gap4px j:center a:center | tf:matrix(1, 0, 0, 1, -128.43, 0) | z:1 | tr:all
+                        div [x1013 y328 152x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1013 y328 152x18] "Properties for sale in" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div [x1169 y328 101x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                          p [x1169 y328 101x18] "Santa Monica" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+    div«Middle» [x50 y450 1340x267] pad:60px 0px 0px | flex:row gap60px j:center a:flex-end | ov:hidden | tr:all
+      div«Left» [x50 y524 476x193] flex:column gap48px j:center a:flex-start | tr:all
+        div [x50 y524 64x66] tr:all
+          a«Icon» [x50 y524 64x66] pad:2px 0px 0px | flex:row gap4px j:center a:flex-start | tr:all | href:./
+            div«Vector» [x50 y526 64x64] tr:all
+              div [x50 y526 64x64] tr:all
+                svg [x50 y526 64x64] color:rgb(0, 0, 0)
+        div [x50 y638 400x79] flex:column gapnormal j:flex-start a:normal | tr:all
+          h6 [x50 y638 400x79] "Ashford & Co represents exceptional properties across California—connecting clients with opportunities worth pursuing." | SERIF 22px/26.4px w300 ls-1.1px rgb(255, 255, 255) align:left | tr:all
+      div«Right Content» [x586 y510 804x207] grid:268px 268px 268px rows:206.812px gap80px 0px | ov:hidden | tr:all
+        div«Footer Column» [x586 y510 268x207] flex:column gap28px j:center a:flex-start | ov:hidden | tr:all
+          div [x586 y510 45x20] flex:column gapnormal j:flex-start a:normal | op:0.6 | tr:all
+            p [x586 y510 45x20] "Menu" | SANSVAR 15px/20.25px w400 ls0.3px rgb(255, 255, 255) uppercase | tr:all
+          div«Footer Links» [x586 y558 94x159] flex:column gap1px j:center a:flex-start | ov:hidden | tr:all
+            div [x586 y558 44x26] tr:all
+              a«White left» [x586 y558 44x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./
+                div [x586 y562 44x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y562 44x18] "Home" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y591 44x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -21.8203, 0) | z:1 | tr:all
+                  p [x586 y591 44x18] "Home" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x586 y585 82x26] tr:all
+              a«White left» [x586 y585 82x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./listings
+                div [x586 y589 82x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y589 82x18] "Buy & Rent" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y618 82x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -40.8516, 0) | z:1 | tr:all
+                  p [x586 y618 82x18] "Buy & Rent" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x586 y612 62x26] tr:all
+              a«White left» [x586 y612 62x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./off-plan
+                div [x586 y616 62x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y616 62x18] "Off-plan" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y645 62x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -30.8125, 0) | z:1 | tr:all
+                  p [x586 y645 62x18] "Off-plan" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x586 y638 94x26] tr:all
+              a«White left» [x586 y638 94x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./sell
+                div [x586 y642 94x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y642 94x18] "Sell property" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y671 94x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -47.2188, 0) | z:1 | tr:all
+                  p [x586 y671 94x18] "Sell property" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x586 y665 67x26] tr:all
+              a«White left» [x586 y665 67x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./about
+                div [x586 y669 67x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y669 67x18] "About us" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y698 67x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -33.5156, 0) | z:1 | tr:all
+                  p [x586 y698 67x18] "About us" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x586 y691 59x26] tr:all
+              a«White left» [x586 y691 59x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./contact
+                div [x586 y695 59x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x586 y695 59x18] "Contact" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x586 y724 59x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -29.625, 0) | z:1 | tr:all
+                  p [x586 y724 59x18] "Contact" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+        div«Footer Column» [x854 y510 268x180] flex:column gap28px j:center a:flex-start | ov:hidden | tr:all
+          div [x854 y510 45x20] flex:column gapnormal j:flex-start a:normal | op:0.6 | tr:all
+            p [x854 y510 45x20] "Menu" | SANSVAR 15px/20.25px w400 ls0.3px rgb(255, 255, 255) uppercase | tr:all
+          div«Footer Links» [x854 y558 85x132] flex:column gap1px j:center a:flex-start | ov:hidden | tr:all
+            div [x854 y558 53x26] tr:all
+              a«White left» [x854 y558 53x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./about#team
+                div [x854 y562 53x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x854 y562 53x18] "Agents" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x854 y591 53x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -26.4297, 0) | z:1 | tr:all
+                  p [x854 y591 53x18] "Agents" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x854 y585 34x26] tr:all
+              a«White left» [x854 y585 34x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./blog
+                div [x854 y589 34x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x854 y589 34x18] "Blog" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x854 y618 34x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -16.7812, 0) | z:1 | tr:all
+                  p [x854 y618 34x18] "Blog" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x854 y612 85x26] tr:all
+              a«White left» [x854 y612 85x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./agents/daniel-ashford
+                div [x854 y616 85x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x854 y616 85x18] "Agent CMS" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x854 y645 85x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -42.4688, 0) | z:1 | tr:all
+                  p [x854 y645 85x18] "Agent CMS" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x854 y638 74x26] tr:all
+              a«White left» [x854 y638 74x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./blog/a-clear-breakdown-of-the-luxury-home-buying-process
+                div [x854 y642 74x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x854 y642 74x18] "Blog CMS" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x854 y671 74x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -36.9219, 0) | z:1 | tr:all
+                  p [x854 y671 74x18] "Blog CMS" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x854 y665 29x26] tr:all
+              a«White left» [x854 y665 29x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:./404
+                div [x854 y669 29x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x854 y669 29x18] "404" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x854 y698 29x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -14.5469, 0) | z:1 | tr:all
+                  p [x854 y698 29x18] "404" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+        div«Footer Column» [x1122 y510 268x180] flex:column gap28px j:center a:flex-start | ov:hidden | tr:all
+          div [x1122 y510 66x20] flex:column gapnormal j:flex-start a:normal | op:0.6 | tr:all
+            p [x1122 y510 66x20] "Socials" | SANSVAR 15px/20.25px w400 ls0.3px rgb(255, 255, 255) uppercase | tr:all
+          div«Footer Links» [x1122 y558 74x132] flex:column gap1px j:center a:flex-start | ov:hidden | tr:all
+            div [x1122 y558 52x26] tr:all
+              a«White left» [x1122 y558 52x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:https://x.com
+                div [x1122 y562 52x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x1122 y562 52x18] "Twitter" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1122 y591 52x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -25.9766, 0) | z:1 | tr:all
+                  p [x1122 y591 52x18] "Twitter" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x1122 y585 72x26] tr:all
+              a«White left» [x1122 y585 72x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:https://facebook.com
+                div [x1122 y589 72x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x1122 y589 72x18] "Facebook" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1122 y618 72x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -35.9453, 0) | z:1 | tr:all
+                  p [x1122 y618 72x18] "Facebook" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x1122 y612 62x26] tr:all
+              a«White left» [x1122 y612 62x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:https://LinkedIn.com
+                div [x1122 y616 62x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x1122 y616 62x18] "LinkedIn" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1122 y645 62x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -30.9688, 0) | z:1 | tr:all
+                  p [x1122 y645 62x18] "LinkedIn" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x1122 y638 74x26] tr:all
+              a«White left» [x1122 y638 74x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:https://Instagram.com
+                div [x1122 y642 74x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x1122 y642 74x18] "Instagram" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1122 y671 74x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -37.0859, 0) | z:1 | tr:all
+                  p [x1122 y671 74x18] "Instagram" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+            div [x1122 y665 46x26] tr:all
+              a«White left» [x1122 y665 46x26] bg:rgba(255, 255, 255, 0) | rad:8px | pad:4px 0px | flex:row gap10px j:center a:center | ov:hidden | tr:all | href:https://tiktok.com
+                div [x1122 y669 46x18] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x1122 y669 46x18] "Tiktok" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x1122 y698 46x18] flex:column gapnormal j:flex-start a:normal | tf:matrix(1, 0, 0, 1, -22.7969, 0) | z:1 | tr:all
+                  p [x1122 y698 46x18] "Tiktok" | SANS 16px/17.6px w400 lsnormal rgb(255, 255, 255) | tr:all
+    div«Bottom Footer» [x50 y847 1340x82] pad:30px 0px | flex:row gap10px j:center a:center | tr:all
+      div«Copyright Wrapper» [x50 y877 1340x22] flex:row gap32px j:center a:center | tr:all
+        div [x596 y877 248x22] flex:column gapnormal j:flex-start a:normal | tr:all
+          p [x596 y877 248x22] "© Copyright Ashford & Co. 2026" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all

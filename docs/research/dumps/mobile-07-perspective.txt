@@ -1,0 +1,21 @@
+# Perspective top=6077 h=1309 (viewport mobile 390px)
+section«Perspective» [x0 y0 390x1309] bg:rgb(255, 255, 255) | flex:column gap10px j:center a:center | ov:hidden | z:1 | tr:all
+  div«Container» [x0 y0 390x1309] pad:120px 15px 100px | flex:row gap10px j:center a:center | z:1 | tr:all
+    div«Content» [x15 y120 360x1089] pad:0px 0px 80px | flex:column gap60px j:center a:center | z:1 | tr:all
+      div«Header» [x15 y120 360x329] pad:0px 0px 0px 30px | flex:column gap20px j:center a:flex-start | tr:all
+        div«Line» [x15 y120 1x329] bgi:linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 100%) | ov:clip | z:1 | tr:all
+        div«Content» [x45 y120 330x241] flex:column gap7px j:center a:flex-start | tr:all
+          div [x45 y120 330x18] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+            p [x45 y120 330x18] "Our perspective" | SANSVAR 13px/17.55px w400 ls0.26px rgb(8, 8, 8) uppercase | tr:all
+          div [x45 y145 330x216] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x45 y145 330x216] "Defined by detail, shaped by experience & guided by market understanding" | SERIF 40px/43.2px w300 ls-2px rgb(8, 8, 8) | tr:all
+        div [x45 y381 330x69] flex:column gapnormal j:flex-start a:normal | op:0.9 | tr:all
+          p [x45 y381 330x69] "Every property is presented with intent—balancing design, positioning, and timing to achieve the strongest possible outcome." | SANS 17px/22.95px w400 ls-0.34px rgb(8, 8, 8) align:left | tr:all
+      div [x0 y-100 0x0] tr:all
+        div«Images» [x15 y509 360x620] flex:column gap20px j:flex-start a:flex-start | ov:clip | z:1 | tr:all
+          div«Image» [x15 y509 360x300] ov:clip | tr:all
+            div [x15 y509 360x300] tr:all
+              img [x15 y509 360x300] ov:clip | tr:all | IMG JEIynePa5vZ213CM888aa6UKFs.webp fit:cover 50% 50%
+          div«Image» [x15 y829 360x300] ov:clip | tr:all
+            div [x15 y829 360x300] tr:all
+              img [x15 y829 360x300] ov:clip | tr:all | IMG l2LfszYuiVqMJi1st91eEdn5XwY.jpg fit:cover 50% 50%

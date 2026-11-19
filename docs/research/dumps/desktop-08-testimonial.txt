@@ -1,0 +1,39 @@
+# Testimonial top=7571 h=918 (viewport desktop 1440px)
+section«Testimonial» [x0 y0 1440x918] bg:rgb(8, 8, 8) | pad:120px 40px 90px | flex:column gap10px j:center a:center | tr:all
+  div«Inner» [x50 y120 1340x708] flex:column gap80px j:center a:center | tr:all
+    div [x0 y-100 0x0] tr:all
+      div [x50 y120 1340x48] tr:all
+        div«Dark» [x50 y120 1340x48] pad:30px 0px 0px | flex:row gap10px j:flex-start a:center | ov:clip | tr:all
+          div [x50 y150 1340x18] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+            p [x50 y150 1340x18] "WHAT OUR CLIENTS SAY" | SANSVAR 15px/18px w400 ls0.3px rgb(255, 255, 255) uppercase | tr:all
+    div [x0 y-100 0x0] tr:all
+      div [x50 y248 1340x580] tr:all
+        div«Desktop 1» [x50 y248 1340x580] bg:rgb(8, 8, 8) | flex:row gap0px j:flex-start a:center | tr:all
+          div [x50 y248 650x580] tr:all
+            div«Daniela Collins» [x50 y248 650x580] flex:column gap0px j:flex-end a:center | ov:hidden | tr:all
+              div«Image» [x50 y248 650x580] ov:clip | tr:all
+                div [x50 y248 650x580] ov:clip | tr:all
+                  div [x50 y248 650x580] tr:all
+                    img [x50 y248 650x580] ov:clip | tr:all | IMG qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp fit:cover 50% 50%
+          div«Text» [x700 y248 690x580] pad:20px | flex:row gap0px j:center a:center | ov:hidden | tr:all
+            div«Content» [x720 y268 650x540] flex:column gapnormal j:space-between a:flex-start | tr:all
+              div«Text» [x720 y268 650x381] flex:column gap32px j:flex-start a:flex-start | ov:hidden | tr:all
+                div [x720 y268 650x297] flex:column gap8px j:center a:flex-start | tr:all
+                  svg [x720 y268 80x80] color:rgb(0, 0, 0)
+                  div«From the first session to the last, the process was smooth and highly impactful. The insights and strategies provided helped me achieve more than I initially expected.» [x720 y356 650x209] flex:column gapnormal j:flex-start a:normal | tr:all
+                    h4 [x720 y356 650x209] "Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish." | SERIF 38px/41.8px w300 ls-1.9px rgb(255, 255, 255) | tr:all
+                div«Review From» [x720 y597 650x52] flex:column gap2px j:flex-start a:flex-start | ov:hidden | tr:all
+                  div«Daniel Foster» [x720 y597 650x26] flex:column gapnormal j:flex-start a:normal | tr:all
+                    p [x720 y597 650x26] "Daniela Collins" | SANS 20px/26px w400 ls-0.5px rgb(255, 255, 255) align:left | tr:all
+                  div«Product Manager» [x720 y625 650x24] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                    p [x720 y625 650x24] "Founder & Investor" | SANS 18px/24.3px w400 ls-0.36px rgb(255, 255, 255) align:left | tr:all
+              div«Clients» [x720 y772 135x36] flex:row gap12px j:flex-start a:flex-start | tr:all
+                div«1» [x720 y772 37x37] rad:50px | pad:7px | flex:column gap10px j:center a:center | ov:clip | tr:all
+                  div«Caption» [x735 y778 7x26] flex:column gapnormal j:flex-start a:normal | tr:all
+                    p [x735 y778 7x26] "1" | SANS 20px/26px w400 ls-0.5px rgb(255, 255, 255) align:left | tr:all
+                div«2» [x769 y772 37x37] rad:50px | pad:7px | flex:column gap10px j:center a:center | op:0.3 | ov:clip | tr:all
+                  div«Caption» [x782 y778 11x26] flex:column gapnormal j:flex-start a:normal | tr:all
+                    p [x782 y778 11x26] "2" | SANS 20px/26px w400 ls-0.5px rgb(255, 255, 255) align:left | tr:all
+                div«3» [x818 y772 37x37] rad:50px | pad:7px | flex:column gap10px j:center a:center | op:0.3 | ov:clip | tr:all
+                  div«Caption» [x831 y778 11x26] flex:column gapnormal j:flex-start a:normal | tr:all
+                    p [x831 y778 11x26] "3" | SANS 20px/26px w400 ls-0.5px rgb(255, 255, 255) align:left | tr:all

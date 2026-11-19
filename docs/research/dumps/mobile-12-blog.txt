@@ -1,0 +1,52 @@
+# Blog top=12578 h=1282 (viewport mobile 390px)
+section«Blog» [x0 y0 390x1282] bg:rgb(255, 255, 255) | pad:48px 15px 80px | flex:column gap0px j:center a:center | z:1 | tr:all
+  div«Container» [x15 y48 360x1154] pad:80px 0px 0px | flex:column gap50px j:center a:center | z:1 | tr:all
+    div«Line» [x15 y48 360x1] bg:rgba(22, 35, 27, 0.16) | ov:clip | z:1 | tr:all
+    div«Header» [x15 y128 360x212] pad:0px 0px 0px 30px | flex:column gap24px j:center a:flex-start | tr:all
+      div«Line» [x15 y128 1x212] bgi:linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 100%) | ov:clip | z:1 | tr:all
+      div«Content» [x45 y128 330x142] flex:column gap7px j:center a:flex-start | tr:all
+        div [x45 y128 330x15] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+          p [x45 y128 330x15] "latest BLOG" | SANSVAR 13px/15px w400 ls0.52px rgb(8, 8, 8) uppercase | tr:all
+        div [x45 y150 330x120] flex:column gapnormal j:flex-start a:normal | tr:all
+          h2 [x45 y150 330x120] "Insights on real estate and market trends" | SERIF 40px/40px w300 ls-2.2px rgb(8, 8, 8) align:left | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x45 y294 275x46] tr:all
+          a«Button» [x45 y294 275x46] rad:100px | pad:6px 6px 6px 21px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all | href:./blog
+            div«white text» [x66 y306 115x22] flex:column gapnormal j:flex-start a:normal | z:2 | tr:all
+              p [x66 y306 115x22] "See all insights" | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+            div«black text» [x66 y306 115x22] flex:column gapnormal j:flex-start a:normal | op:0 | z:2 | tr:all
+              p [x66 y306 115x22] "See all insights" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+            div«Circle Wrapper» [x280 y300 34x34] flex:row gap10px j:center a:center | tr:all
+              div«circle» [x280 y300 34x34] bg:rgb(8, 8, 8) | rad:50% | ov:hidden | z:2 | tr:all
+                div«Arrow Icon» [x281 y301 31x31] tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) | tr:all
+                  div [x0 y-100 0x0] tr:all
+                    svg [x281 y301 31x31] color:rgb(255, 255, 255)
+              div«circle transition» [x279 y299 35x35] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:1 | tr:all
+    div [x15 y390 360x812] grid:360px rows:390px 390px gap32px 24px | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x15 y390 360x390] tr:all
+          a«Default» [x15 y390 360x390] pad:0px 0px 0px 24px | flex:column gap16px j:flex-start a:center | tr:all | href:./blog/what-buyers-should-know-before-purchasing-in-california
+            div«Line» [x15 y390 1x390] bg:rgba(22, 35, 27, 0.16) | z:1 | tr:all
+            div«Image Wrapper» [x39 y390 336x290] flex:row gap10px j:center a:center | ov:hidden | tr:all
+              div [x39 y390 336x290] tr:all
+                div [x39 y390 336x290] tr:all
+                  img [x39 y390 336x290] ov:clip | tr:all | IMG iyWPfoujjFci1pxrLym7QP5L7s.png fit:cover 50% 50%
+            div«Content» [x39 y696 336x80] flex:column gap8px j:center a:flex-start | tr:all
+              div«Info Wrap» [x39 y696 336x17] flex:row gap10px j:center a:flex-start | tr:all
+                div [x39 y696 336x17] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+                  p [x39 y696 336x17] "Sep 5, 2024" | SANSVAR 14px/16.8px w400 lsnormal rgb(8, 8, 8) | tr:all
+              div [x39 y721 319x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h6 [x39 y721 319x55] "What buyers should know before purchasing in California" | SERIF 23px/27.6px w300 ls-1.15px rgb(8, 8, 8) | tr:all
+        div [x15 y812 360x390] tr:all
+          a«Default» [x15 y812 360x390] pad:0px 0px 0px 24px | flex:column gap16px j:flex-start a:center | tr:all | href:./blog/how-to-position-your-home-to-achieve-good-sale-outcome
+            div«Line» [x15 y812 1x390] bg:rgba(22, 35, 27, 0.16) | z:1 | tr:all
+            div«Image Wrapper» [x39 y812 336x290] flex:row gap10px j:center a:center | ov:hidden | tr:all
+              div [x39 y812 336x290] tr:all
+                div [x39 y812 336x290] tr:all
+                  img [x39 y812 336x290] ov:clip | tr:all | IMG Rxy43BQXjxcnfk2YalrVdd0U.webp fit:cover 50% 50%
+            div«Content» [x39 y1118 336x80] flex:column gap8px j:center a:flex-start | tr:all
+              div«Info Wrap» [x39 y1118 336x17] flex:row gap10px j:center a:flex-start | tr:all
+                div [x39 y1118 336x17] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+                  p [x39 y1118 336x17] "Jun 19, 2025" | SANSVAR 14px/16.8px w400 lsnormal rgb(8, 8, 8) | tr:all
+              div [x39 y1143 319x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h6 [x39 y1143 319x55] "How to position your home to achieve good sale outcome" | SERIF 23px/27.6px w300 ls-1.15px rgb(8, 8, 8) | tr:all

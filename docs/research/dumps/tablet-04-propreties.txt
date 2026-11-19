@@ -1,0 +1,97 @@
+# Propreties top=2207 h=982 (viewport tablet 1024px)
+section«Propreties» [x0 y0 1024x982] bg:rgb(8, 8, 8) | pad:120px 40px 150px | flex:column gap10px j:center a:center | tr:all
+  div«Inner» [x40 y120 944x712] flex:column gap40px j:center a:center | tr:all
+    div«Content» [x40 y120 944x126] flex:column gap8px j:center a:center | ov:hidden | tr:all
+      div«Top» [x40 y120 944x80] flex:column gap14px j:center a:center | tr:all
+        div [x40 y120 944x20] flex:column gapnormal j:flex-start a:normal | tr:all
+          p [x40 y120 944x20] "/ to buy" | SANSVAR 15px/20.25px w400 ls0.3px rgb(230, 189, 151) uppercase align:center | tr:all
+        div [x40 y154 944x46] flex:column gapnormal j:flex-start a:normal | tr:all
+          h2 [x40 y154 944x46] "Featured listings" | SERIF 46px/46px w300 ls-2.53px rgb(255, 255, 255) align:center | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x262 y208 500x38] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+          p [x262 y208 500x38] "Explore a curated selection of premium properties across the most desirable markets—carefully chosen for lifestyle." | SANS 14px/18.9px w400 ls-0.28px rgb(255, 255, 255) align:center | tr:all
+    div«Properties» [x40 y286 944x546] flex:column gap40px j:center a:center | tr:all
+      div«Button» [x40 y286 944x46] flex:row gap10px j:flex-end a:center | ov:clip | tr:all
+        div [x0 y-100 0x0] tr:all
+          div [x709 y286 275x46] tr:all
+            a«Button» [x709 y286 275x46] rad:100px | pad:6px 6px 6px 21px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all | href:./listings
+              div«white text» [x730 y298 110x22] flex:column gapnormal j:flex-start a:normal | z:2 | tr:all
+                p [x730 y298 110x22] "See all listings" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+              div«black text» [x730 y298 110x22] flex:column gapnormal j:flex-start a:normal | op:0 | z:2 | tr:all
+                p [x730 y298 110x22] "See all listings" | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+              div«Circle Wrapper» [x944 y292 34x34] flex:row gap10px j:center a:center | tr:all
+                div«circle» [x944 y292 34x34] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:2 | tr:all
+                  div«Arrow Icon» [x945 y294 31x31] tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) | tr:all
+                    div [x0 y-100 0x0] tr:all
+                      svg [x945 y294 31x31] color:rgb(8, 8, 8)
+                div«circle transition» [x943 y291 35x35] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:1 | tr:all
+      div«Listings» [x40 y372 944x460] flex:row gap30px j:center a:flex-start | tr:all
+        div [x0 y-100 0x0] tr:all
+          div [x40 y372 457x460] tr:all
+            a«Main» [x40 y372 457x460] flex:column gap18px j:flex-end a:flex-start | tr:all | href:./listings/forest-hills-apartment
+              div«Top» [x40 y372 457x340] flex:row gap10px j:center a:center | ov:hidden | tr:all
+                div«Image» [x40 y372 457x340] ov:hidden | tr:all
+                  div [x40 y372 457x340] tr:all
+                    img [x40 y372 457x340] ov:clip | tr:all | IMG N03GFQuGkoPsLDcLEbxRIUSnWWc.webp fit:cover 50% 50%
+              div«Content Wrap» [x40 y730 457x102] flex:column gap0px j:center a:center | tr:all
+                div«Container» [x40 y730 457x102] pad:0px 12px | flex:column gap14px j:center a:center | tr:all
+                  div«Title» [x52 y730 433x102] flex:column gap24px j:flex-start a:flex-start | ov:hidden | tr:all
+                    div«Wrapper» [x52 y730 433x54] flex:column gap6px j:flex-start a:flex-start | tr:all
+                      div«Location» [x52 y730 144x17] flex:row gap6px j:flex-start a:center | op:0.85 | ov:hidden | tr:all
+                        div [x52 y732 12x12] op:0.75 | tr:all
+                          div [x0 y-100 0x0] tr:all
+                            svg [x52 y732 12x12] color:rgb(255, 255, 255)
+                        div«Text» [x70 y730 126x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                          p [x70 y730 126x17] "Bel Air, Los Angeles" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Title» [x52 y753 433x31] flex:column gapnormal j:flex-start a:normal | tr:all
+                        h5 [x52 y753 433x31] "Forest hills apartment" | SERIF 28px/30.8px w300 ls-1.4px rgb(255, 255, 255) | tr:all
+                    div [x52 y808 433x25] flex:row gap24px j:center a:center | tr:all
+                      div«Features» [x52 y808 317x25] flex:row gap10px j:flex-start a:flex-start | ov:hidden | tr:all
+                        div«1» [x52 y808 85x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div [x62 y813 14x14] op:0.9 | tr:all
+                            div [x0 y-100 0x0] tr:all
+                              svg [x62 y813 14x14] color:rgb(255, 255, 255)
+                          div«Text» [x82 y812 45x17] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                            p [x82 y812 45x17] "3 Beds" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div«2» [x147 y808 89x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div [x157 y813 14x14] op:0.9 | tr:all
+                            div [x0 y-100 0x0] tr:all
+                              svg [x157 y813 14x14] color:rgb(255, 255, 255)
+                          div«Text» [x177 y812 49x17] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                            p [x177 y812 49x17] "3 Baths" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Price» [x393 y809 92x22] flex:column gapnormal j:flex-start a:normal | tr:all
+                        p [x393 y809 92x22] "$462,000" | SANSVAR 18px/21.6px w400 ls1.26px rgb(255, 255, 255) | tr:all
+          div [x527 y372 457x460] tr:all
+            a«Main» [x527 y372 457x460] flex:column gap18px j:flex-end a:flex-start | tr:all | href:./listings/centro-penthouse
+              div«Top» [x527 y372 457x340] flex:row gap10px j:center a:center | ov:hidden | tr:all
+                div«Image» [x527 y372 457x340] ov:hidden | tr:all
+                  div [x527 y372 457x340] tr:all
+                    img [x527 y372 457x340] ov:clip | tr:all | IMG TOpmbW3mMPeuCdiSbCmPDyzO8I.webp fit:cover 50% 50%
+              div«Content Wrap» [x527 y730 457x102] flex:column gap0px j:center a:center | tr:all
+                div«Container» [x527 y730 457x102] pad:0px 12px | flex:column gap14px j:center a:center | tr:all
+                  div«Title» [x539 y730 433x102] flex:column gap24px j:flex-start a:flex-start | ov:hidden | tr:all
+                    div«Wrapper» [x539 y730 433x54] flex:column gap6px j:flex-start a:flex-start | tr:all
+                      div«Location» [x539 y730 163x17] flex:row gap6px j:flex-start a:center | op:0.85 | ov:hidden | tr:all
+                        div [x539 y732 12x12] op:0.75 | tr:all
+                          div [x0 y-100 0x0] tr:all
+                            svg [x539 y732 12x12] color:rgb(255, 255, 255)
+                        div«Text» [x557 y730 145x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                          p [x557 y730 145x17] "The Flats, Beverly Hills" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Title» [x539 y753 433x31] flex:column gapnormal j:flex-start a:normal | tr:all
+                        h5 [x539 y753 433x31] "Centro lane penthouse" | SERIF 28px/30.8px w300 ls-1.4px rgb(255, 255, 255) | tr:all
+                    div [x539 y808 433x25] flex:row gap24px j:center a:center | tr:all
+                      div«Features» [x539 y808 319x25] flex:row gap10px j:flex-start a:flex-start | ov:hidden | tr:all
+                        div«1» [x539 y808 85x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div [x549 y813 14x14] op:0.9 | tr:all
+                            div [x0 y-100 0x0] tr:all
+                              svg [x549 y813 14x14] color:rgb(255, 255, 255)
+                          div«Text» [x569 y812 45x17] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                            p [x569 y812 45x17] "3 Beds" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div«2» [x634 y808 89x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div [x644 y813 14x14] op:0.9 | tr:all
+                            div [x0 y-100 0x0] tr:all
+                              svg [x644 y813 14x14] color:rgb(255, 255, 255)
+                          div«Text» [x664 y812 49x17] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                            p [x664 y812 49x17] "2 Baths" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Price» [x882 y809 90x22] flex:column gapnormal j:flex-start a:normal | tr:all
+                        p [x882 y809 90x22] "$749,000" | SANSVAR 18px/21.6px w400 ls1.26px rgb(255, 255, 255) | tr:all

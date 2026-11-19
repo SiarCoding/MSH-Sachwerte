@@ -1,0 +1,55 @@
+# Services top=4058 h=1177 (viewport mobile 390px)
+section«Services» [x0 y0 390x1177] bg:rgb(8, 8, 8) | flex:column gap0px j:center a:center | ov:hidden | z:1 | tr:all
+  section«Top» [x0 y0 390x335] pad:40px 0px 0px | flex:column gap10px j:center a:center | ov:hidden | z:1 | tr:all
+    div«Container» [x0 y40 390x295] pad:100px 15px 40px | flex:row gap10px j:center a:center | ov:hidden | z:1 | tr:all
+      div«Line» [x0 y40 390x1] bg:rgba(255, 255, 255, 0.15) | ov:clip | z:1 | tr:all
+      div«Header» [x15 y140 360x155] flex:column gap70px j:flex-start a:flex-start | ov:hidden | tr:all
+        div«Line» [x15 y140 1x155] bgi:linear-gradient(rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0) 100%) | ov:clip | z:1 | tr:all
+        div«Left» [x15 y140 360x155] pad:0px 0px 0px 32px | flex:column gap10px j:flex-start a:flex-start | ov:clip | tr:all
+          div [x47 y140 328x15] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x47 y140 328x15] "/ our services" | SANSVAR 13px/15px w400 ls0.52px rgb(230, 189, 151) uppercase align:left | tr:all
+          div [x47 y165 328x130] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x47 y165 328x130] "Tailored realty services designed to deliver results" | SERIF 40px/43.2px w300 ls-2px rgb(255, 255, 255) align:left | tr:all
+  div«Content» [x0 y335 390x842] pad:0px 0px 100px | flex:column gap40px j:center a:flex-start | tr:all
+    div [x0 y335 390x221] tr:all
+      div [x0 y-100 0x0] tr:all
+        a«Phone» [x0 y335 390x221] pad:0px 15px | flex:row gap32px j:center a:flex-start | ov:clip | tr:all | href:./listings
+          div«Image» [x15 y350 360x191] op:0 | z:0 | tr:all
+            div [x15 y350 360x191] tr:all
+              img [x15 y350 360x191] ov:clip | tr:all | IMG FxWkFqMS9m5vbsTESghOCyUko.jpg fit:cover 50% 50%
+            div«Overlay» [x15 y350 360x191] bg:rgba(0, 0, 0, 0.7) | tr:all
+          div«Tab Content» [x15 y335 360x221] pad:30px 0px | flex:row gap40px j:flex-start a:flex-start | z:1 | tr:all
+            div«Content» [x144 y365 231x161] flex:row gap48px j:flex-start a:flex-start | ov:clip | tr:all
+              div«Heading» [x144 y365 231x161] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x144 y365 231x161] "Access carefully selected homes across California’s most desirable neighborhoods. From private listings to final negotiations, we guide every step with clarity & insight." | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:left | tr:all
+            div«Right» [x15 y365 89x55] flex:row gap50px j:center a:center | tr:all
+              div«Heading» [x15 y365 89x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h4 [x15 y365 89x55] "Buy" | SERIF 60px/55.2px w300 ls-3.3px rgb(255, 255, 255) align:left | tr:all
+    div [x0 y595 390x244] tr:all
+      div [x0 y-100 0x0] tr:all
+        a«Phone» [x0 y595 390x244] pad:0px 15px | flex:row gap32px j:center a:flex-start | ov:clip | tr:all | href:./listings
+          div«Image» [x15 y610 360x214] op:0 | z:0 | tr:all
+            div [x15 y610 360x214] tr:all
+              img [x15 y610 360x214] ov:clip | tr:all | IMG tAPo5K4ADPdMswdiyheIdri0wR0.jpg fit:cover 50% 50%
+            div«Overlay» [x15 y610 360x214] bg:rgba(0, 0, 0, 0.7) | tr:all
+          div«Tab Content» [x15 y595 360x244] pad:30px 0px | flex:row gap40px j:flex-start a:flex-start | z:1 | tr:all
+            div«Content» [x164 y625 211x184] flex:row gap48px j:flex-start a:flex-start | ov:clip | tr:all
+              div«Heading» [x164 y625 211x184] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x164 y625 211x184] "Discover refined rental opportunities that match your lifestyle and timing. We handle the search, viewings, and agreements with a smooth, well-managed process from start to finish." | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:left | tr:all
+            div«Right» [x15 y625 109x55] flex:row gap50px j:center a:center | tr:all
+              div«Heading» [x15 y625 109x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h4 [x15 y625 109x55] "Rent" | SERIF 60px/55.2px w300 ls-3.3px rgb(255, 255, 255) align:left | tr:all
+    div [x0 y879 390x198] tr:all
+      div [x0 y-100 0x0] tr:all
+        a«Phone» [x0 y879 390x198] pad:0px 15px | flex:row gap32px j:center a:flex-start | ov:clip | tr:all | href:./sell
+          div«Image» [x15 y894 360x168] op:0 | z:0 | tr:all
+            div [x15 y894 360x168] tr:all
+              img [x15 y894 360x168] ov:clip | tr:all | IMG IorTjwnpCktIhsM4CntkJuXBc.jpg fit:cover 50% 50%
+            div«Overlay» [x15 y894 360x168] bg:rgba(0, 0, 0, 0.7) | tr:all
+          div«Tab Content» [x15 y879 360x198] pad:30px 0px | flex:row gap40px j:flex-start a:flex-start | z:1 | tr:all
+            div«Content» [x137 y909 238x138] flex:row gap48px j:flex-start a:flex-start | ov:clip | tr:all
+              div«Heading» [x137 y909 238x138] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x137 y909 238x138] "Position your home to stand out and achieve the strongest result. From pricing and presentation to negotiation and closing, every detail is handled with precision and intent." | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:left | tr:all
+            div«Right» [x15 y909 82x55] flex:row gap50px j:center a:center | tr:all
+              div«Heading» [x15 y909 82x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h4 [x15 y909 82x55] "Sell" | SERIF 60px/55.2px w300 ls-3.3px rgb(255, 255, 255) align:left | tr:all

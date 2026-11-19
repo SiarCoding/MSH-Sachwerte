@@ -1,0 +1,68 @@
+nav at 0: none
+nav at 1: none
+nav at 5: y0.0 op1 cop1 ctfnone ntfnone
+nav at 10: y0.0 op1 cop1 ctfnone ntfnone
+nav at 20: y0.0 op1 cop1 ctfnone ntfnone
+nav at 40: y0.0 op1 cop1 ctfnone ntfnone
+nav at 68: y0.0 op1 cop1 ctfnone ntfnone
+nav at 100: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t0ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t60ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t120ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t180ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t240ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t300ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t360ms: y0.0 op1 cop1 ctfnone ntfnone
+nav anim t420ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t0ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t60ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t120ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t180ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t240ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t300ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t360ms: y0.0 op1 cop1 ctfnone ntfnone
+nav back t420ms: y0.0 op1 cop1 ctfnone ntfnone
+TESTI click 2 +100ms: WHAT OUR CLIENTS SAY[0.80 x50] | IXLtdpW7toGkoXgWB9dgqXfuuDA.webp[1.00 x50] | Daniel and his team handled every detail with precision and discretion. From positioning to negotiation, the process was clear & efficient and the outcome exceeded our expectations in both timing and value.[1.00 x720] | Lauren Mitchell[1.00 x720] | Private Client[0.70 x720] | 1[0.52 x735] | 2[0.87 x782] | 3[0.30 x831]
+TESTI click 2 +250ms: WHAT OUR CLIENTS SAY[0.80 x50] | IXLtdpW7toGkoXgWB9dgqXfuuDA.webp[1.00 x50] | Daniel and his team handled every detail with precision and discretion. From positioning to negotiation, the process was clear & efficient and the outcome exceeded our expectations in both timing and value.[1.00 x720] | Lauren Mitchell[1.00 x720] | Private Client[0.70 x720] | 1[0.24 x735] | 2[1.00 x782] | 3[0.30 x831]
+TESTI click 2 +500ms: WHAT OUR CLIENTS SAY[0.80 x50] | IXLtdpW7toGkoXgWB9dgqXfuuDA.webp[1.00 x50] | Daniel and his team handled every detail with precision and discretion. From positioning to negotiation, the process was clear & efficient and the outcome exceeded our expectations in both timing and value.[1.00 x720] | Lauren Mitchell[1.00 x720] | Private Client[0.70 x720] | 1[0.30 x735] | 2[1.00 x782] | 3[0.30 x831]
+TESTI click 2 +1200ms: WHAT OUR CLIENTS SAY[0.80 x50] | IXLtdpW7toGkoXgWB9dgqXfuuDA.webp[1.00 x50] | Daniel and his team handled every detail with precision and discretion. From positioning to negotiation, the process was clear & efficient and the outcome exceeded our expectations in both timing and value.[1.00 x720] | Lauren Mitchell[1.00 x720] | Private Client[0.70 x720] | 1[0.30 x735] | 2[1.00 x782] | 3[0.30 x831]
+TESTI click 3 +100ms: WHAT OUR CLIENTS SAY[0.80 x50] | TdlXIL2BL937Noq9U84ZWBY.webp[1.00 x50] | We were navigating a competitive market, but Daniel’s insight & negotiation approach made all the difference. Every step was handled with confidence, giving us a strong position and a smooth closing.[1.00 x720] | Jonathan Reed[1.00 x720] | Business Owner[0.70 x720] | 1[0.30 x735] | 2[0.45 x782] | 3[0.89 x831]
+TESTI click 3 +250ms: WHAT OUR CLIENTS SAY[0.80 x50] | TdlXIL2BL937Noq9U84ZWBY.webp[1.00 x50] | We were navigating a competitive market, but Daniel’s insight & negotiation approach made all the difference. Every step was handled with confidence, giving us a strong position and a smooth closing.[1.00 x720] | Jonathan Reed[1.00 x720] | Business Owner[0.70 x720] | 1[0.30 x735] | 2[0.24 x782] | 3[1.00 x831]
+TESTI click 3 +500ms: WHAT OUR CLIENTS SAY[0.80 x50] | TdlXIL2BL937Noq9U84ZWBY.webp[1.00 x50] | We were navigating a competitive market, but Daniel’s insight & negotiation approach made all the difference. Every step was handled with confidence, giving us a strong position and a smooth closing.[1.00 x720] | Jonathan Reed[1.00 x720] | Business Owner[0.70 x720] | 1[0.30 x735] | 2[0.30 x782] | 3[1.00 x831]
+TESTI click 3 +1200ms: WHAT OUR CLIENTS SAY[0.80 x50] | TdlXIL2BL937Noq9U84ZWBY.webp[1.00 x50] | We were navigating a competitive market, but Daniel’s insight & negotiation approach made all the difference. Every step was handled with confidence, giving us a strong position and a smooth closing.[1.00 x720] | Jonathan Reed[1.00 x720] | Business Owner[0.70 x720] | 1[0.30 x735] | 2[0.30 x782] | 3[1.00 x831]
+TESTI click 1 +100ms: WHAT OUR CLIENTS SAY[0.80 x50] | qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp[1.00 x50] | Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish.[1.00 x720] | Daniela Collins[1.00 x720] | Founder & Investor[0.70 x720] | 1[0.78 x735] | 2[0.30 x782] | 3[0.61 x831]
+TESTI click 1 +250ms: WHAT OUR CLIENTS SAY[0.80 x50] | qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp[1.00 x50] | Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish.[1.00 x720] | Daniela Collins[1.00 x720] | Founder & Investor[0.70 x720] | 1[1.00 x735] | 2[0.30 x782] | 3[0.24 x831]
+TESTI click 1 +500ms: WHAT OUR CLIENTS SAY[0.80 x50] | qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp[1.00 x50] | Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish.[1.00 x720] | Daniela Collins[1.00 x720] | Founder & Investor[0.70 x720] | 1[1.00 x735] | 2[0.30 x782] | 3[0.30 x831]
+TESTI click 1 +1200ms: WHAT OUR CLIENTS SAY[0.80 x50] | qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp[1.00 x50] | Working with Daniel Ashford brought clarity to decisions we had been delaying for months. The strategy & communication made the entire process feel structured and controlled from start to finish.[1.00 x720] | Daniela Collins[1.00 x720] | Founder & Investor[0.70 x720] | 1[1.00 x735] | 2[0.30 x782] | 3[0.30 x831]
+VIDEO after real click: paused=true text=Play paths=M8 5v14l11-7z names=Play,Icon w=76
+VIDEO btn hover: bg rgba(255, 255, 255, 0.07) op 1 tf none
+
+MOBILE MENU OPEN:
+Phone/Open [0,0 390x538] op1 colrgb(0, 0, 0) bgrgb(255, 255, 255) fs12px/normal lsnormal ffsans-serif pad0px 15px gap10px tfnone rad0px
+ Inner [15,0 360x538] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad12px 0px gap50px tfnone rad0px
+  Logo + Menu [15,12 360x26] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad0px gapnormal tfnone rad0px
+    Black [15,13 118x25] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad2px 0px 0px gap4px tfnone rad0px
+      P "Ashford&" [14,15 99x23] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs25px/23px ls-1px ffSpectral, "S pad0px gapnormal tfnone rad0px
+     Vector [118,15 16x16] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad0px gapnormal tfnone rad0px
+    Close [345,12 30x26] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad0px gap10px tfnone rad0px
+     Line [349,14 23x23] op1 colrgb(0, 0, 0) bgrgb(8, 8, 8) fs12px/normal lsnormal ffsans-serif pad0px gapnormal tfmatrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0) rad0px
+     Line [349,14 23x23] op1 colrgb(0, 0, 0) bgrgb(8, 8, 8) fs12px/normal lsnormal ffsans-serif pad0px gapnormal tfmatrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) rad0px
+  Navigation [15,88 123x320] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad0px gap14px tfnone rad0px
+    Dark Mobile [15,88 123x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "Buy & Rent" [15,92 123x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+    Dark Mobile [15,144 39x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "Sell" [15,148 39x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+    Dark Mobile [15,199 93x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "Off-plan" [15,203 93x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+    Dark Mobile [15,255 68x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "About" [15,259 68x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+    Dark Mobile [15,310 77x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "Agents" [15,314 77x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+    Dark Mobile [15,366 50x42] op1 colrgb(0, 0, 238) bgrgba(255, 255, 255, 0) fs12px/normal lsnormal ffsans-serif pad4px 0px gap10px tfnone rad8px
+      P "Blog" [15,370 50x34] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) fs28px/33.6px ls-1.4px ffSpectral, "S pad0px gapnormal tfnone rad0px
+  Action [15,458 300x68] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) fs12px/normal lsnormal ffsans-serif pad0px 0px 24px gap10px tfnone rad0px
+    Dark large [15,458 300x44] op1 colrgb(0, 0, 238) bgrgb(8, 8, 8) fs12px/normal lsnormal ffsans-serif pad9px 24px gap10px tfnone rad40px
+      P "Talk to us" [124,467 82x26] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) fs20px/26px ls-0.5px ff"TASA Orbite pad0px gapnormal tfnone rad0px
+      P "Talk to us" [129,508 72x19] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) fs17px/18.7px ls-0.17px ff"TASA Orbite pad0px gapnormal tfnone rad0px
+
+MOBILE NAV after scroll: Tablet/Phone y-600 bgrgba(255, 255, 255, 0) h50 || Tablet/Phone On Scroll y0 bgrgb(255, 255, 255) h50

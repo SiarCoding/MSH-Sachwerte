@@ -1,0 +1,49 @@
+# Hero top=0 h=900 (viewport tablet 1024px)
+section«Hero» [x0 y0 1024x900] bg:rgb(8, 8, 8) | flex:row gap10px j:center a:center | z:1 | tr:all
+  div«Container» [x0 y0 1024x900] pad:140px 40px 0px | flex:column gap10px j:flex-end a:center | ov:clip | tr:all
+    div«Video» [x0 y0 1024x900] flex:column gap10px j:center a:center | ov:clip | z:1 | tr:all
+      div [x0 y0 1024x900] z:1 | tr:all
+        div [x0 y0 0x0] tr:all
+          video [x0 y0 1024x900] ov:clip | tr:all | VIDEO rttt.mp4
+      div«Overlay» [x0 y0 1024x900] bg:rgb(8, 8, 8) | op:0.4 | blend:darken | ov:clip | z:1 | tr:all
+      div«Gradient Overlay» [x0 y0 1024x900] bgi:linear-gradient(90deg, rgb(18, 18, 18) 0%, rgba(18, 18, 18, 0) 50%) | blend:darken | ov:clip | z:1 | tr:all
+      div«Gradient Overlay» [x0 y0 1024x900] bgi:linear-gradient(rgba(18, 18, 18, 0) 62%, rgb(8, 8, 8) 100%) | blend:darken | ov:clip | z:1 | tr:all
+    div«Text Container» [x40 y361 944x539] pad:0px 16px 20px | flex:column gap100px j:flex-end a:flex-start | ov:hidden | z:1 | tr:all
+      div«Line» [x40 y361 2x539] bgi:linear-gradient(rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 89.591%) | ov:clip | z:1 | tr:all
+      div«Title Wrapper» [x56 y361 912x265] flex:column gap10px j:center a:flex-start | tr:all
+        div«Title» [x56 y361 912x265] flex:row gap10px j:flex-start a:center | tr:all
+          div [x56 y361 550x265] flex:column gapnormal j:flex-start a:normal | tr:all
+            h1 [x56 y361 550x265] "Luxury real estate, built on results" | SERIF 96px/88.32px w300 ls-4.8px rgb(255, 255, 255) align:left | tr:all
+      div«Bottom» [x56 y726 912x154] flex:column gap32px j:center a:flex-start | tr:all
+        div [x56 y726 640x38] flex:column gapnormal j:flex-start a:normal | tr:all
+          p [x56 y726 640x38] "Explore a curated selection of premium properties across the most desirable markets—carefully chosen for lifestyle, value, and long-term investment potential." | SANS 14px/18.9px w400 ls-0.28px rgb(255, 255, 255) align:left | tr:all
+        div«Filter» [x56 y796 912x84] bg:rgba(0, 0, 0, 0.65) | pad:22px 24px | flex:row gap8px j:center a:center | bdf:blur(10px) | z:1 | tr:all
+          div [x0 y0 0x0] tr:all
+            div [x80 y820 206x37] tr:all
+              div«Closed» [x80 y820 206x37] pad:10px 16px | flex:row gapnormal j:space-between a:center | tr:all
+                div [x96 y830 97x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x96 y830 97x17] "Property Type" | SANS 15px/16.5px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x255 y831 15x15] tr:all
+                  div [x0 y0 0x0] tr:all
+                    svg [x255 y831 15x15] color:rgba(255, 255, 255, 0.45)
+          div«Line» [x294 y818 1x40] bg:rgba(255, 255, 255, 0.15) | ov:clip | tr:all
+          div [x0 y0 0x0] tr:all
+            div [x303 y820 206x37] tr:all
+              div«Closed» [x303 y820 206x37] pad:10px 16px | flex:row gapnormal j:space-between a:center | tr:all
+                div [x319 y830 83x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x319 y830 83x17] "Price Range" | SANS 15px/16.5px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x477 y831 15x15] tr:all
+                  div [x0 y0 0x0] tr:all
+                    svg [x477 y831 15x15] color:rgba(255, 255, 255, 0.45)
+          div«Line» [x516 y818 1x40] bg:rgba(255, 255, 255, 0.15) | ov:clip | tr:all
+          div [x0 y0 0x0] tr:all
+            div [x525 y820 206x37] tr:all
+              div«Closed» [x525 y820 206x37] pad:10px 16px | flex:row gapnormal j:space-between a:center | tr:all
+                div [x541 y830 28x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                  p [x541 y830 28x17] "City" | SANS 15px/16.5px w400 lsnormal rgb(255, 255, 255) | tr:all
+                div [x700 y831 15x15] tr:all
+                  div [x0 y0 0x0] tr:all
+                    svg [x700 y831 15x15] color:rgba(255, 255, 255, 0.45)
+          a«All properties» [x739 y818 206x40] flex:row gap10px j:center a:center | ov:clip | tr:all | href:./listings
+            div [x781 y829 121x18] flex:column gapnormal j:flex-start a:normal | tr:all
+              p [x781 y829 121x18] "See all properties" | SANS 15px/18px w400 lsnormal rgb(255, 255, 255) | tr:all

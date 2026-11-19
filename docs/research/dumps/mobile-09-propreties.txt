@@ -1,0 +1,94 @@
+# Propreties top=8317 h=1481 (viewport mobile 390px)
+section«Propreties» [x0 y0 390x1481] bg:rgb(8, 8, 8) | pad:40px 15px 60px | flex:column gap10px j:center a:center | tr:all
+  div«Inner» [x15 y40 360x1381] pad:80px 0px 0px | flex:column gap32px j:center a:center | tr:all
+    div«Line» [x15 y40 360x1] bg:rgba(255, 255, 255, 0.15) | ov:clip | z:1 | tr:all
+    div«Header» [x15 y120 360x146] flex:column gap10px j:center a:center | ov:hidden | tr:all
+      div«Top» [x15 y120 360x68] flex:column gap10px j:center a:center | tr:all
+        div [x15 y120 360x18] flex:column gapnormal j:flex-start a:normal | tr:all
+          p [x15 y120 360x18] "/ off-plan" | SANSVAR 13px/17.55px w400 ls0.26px rgb(230, 189, 151) uppercase align:center | tr:all
+        div [x15 y148 360x40] flex:column gapnormal j:flex-start a:normal | tr:all
+          h2 [x15 y148 360x40] "New launches" | SERIF 40px/40px w300 ls-2.2px rgb(255, 255, 255) align:center | tr:all
+      div [x0 y-99 0x0] tr:all
+        div [x15 y198 360x69] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+          p [x15 y198 360x69] "Explore a curated selection of premium properties across the most desirable markets—carefully chosen for lifestyle." | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:center | tr:all
+    div«Properties» [x15 y298 360x1123] flex:column gap40px j:center a:center | tr:all
+      div [x15 y298 360x46] flex:row gap10px j:flex-end a:center | ov:clip | tr:all
+        div [x0 y-99 0x0] tr:all
+          div [x100 y298 275x46] tr:all
+            a«Button» [x100 y298 275x46] rad:100px | pad:6px 6px 6px 21px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all | href:./off-plan
+              div«white text» [x121 y310 133x22] flex:column gapnormal j:flex-start a:normal | z:2 | tr:all
+                p [x121 y310 133x22] "See new projects" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+              div«black text» [x121 y310 133x22] flex:column gapnormal j:flex-start a:normal | op:0 | z:2 | tr:all
+                p [x121 y310 133x22] "See new projects" | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+              div«Circle Wrapper» [x335 y304 34x34] flex:row gap10px j:center a:center | tr:all
+                div«circle» [x335 y304 34x34] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:2 | tr:all
+                  div«Arrow Icon» [x336 y306 31x31] tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) | tr:all
+                    div [x0 y-99 0x0] tr:all
+                      svg [x336 y306 31x31] color:rgb(8, 8, 8)
+                div«circle transition» [x334 y303 35x35] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:1 | tr:all
+      div«Properties» [x15 y384 360x1037] flex:column gap30px j:center a:flex-start | tr:all
+        div [x0 y-99 0x0] tr:all
+          div [x15 y384 360x503] tr:all
+            a«Off-plan» [x15 y384 360x503] flex:column gap18px j:flex-end a:flex-start | tr:all | href:./off-plan/pacific-crest-residences
+              div«Top» [x15 y384 360x360] flex:row gap10px j:center a:center | ov:hidden | tr:all
+                div«Image» [x15 y384 360x360] ov:hidden | tr:all
+                  div [x15 y384 360x360] tr:all
+                    img [x15 y384 360x360] ov:clip | tr:all | IMG pC7QwjtwDXYKjEgxCcG00KaGQeg.webp fit:cover 50% 0%
+              div«Content Wrap» [x15 y762 360x125] flex:column gap0px j:center a:center | tr:all
+                div«Container» [x15 y762 360x125] pad:0px 12px | flex:column gap14px j:center a:center | tr:all
+                  div«Title» [x27 y762 336x125] flex:column gap20px j:flex-start a:flex-start | ov:hidden | tr:all
+                    div«Wrapper» [x27 y762 336x50] flex:column gap6px j:flex-start a:flex-start | tr:all
+                      div«Location» [x27 y762 144x17] flex:row gap6px j:flex-start a:center | op:0.85 | ov:hidden | tr:all
+                        div [x27 y765 12x12] op:0.75 | tr:all
+                          div [x0 y-99 0x0] tr:all
+                            svg [x27 y765 12x12] color:rgb(255, 255, 255)
+                        div«Text» [x45 y762 126x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                          p [x45 y762 126x17] "Bel Air, Los Angeles" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Title» [x27 y785 336x28] flex:column gapnormal j:flex-start a:normal | tr:all
+                        h5 [x27 y785 336x28] "Pacific Crest residences" | SERIF 25px/27.5px w300 ls-1.25px rgb(255, 255, 255) | tr:all
+                    div [x27 y833 336x55] flex:column gap11px j:center a:flex-start | tr:all
+                      div«Features» [x27 y863 336x25] flex:row gap10px j:flex-start a:flex-start | ov:hidden | tr:all
+                        div«1» [x183 y863 156x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div«Text» [x193 y867 91x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                            p [x193 y867 91x17] "Payment plan:" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                          div«Text» [x290 y867 39x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                            p [x290 y867 39x17] "50/50" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div«2» [x27 y863 146x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div«Text» [x109 y867 55x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                            p [x109 y867 55x17] "Q2 2027" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                          div«Text» [x37 y867 66x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                            p [x37 y867 66x17] "Handover:" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Price» [x27 y833 96x19] flex:column gapnormal j:flex-start a:normal | op:0.9 | tr:all
+                        p [x27 y833 96x19] "From $1.2M" | SANSVAR 16px/19.2px w400 ls1.12px rgb(255, 255, 255) | tr:all
+          div [x15 y918 360x503] tr:all
+            a«Off-plan» [x15 y918 360x503] flex:column gap18px j:flex-end a:flex-start | tr:all | href:./off-plan/marina-vista-apartments
+              div«Top» [x15 y918 360x360] flex:row gap10px j:center a:center | ov:hidden | tr:all
+                div«Image» [x15 y918 360x360] ov:hidden | tr:all
+                  div [x15 y918 360x360] tr:all
+                    img [x15 y918 360x360] ov:clip | tr:all | IMG QEluW8NCFJ46dr8jFx6IOlagsE.webp fit:cover 50% 0%
+              div«Content Wrap» [x15 y1296 360x125] flex:column gap0px j:center a:center | tr:all
+                div«Container» [x15 y1296 360x125] pad:0px 12px | flex:column gap14px j:center a:center | tr:all
+                  div«Title» [x27 y1296 336x125] flex:column gap20px j:flex-start a:flex-start | ov:hidden | tr:all
+                    div«Wrapper» [x27 y1296 336x50] flex:column gap6px j:flex-start a:flex-start | tr:all
+                      div«Location» [x27 y1296 186x17] flex:row gap6px j:flex-start a:center | op:0.85 | ov:hidden | tr:all
+                        div [x27 y1298 12x12] op:0.75 | tr:all
+                          div [x0 y-99 0x0] tr:all
+                            svg [x27 y1298 12x12] color:rgb(255, 255, 255)
+                        div«Text» [x45 y1296 168x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                          p [x45 y1296 168x17] "Marina District, San Diego" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Title» [x27 y1319 336x28] flex:column gapnormal j:flex-start a:normal | tr:all
+                        h5 [x27 y1319 336x28] "Marina Vista apartments" | SERIF 25px/27.5px w300 ls-1.25px rgb(255, 255, 255) | tr:all
+                    div [x27 y1366 336x55] flex:column gap11px j:center a:flex-start | tr:all
+                      div«Features» [x27 y1396 336x25] flex:row gap10px j:flex-start a:flex-start | ov:hidden | tr:all
+                        div«1» [x185 y1396 155x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div«Text» [x195 y1400 91x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                            p [x195 y1400 91x17] "Payment plan:" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                          div«Text» [x292 y1400 38x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                            p [x292 y1400 38x17] "70/30" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                        div«2» [x27 y1396 148x25] bg:rgba(128, 128, 128, 0.15) | rad:1px | pad:4px 10px | flex:row gap6px j:flex-start a:center | op:0.9 | ov:hidden | tr:all
+                          div«Text» [x109 y1400 56x17] flex:column gapnormal j:flex-start a:normal | tr:all
+                            p [x109 y1400 56x17] "Q4 2026" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                          div«Text» [x37 y1400 66x17] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+                            p [x37 y1400 66x17] "Handover:" | SANSVAR 14px/16.8px w400 lsnormal rgb(255, 255, 255) | tr:all
+                      div«Price» [x27 y1366 99x19] flex:column gapnormal j:flex-start a:normal | op:0.9 | tr:all
+                        p [x27 y1366 99x19] "From $2.5M" | SANSVAR 16px/19.2px w400 ls1.12px rgb(255, 255, 255) | tr:all

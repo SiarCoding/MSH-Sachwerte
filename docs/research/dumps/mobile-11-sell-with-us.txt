@@ -1,0 +1,84 @@
+# Sell with us top=10847 h=1731 (viewport mobile 390px)
+section«Sell with us» [x0 y0 390x1731] bg:rgb(8, 8, 8) | pad:60px 0px 0px | flex:column gap10px j:center a:center | ov:hidden | z:1 | tr:all
+  div«Container» [x0 y60 390x1671] pad:120px 15px 100px | flex:column gap60px j:center a:center | z:1 | tr:all
+    div«Header» [x15 y180 360x305] pad:0px 0px 0px 30px | flex:column gap20px j:center a:flex-start | tr:all
+      div«Line» [x15 y180 1x305] bgi:linear-gradient(rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 100%) | ov:clip | z:1 | tr:all
+      div«Content» [x45 y180 330x151] flex:column gap6px j:center a:flex-start | tr:all
+        div [x45 y180 330x15] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+          p [x45 y180 330x15] "sell with us" | SANSVAR 13px/15px w400 ls0.52px rgb(255, 255, 255) uppercase | tr:all
+        div [x45 y201 330x130] flex:column gapnormal j:flex-start a:normal | tr:all
+          h3 [x45 y201 330x130] "Position your home to achieve the best result" | SERIF 40px/43.2px w300 ls-2px rgb(255, 255, 255) | tr:all
+      div«Right» [x45 y351 330x135] flex:column gap20px j:center a:flex-start | ov:clip | tr:all
+        div [x45 y351 330x69] flex:column gapnormal j:flex-start a:normal | tr:all
+          p [x45 y351 330x69] "We combine market insight, strategic positioning, and precise negotiation to ensure your property stands out." | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:left | tr:all
+        div [x0 y-100 0x0] tr:all
+          div [x45 y439 275x46] tr:all
+            a«Button» [x45 y439 275x46] rad:100px | pad:6px 6px 6px 21px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all | href:./sell
+              div«white text» [x66 y451 136x22] flex:column gapnormal j:flex-start a:normal | z:2 | tr:all
+                p [x66 y451 136x22] "Sell your property" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+              div«black text» [x66 y451 136x22] flex:column gapnormal j:flex-start a:normal | op:0 | z:2 | tr:all
+                p [x66 y451 136x22] "Sell your property" | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+              div«Circle Wrapper» [x280 y445 34x34] flex:row gap10px j:center a:center | tr:all
+                div«circle» [x280 y445 34x34] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:2 | tr:all
+                  div«Arrow Icon» [x281 y447 31x31] tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) | tr:all
+                    div [x0 y-100 0x0] tr:all
+                      svg [x281 y447 31x31] color:rgb(8, 8, 8)
+                div«circle transition» [x279 y444 35x35] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:1 | tr:all
+    div«Features» [x15 y545 360x766] flex:column gap18px j:flex-start a:flex-start | ov:clip | z:1 | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x15 y545 360x243] tr:all
+          div«Light» [x15 y545 360x243] bg:rgb(255, 255, 255) | pad:34px 24px | flex:row gap24px j:flex-start a:flex-start | tr:all
+            div«Icon» [x39 y579 48x48] bg:rgba(0, 0, 0, 0.05) | rad:50px | pad:12px | flex:column gap10px j:center a:center | tr:all
+              svg [x51 y591 24x24] color:rgb(0, 0, 0)
+            div«Text» [x111 y579 240x175] flex:column gap10px j:center a:center | tr:all
+              div [x111 y579 240x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h5 [x111 y579 240x55] "Strategic property positioning" | SERIF 25px/27.5px w300 ls-1.25px rgb(8, 8, 8) | tr:all
+              div [x111 y644 240x110] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x111 y644 240x110] "Every home is prepared and presented with intent—ensuring it attracts the right buyers and commands attention in the market." | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x15 y807 360x243] tr:all
+          div«Light» [x15 y807 360x243] bg:rgb(255, 255, 255) | pad:34px 24px | flex:row gap24px j:flex-start a:flex-start | tr:all
+            div«Icon» [x39 y841 48x48] bg:rgba(0, 0, 0, 0.05) | rad:50px | pad:12px | flex:column gap10px j:center a:center | tr:all
+              svg [x51 y853 24x24] color:rgb(0, 0, 0)
+            div«Text» [x111 y841 240x175] flex:column gap10px j:center a:center | tr:all
+              div [x111 y841 240x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h5 [x111 y841 240x55] "Pricing built on market insight" | SERIF 25px/27.5px w300 ls-1.25px rgb(8, 8, 8) | tr:all
+              div [x111 y906 240x110] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x111 y906 240x110] "We analyze local demand, timing, and comparable sales to position your home for maximum sales value and strong offer potential." | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x15 y1068 360x243] tr:all
+          div«Light» [x15 y1068 360x243] bg:rgb(255, 255, 255) | pad:34px 24px | flex:row gap24px j:flex-start a:flex-start | tr:all
+            div«Icon» [x39 y1102 48x48] bg:rgba(0, 0, 0, 0.05) | rad:50px | pad:12px | flex:column gap10px j:center a:center | tr:all
+              svg [x51 y1114 24x24] color:rgb(0, 0, 0)
+            div«Text» [x111 y1102 240x175] flex:column gap10px j:center a:center | tr:all
+              div [x111 y1102 240x55] flex:column gapnormal j:flex-start a:normal | tr:all
+                h5 [x111 y1102 240x55] "Negotiation focused on results" | SERIF 25px/27.5px w300 ls-1.25px rgb(8, 8, 8) | tr:all
+              div [x111 y1167 240x110] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+                p [x111 y1167 240x110] "From first interest to final agreement, every step is handled with clarity and precision to secure the best possible outcome." | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+    div«Stats» [x15 y1372 360x259] flex:column gap24px j:center a:center | ov:clip | tr:all
+      div [x0 y-100 0x0] tr:all
+        div«Metrics Card» [x15 y1372 360x54] tr:all
+          a«No BG» [x15 y1372 360x54] flex:column gap5px j:center a:center | tr:all
+            div«Content» [x15 y1372 360x54] flex:column gap2px j:center a:center | tr:all
+              div«Amount» [x15 y1372 360x29] flex:column gapnormal j:flex-start a:normal | tr:all
+                h3 [x15 y1372 360x29] "$1.2B+" | SERIF 27px/28.62px w300 ls-1.35px rgb(255, 255, 255) align:center | tr:all
+              div«Title» [x15 y1403 360x23] flex:column gapnormal j:flex-start a:normal | op:0.75 | tr:all
+                p [x15 y1403 360x23] "Closed sales volume" | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:center | tr:all
+      div«Line» [x15 y1449 360x1] bgi:linear-gradient(rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 100%) | ov:clip | z:1 | tr:all
+      div [x0 y-100 0x0] tr:all
+        div«Metrics Card» [x15 y1474 360x54] tr:all
+          a«No BG» [x15 y1474 360x54] flex:column gap5px j:center a:center | tr:all
+            div«Content» [x15 y1474 360x54] flex:column gap2px j:center a:center | tr:all
+              div«Amount» [x15 y1474 360x29] flex:column gapnormal j:flex-start a:normal | tr:all
+                h3 [x15 y1474 360x29] "120+" | SERIF 27px/28.62px w300 ls-1.35px rgb(255, 255, 255) align:center | tr:all
+              div«Title» [x15 y1505 360x23] flex:column gapnormal j:flex-start a:normal | op:0.75 | tr:all
+                p [x15 y1505 360x23] "Homes sold across California" | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:center | tr:all
+      div«Line» [x15 y1552 360x1] bg:rgba(255, 255, 255, 0.08) | ov:clip | z:1 | tr:all
+      div [x0 y-100 0x0] tr:all
+        div«Metrics Card» [x15 y1577 360x54] tr:all
+          a«No BG» [x15 y1577 360x54] flex:column gap5px j:center a:center | tr:all
+            div«Content» [x15 y1577 360x54] flex:column gap2px j:center a:center | tr:all
+              div«Amount» [x15 y1577 360x29] flex:column gapnormal j:flex-start a:normal | tr:all
+                h3 [x15 y1577 360x29] "95%" | SERIF 27px/28.62px w300 ls-1.35px rgb(255, 255, 255) align:center | tr:all
+              div«Title» [x15 y1608 360x23] flex:column gapnormal j:flex-start a:normal | op:0.75 | tr:all
+                p [x15 y1608 360x23] "Listings sold above asking" | SANS 17px/22.95px w400 ls-0.34px rgb(255, 255, 255) align:center | tr:all

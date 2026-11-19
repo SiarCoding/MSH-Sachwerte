@@ -1,0 +1,65 @@
+# Blog top=11737 h=835 (viewport desktop 1440px)
+section«Blog» [x0 y0 1440x835] bg:rgb(255, 255, 255) | pad:100px 40px 60px | flex:column gap0px j:center a:center | z:1 | tr:all
+  div«Container» [x50 y100 1340x675] pad:80px 0px 0px | flex:column gap60px j:center a:center | z:1 | tr:all
+    div«Line» [x50 y100 1340x1] bg:rgba(22, 35, 27, 0.16) | ov:clip | z:1 | tr:all
+    div«Header» [x50 y180 1340x145] flex:row gap60px j:center a:flex-end | tr:all
+      div«Line» [x50 y180 1x145] bgi:linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 100%) | ov:clip | z:1 | tr:all
+      div«Content» [x50 y180 1005x145] pad:0px 0px 0px 36px | flex:column gap10px j:center a:flex-start | tr:all
+        div [x86 y180 500x15] flex:column gapnormal j:flex-start a:normal | op:0.7 | tr:all
+          p [x86 y180 500x15] "latest BLOG" | SANSVAR 13px/15px w400 ls0.52px rgb(8, 8, 8) uppercase | tr:all
+        div [x86 y205 600x120] flex:column gapnormal j:flex-start a:normal | tr:all
+          h2 [x86 y205 600x120] "Insights on real estate and market trends" | SERIF 60px/60px w300 ls-3.3px rgb(8, 8, 8) align:left | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x1115 y279 275x46] tr:all
+          a«Button» [x1115 y279 275x46] rad:100px | pad:6px 6px 6px 21px | flex:row gapnormal j:space-between a:center | ov:hidden | tr:all | href:./blog
+            div«white text» [x1136 y291 115x22] flex:column gapnormal j:flex-start a:normal | z:2 | tr:all
+              p [x1136 y291 115x22] "See all insights" | SANS 17px/22.1px w400 ls-0.17px rgb(8, 8, 8) | tr:all
+            div«black text» [x1136 y291 115x22] flex:column gapnormal j:flex-start a:normal | op:0 | z:2 | tr:all
+              p [x1136 y291 115x22] "See all insights" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+            div«Circle Wrapper» [x1350 y285 34x34] flex:row gap10px j:center a:center | tr:all
+              div«circle» [x1350 y285 34x34] bg:rgb(8, 8, 8) | rad:50% | ov:hidden | z:2 | tr:all
+                div«Arrow Icon» [x1351 y286 31x31] tf:matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) | tr:all
+                  div [x0 y-100 0x0] tr:all
+                    svg [x1351 y286 31x31] color:rgb(255, 255, 255)
+              div«circle transition» [x1349 y284 35x35] bg:rgb(255, 255, 255) | rad:50% | ov:hidden | z:1 | tr:all
+    div [x50 y385 1340x390] grid:430.656px 430.672px 430.656px rows:390px gap32px 24px | tr:all
+      div [x0 y-100 0x0] tr:all
+        div [x50 y385 431x390] tr:all
+          a«Default» [x50 y385 431x390] pad:0px 0px 0px 24px | flex:column gap16px j:flex-start a:center | tr:all | href:./blog/what-buyers-should-know-before-purchasing-in-california
+            div«Line» [x50 y385 1x390] bg:rgba(22, 35, 27, 0.16) | z:1 | tr:all
+            div«Image Wrapper» [x74 y385 407x290] flex:row gap10px j:center a:center | ov:hidden | tr:all
+              div [x74 y385 407x290] tr:all
+                div [x74 y385 407x290] tr:all
+                  img [x74 y385 407x290] ov:clip | tr:all | IMG iyWPfoujjFci1pxrLym7QP5L7s.png fit:cover 50% 50%
+            div«Content» [x74 y691 407x85] flex:column gap8px j:center a:flex-start | tr:all
+              div«Info Wrap» [x74 y691 407x17] flex:row gap10px j:center a:flex-start | tr:all
+                div [x74 y691 407x17] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+                  p [x74 y691 407x17] "Sep 5, 2024" | SANSVAR 14px/16.8px w400 lsnormal rgb(8, 8, 8) | tr:all
+              div [x74 y716 386x60] flex:column gapnormal j:flex-start a:normal | tr:all
+                h6 [x74 y716 386x60] "What buyers should know before purchasing in California" | SERIF 25px/30px w300 ls-1.25px rgb(8, 8, 8) | tr:all
+        div [x505 y385 431x390] tr:all
+          a«Default» [x505 y385 431x390] pad:0px 0px 0px 24px | flex:column gap16px j:flex-start a:center | tr:all | href:./blog/how-to-position-your-home-to-achieve-good-sale-outcome
+            div«Line» [x505 y385 1x390] bg:rgba(22, 35, 27, 0.16) | z:1 | tr:all
+            div«Image Wrapper» [x529 y385 407x290] flex:row gap10px j:center a:center | ov:hidden | tr:all
+              div [x529 y385 407x290] tr:all
+                div [x529 y385 407x290] tr:all
+                  img [x529 y385 407x290] ov:clip | tr:all | IMG Rxy43BQXjxcnfk2YalrVdd0U.webp fit:cover 50% 50%
+            div«Content» [x529 y691 407x85] flex:column gap8px j:center a:flex-start | tr:all
+              div«Info Wrap» [x529 y691 407x17] flex:row gap10px j:center a:flex-start | tr:all
+                div [x529 y691 407x17] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+                  p [x529 y691 407x17] "Jun 19, 2025" | SANSVAR 14px/16.8px w400 lsnormal rgb(8, 8, 8) | tr:all
+              div [x529 y716 386x60] flex:column gapnormal j:flex-start a:normal | tr:all
+                h6 [x529 y716 386x60] "How to position your home to achieve good sale outcome" | SERIF 25px/30px w300 ls-1.25px rgb(8, 8, 8) | tr:all
+        div [x959 y385 431x390] tr:all
+          a«Default» [x959 y385 431x390] pad:0px 0px 0px 24px | flex:column gap16px j:flex-start a:center | tr:all | href:./blog/understanding-off-plan-investments-in-california
+            div«Line» [x959 y385 1x390] bg:rgba(22, 35, 27, 0.16) | z:1 | tr:all
+            div«Image Wrapper» [x983 y385 407x290] flex:row gap10px j:center a:center | ov:hidden | tr:all
+              div [x983 y385 407x290] tr:all
+                div [x983 y385 407x290] tr:all
+                  img [x983 y385 407x290] ov:clip | tr:all | IMG 6dpfAOYd1iTEEZszMc68ev3RKs.webp fit:cover 50% 50%
+            div«Content» [x983 y691 407x85] flex:column gap8px j:center a:flex-start | tr:all
+              div«Info Wrap» [x983 y691 407x17] flex:row gap10px j:center a:flex-start | tr:all
+                div [x983 y691 407x17] flex:column gapnormal j:flex-start a:normal | op:0.65 | tr:all
+                  p [x983 y691 407x17] "Jul 10, 2024" | SANSVAR 14px/16.8px w400 lsnormal rgb(8, 8, 8) | tr:all
+              div [x983 y716 386x60] flex:column gapnormal j:flex-start a:normal | tr:all
+                h6 [x983 y716 386x60] "Understanding off-plan investments in California" | SERIF 25px/30px w300 ls-1.25px rgb(8, 8, 8) | tr:all

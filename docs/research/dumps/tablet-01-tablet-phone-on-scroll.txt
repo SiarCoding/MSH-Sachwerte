@@ -1,0 +1,15 @@
+# Tablet/Phone On Scroll top=0 h=62 (viewport tablet 1024px)
+nav«Tablet/Phone On Scroll» [x0 y0 1024x62] bg:rgb(255, 255, 255) | pad:0px 40px | flex:row gap10px j:center a:center | ov:hidden | tr:all
+  div«Inner» [x40 y0 944x62] pad:18px 0px | flex:column gap50px j:center a:flex-start | ov:hidden | tr:all
+    div«Logo + Menu» [x40 y18 944x26] flex:row gapnormal j:space-between a:center | tr:all
+      div [x40 y19 118x25] tr:all
+        a«Black» [x40 y19 118x25] pad:2px 0px 0px | flex:row gap4px j:center a:flex-start | tr:all | href:./
+          div [x39 y21 99x23] flex:column gapnormal j:flex-start a:normal | tr:all
+            p [x39 y21 99x23] "Ashford&" | SERIF 25px/23px w400 ls-1px rgb(8, 8, 8) align:left | tr:all
+          div«Vector» [x143 y21 16x16] tr:all
+            div [x143 y21 16x16] tr:all
+              svg [x143 y21 16x16] color:rgb(0, 0, 0)
+      div [x954 y18 30x26] tr:all
+        div«Default» [x954 y18 30x26] flex:column gap10px j:center a:center | tr:all
+          div«Line» [x954 y24 30x2] bg:rgb(8, 8, 8) | tr:all
+          div«Line» [x954 y36 30x2] bg:rgb(8, 8, 8) | tr:all

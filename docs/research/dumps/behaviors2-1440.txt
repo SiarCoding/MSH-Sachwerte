@@ -1,0 +1,157 @@
+NAV y=0 
+NAV y=30 NAV.framer-xkMrO framer-g7jzlv fra pos:relative top:0px z:auto op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.ssr-variant hidden-lks7k hidde pos:static top:auto z:auto op:1 tf:none vis:visible y:0 h:0 pe:auto
+   DIV.framer-1cwf1ld-container pos:fixed top:0px z:8 op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.framer-GXHs6 framer-1qr02zv pos:relative top:0px z:auto op:1 tf:none vis:visible y:-30 h:14677 pe:auto
+   DIV. pos:static top:auto z:auto op:1 tf:none vis:visible y:-30 h:14677 pe:auto
+NAV y=80 NAV.framer-xkMrO framer-g7jzlv fra pos:relative top:0px z:auto op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.ssr-variant hidden-lks7k hidde pos:static top:auto z:auto op:1 tf:none vis:visible y:0 h:0 pe:auto
+   DIV.framer-1cwf1ld-container pos:fixed top:0px z:8 op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.framer-GXHs6 framer-1qr02zv pos:relative top:0px z:auto op:1 tf:none vis:visible y:-80 h:14677 pe:auto
+   DIV. pos:static top:auto z:auto op:1 tf:none vis:visible y:-80 h:14677 pe:auto
+NAV y=200 NAV.framer-xkMrO framer-g7jzlv fra pos:relative top:0px z:auto op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.ssr-variant hidden-lks7k hidde pos:static top:auto z:auto op:1 tf:none vis:visible y:0 h:0 pe:auto
+   DIV.framer-1cwf1ld-container pos:fixed top:0px z:8 op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.framer-GXHs6 framer-1qr02zv pos:relative top:0px z:auto op:1 tf:none vis:visible y:-200 h:14677 pe:auto
+   DIV. pos:static top:auto z:auto op:1 tf:none vis:visible y:-200 h:14677 pe:auto
+NAV y=600 NAV.framer-xkMrO framer-g7jzlv fra pos:relative top:0px z:auto op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.ssr-variant hidden-lks7k hidde pos:static top:auto z:auto op:1 tf:none vis:visible y:0 h:0 pe:auto
+   DIV.framer-1cwf1ld-container pos:fixed top:0px z:8 op:1 tf:none vis:visible y:0 h:68 pe:auto
+   DIV.framer-GXHs6 framer-1qr02zv pos:relative top:0px z:auto op:1 tf:none vis:visible y:-600 h:14677 pe:auto
+   DIV. pos:static top:auto z:auto op:1 tf:none vis:visible y:-600 h:14677 pe:auto
+
+VISION top=4506.421875
+y=4306.421875 (rel -200) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 428 | h3 1.00@609 1.00@1227 1.00@1799
+y=4406.421875 (rel -100) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 328 | h3 1.00@509 1.00@1127 1.00@1699
+y=4506.421875 (rel 0) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 228 | h3 1.00@409 1.00@1027 1.00@1599
+y=4606.421875 (rel 100) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 128 | h3 1.00@309 1.00@927 1.00@1499
+y=4706.421875 (rel 200) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 100 | h3 1.00@209 1.00@827 1.00@1399
+y=4806.421875 (rel 300) Image 1:1 Image 3:1 Image 2:1 Image 1:1 | leftTop 100 | h3 1.00@109 1.00@727 1.00@1299
+y=4906.421875 (rel 400) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@9 1.00@627 1.00@1199
+y=5006.421875 (rel 500) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@-91 1.00@527 1.00@1099
+y=5106.421875 (rel 600) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@-191 1.00@427 1.00@999
+y=5206.421875 (rel 700) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@-291 1.00@327 1.00@899
+y=5306.421875 (rel 800) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@-391 1.00@227 1.00@799
+y=5406.421875 (rel 900) Image 2:1 Image 3:1 Image 2:1 Image 1:0 | leftTop 100 | h3 1.00@-491 1.00@127 1.00@699
+y=5506.421875 (rel 1000) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop 100 | h3 1.00@-591 1.00@27 1.00@599
+y=5606.421875 (rel 1100) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop 78 | h3 1.00@-691 1.00@-73 1.00@499
+y=5706.421875 (rel 1200) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -22 | h3 1.00@-791 1.00@-173 1.00@399
+y=5806.421875 (rel 1300) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -122 | h3 1.00@-891 1.00@-273 1.00@299
+y=5906.421875 (rel 1400) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -222 | h3 1.00@-991 1.00@-373 1.00@199
+y=6006.421875 (rel 1500) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -322 | h3 1.00@-1091 1.00@-473 1.00@99
+y=6106.421875 (rel 1600) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -422 | h3 1.00@-1191 1.00@-573 1.00@-1
+y=6206.421875 (rel 1700) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -522 | h3 1.00@-1291 1.00@-673 1.00@-101
+y=6306.421875 (rel 1800) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -622 | h3 1.00@-1391 1.00@-773 1.00@-201
+y=6406.421875 (rel 1900) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -722 | h3 1.00@-1491 1.00@-873 1.00@-301
+y=6506.421875 (rel 2000) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -822 | h3 1.00@-1591 1.00@-973 1.00@-401
+y=6606.421875 (rel 2100) Image 3:1 Image 3:1 Image 2:0 Image 1:0 | leftTop -922 | h3 1.00@-1691 1.00@-1073 1.00@-501
+
+TICKER at fixed scroll, 1s intervals: matrix(1, 0, 0, 1, -231.006, 0) | matrix(1, 0, 0, 1, -291.978, 0) | matrix(1, 0, 0, 1, -352.002, 0) | matrix(1, 0, 0, 1, -412.992, 0) | matrix(1, 0, 0, 1, -473.01, 0)
+TICKER ul info: gap 28px children 4 widths 540x380@y0,540x340@y0,540x380@y0,540x340@y0 mask none
+TESTI t=0s 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI t=3s 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI t=6s 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI t=9s 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI click 2 +150ms 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI click 2 +1350ms 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI click 3 +150ms 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+TESTI click 3 +1350ms 1.00:Working with Daniel Ashford brought clarity to dec ## WHAT OUR CLIENTS SAY/Daniela Collins/Founder & Investor/1/2/3 ## qjVgnq3Gi1ZLtN8ZikC3I8FpCc.webp:1
+
+SERVICES ROW before hover:
+Main [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+ Image [15,86 1410x220] op0 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  DIV [15,86 1410x220] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   IMG [15,86 1410x220] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  Overlay [15,86 1410x220] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0.7) tfnone fs12px ffsans-serif
+ Tab Content [50,71 1340x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  Content [50,121 509x121] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   Number [50,121 32x32] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    Caption [63,124 7x26] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+     P "1" [63,124 7x26] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs20px ff"TASA Orbi
+   Heading [130,121 320x121] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    P "Access carefully selected home" [130,121 320x121] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs18px ff"TASA Orbi
+  Right [629,121 761x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   Heading [629,137 490x120] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    H4 "Buy" [629,137 490x120] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs130px ffSpectral, 
+   Arrow [1169,121 221x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    svg [1169,121 150x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+     use [1199,164 91x66] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+SERVICES ROW after hover:
+A [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+ Image [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  DIV [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   IMG [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  Overlay [0,71 1440x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0.7) tfnone fs12px ffsans-serif
+ Tab Content [50,71 1340x250] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+  Content [50,121 509x121] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   Number [50,121 32x32] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    Caption [63,124 7x26] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+     P "1" [63,124 7x26] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs20px ff"TASA Orbi
+   Heading [130,121 320x121] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    P "Access carefully selected home" [130,121 320x121] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs18px ff"TASA Orbi
+  Right [629,121 761x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+   Heading [629,137 490x120] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    H4 "Buy" [629,137 490x120] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) tfnone fs130px ffSpectral, 
+   Arrow [1169,121 221x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+    svg [1240,121 150x150] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+     use [1270,164 91x66] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) tfnone fs12px ffsans-serif
+
+BUTTON before:
+DIV [698,411 275x46] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal zauto
+ Button [698,411 275x46] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad100px pad6px 6px 6px 21px tfnone posrelative ovhidden fs12px/normal lsnormal zauto
+  white text [719,423 111x22] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal z2
+   P "More about us" [719,423 111x22] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs17px/22.1px ls-0.17px zauto
+  black text [719,423 111x22] op0 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posabsolute ovvisible fs12px/normal lsnormal z2
+   P "More about us" [719,423 111x22] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs17px/22.1px ls-0.17px zauto
+  Circle Wrapper [933,417 34x34] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal zauto
+   circle [933,417 34x34] op1 colrgb(0, 0, 238) bgrgb(255, 255, 255) rad50% pad0px tfnone posrelative ovhidden fs12px/normal lsnormal z2
+    Arrow Icon [935,419 31x31] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfmatrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) posabsolute ovvisible fs12px/normal lsnormal zauto
+     DIV [0,0 0x0] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs12px/normal lsnormal zauto
+      svg [935,419 31x31] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovhidden fs12px/normal lsnormal zauto
+   circle transition [932,416 35x35] op1 colrgb(0, 0, 238) bgrgb(255, 255, 255) rad50% pad0px tfnone posabsolute ovhidden fs12px/normal lsnormal z1
+BUTTON after hover:
+DIV [698,411 275x46] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal zauto
+ A [698,411 275x46] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad100px pad6px 6px 6px 21px tfnone posrelative ovhidden fs12px/normal lsnormal zauto
+  white text [719,423 111x22] op0 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal z2
+   P "More about us" [719,423 111x22] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs17px/22.1px ls-0.17px zauto
+  black text [719,423 111x22] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posabsolute ovvisible fs12px/normal lsnormal z2
+   P "More about us" [719,423 111x22] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs17px/22.1px ls-0.17px zauto
+  Circle Wrapper [933,417 34x34] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posrelative ovvisible fs12px/normal lsnormal zauto
+   circle [933,417 34x34] op1 colrgb(0, 0, 238) bgrgb(8, 8, 8) rad50% pad0px tfnone posrelative ovhidden fs12px/normal lsnormal z2
+    Arrow Icon [939,423 22x22] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posabsolute ovvisible fs12px/normal lsnormal zauto
+     DIV [0,0 0x0] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovvisible fs12px/normal lsnormal zauto
+      svg [939,423 22x22] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px tfnone posstatic ovhidden fs12px/normal lsnormal zauto
+   circle transition [690,174 520x520] op1 colrgb(0, 0, 238) bgrgb(255, 255, 255) rad50% pad0px tfmatrix(1, 0, 0, 1, -260, -260) posabsolute ovhidden fs12px/normal lsnormal z1
+
+VIDEO after click: paused=false btn="Pause" svgs=M6 19h4V5H6v14zm8-14v14h4V5h-4z names=Pause,Icon
+
+HERO DROPDOWN open: Filter [90,772 1300x85] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0.65) rad0px pad22px 32px fs12px bdfblur(10px)
+  Variant 1 [122,794 280x41] op1 colrgb(0, 0, 0) bgrgb(255, 255, 255) rad0px pad12px 20px 12px 15px fs12px
+   Placeholder Text [161,806 48x17] op0.65 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad0px fs12px
+    P "Search" [161,806 48x17] op1 colrgb(8, 8, 8) bgrgba(0, 0, 0, 0) rad0px pad0px fs15px
+   Open [418,796 215x37] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad10px 16px fs12px
+     P "Property Type" [434,806 97x17] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs15px
+    List [425,572 200x212] op1 colrgb(0, 0, 0) bgrgb(8, 8, 8) rad0px pad2px 0px fs12px
+      Variant 1 [425,574 200x42] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad2px 4px fs12px
+       Content [429,576 192x38] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad10px 12px fs12px
+         P "Apartment" [441,586 79x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs16px
+      Variant 1 [425,616 200x42] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad2px 4px fs12px
+       Content [429,618 192x38] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad10px 12px fs12px
+         P "Duplex" [441,628 51x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs16px
+      Variant 1 [425,657 200x42] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad2px 4px fs12px
+       Content [429,659 192x38] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad10px 12px fs12px
+         P "Condo" [441,669 49x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs16px
+      Variant 1 [425,699 200x42] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad2px 4px fs12px
+       Content [429,701 192x38] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad10px 12px fs12px
+         P "Penthouse" [441,711 79x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs16px
+      Variant 1 [425,740 200x42] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad2px 4px fs12px
+       Content [429,742 192x38] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad10px 12px fs12px
+         P "Villa" [441,752 31x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs16px
+ Line [649,794 1x41] op1 colrgb(0, 0, 0) bgrgba(255, 255, 255, 0.15) rad0px pad0px fs12px
+   Closed [666,796 215x37] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad10px 16px fs12px
+     P "Price Range" [682,806 83x17] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs15px
+ Line [896,794 1x41] op1 colrgb(0, 0, 0) bgrgba(255, 255, 255, 0.15) rad0px pad0px fs12px
+   Closed [913,796 215x37] op1 colrgb(0, 0, 0) bgrgba(0, 0, 0, 0) rad0px pad10px 16px fs12px
+     P "City" [929,806 28x17] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs15px
+ All properties [1144,794 215x40] op1 colrgb(0, 0, 238) bgrgba(0, 0, 0, 0) rad0px pad0px fs12px
+   P "See all properties" [1190,805 121x18] op1 colrgb(255, 255, 255) bgrgba(0, 0, 0, 0) rad0px pad0px fs15px

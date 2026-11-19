@@ -1,0 +1,164 @@
+SECTIONS [{"i":0,"n":"Desktop","top":0,"h":67.59375},{"i":1,"n":"Desktop/Spacer","top":0,"h":67.59375},{"i":2,"n":"Hero","top":0,"h":900},{"i":3,"n":"About","top":900,"h":1376.1875},{"i":4,"n":"Propreties","top":2276.1875,"h":1009.234375},{"i":5,"n":"Services","top":3285.421875,"h":1221},{"i":6,"n":"Vision","top":4506.421875,"h":2118},{"i":7,"n":"Perspective","top":6624.421875,"h":946.25},{"i":8,"n":"Testimonial","top":7570.671875,"h":918},{"i":9,"n":"Propreties","top":8488.671875,"h":1098.234375},{"i":10,"n":"Video","top":9586.90625,"h":1154},{"i":11,"n":"Sell with us","top":10740.90625,"h":995.96875},{"i":12,"n":"Blog","top":11736.875,"h":835},{"i":13,"n":"Contact","top":12571.875,"h":796},{"i":14,"n":"Desktop","top":13748.3125,"h":929.125}]
+
+===== SECTION 0 Desktop (scroll-diff)
+
+===== SECTION 1 Desktop/Spacer (scroll-diff)
+
+===== SECTION 2 Hero (scroll-diff)
+-- scroll 0 -> 297
+0/0/0 «Video» tf: none -> matrix(1, 0, 0, 1, 0, 29.7)
+-- scroll 297 -> 594
+0/0/0 «Video» tf: matrix(1, 0, 0, 1, 0, 29.7) -> matrix(1, 0, 0, 1, 0, 59.4)
+-- scroll 594 -> 450
+0/0/0 «Video» tf: matrix(1, 0, 0, 1, 0, 59.4) -> matrix(1, 0, 0, 1, 0, 45)
+
+===== SECTION 3 About (scroll-diff)
+-- scroll 450 -> 900
+0/0/1/0/0/0/0/0 «img» tf: matrix(1, 0, 0, 1, 0, -61.1111) -> matrix(1, 0, 0, 1, 0, -11.1111)
+-- scroll 900 -> 1354
+0/0/1/0/0/0/0/0 «img» tf: matrix(1, 0, 0, 1, 0, -11.1111) -> matrix(1, 0, 0, 1, 0, 14.1111)
+0/0/2 «Metrics» op: 0 -> 1 ; tf: matrix(1, 0, 0, 1, 0, 20) -> none
+-- scroll 1354 -> 1808
+0/0/1/0/0/0/0/0 «img» tf: matrix(1, 0, 0, 1, 0, 14.1111) -> matrix(1, 0, 0, 1, 0, 39.3333)
+
+===== SECTION 4 Propreties (scroll-diff)
+
+===== SECTION 5 Services (scroll-diff)
+
+===== SECTION 6 Vision (scroll-diff)
+-- scroll 4506 -> 5205
+0/0/1/0/0/0/2 «Image 1» op: 1 -> 0
+-- scroll 5205 -> 5904
+0/0/1/0/0/0/1 «Image 2» op: 1 -> 0
+
+===== SECTION 7 Perspective (scroll-diff)
+-- scroll 5724 -> 6174
+0/0/1/1/0/0 «ul» tf: matrix(1, 0, 0, 1, -78.996, 0) -> matrix(1, 0, 0, 1, -156, 0)
+-- scroll 6174 -> 6624
+0/0/1/1/0/0 «ul» tf: matrix(1, 0, 0, 1, -156, 0) -> matrix(1, 0, 0, 1, -234.996, 0)
+-- scroll 6624 -> 6937
+0/0/1/1/0/0 «ul» tf: matrix(1, 0, 0, 1, -234.996, 0) -> matrix(1, 0, 0, 1, -313.962, 0)
+-- scroll 6937 -> 7249
+0/0/1/1/0/0 «ul» tf: matrix(1, 0, 0, 1, -313.962, 0) -> matrix(1, 0, 0, 1, -392.964, 0)
+-- scroll 7249 -> 7121
+0/0/1/1/0/0 «ul» tf: matrix(1, 0, 0, 1, -392.964, 0) -> matrix(1, 0, 0, 1, -470.982, 0)
+
+===== SECTION 8 Testimonial (scroll-diff)
+
+===== SECTION 9 Propreties (scroll-diff)
+
+===== SECTION 10 Video (scroll-diff)
+
+===== SECTION 11 Sell with us (scroll-diff)
+
+===== SECTION 12 Blog (scroll-diff)
+
+===== SECTION 13 Contact (scroll-diff)
+
+===== SECTION 14 Desktop (scroll-diff)
+
+===== NAV vs scroll
+y=0
+  Desktop y0 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+y=50
+  Desktop y-50 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+y=150
+  Desktop y-150 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+y=400
+  Desktop y-400 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+y=900
+  Desktop y-900 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+y=2000
+  Desktop y-2000 h68 op1 bgrgba(255, 255, 255, 0) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+  Desktop/On Scroll y0 h68 op1 bgrgb(8, 8, 8) tfnone | parent pos static topauto op1 tfnone dispcontents vis visible
+
+===== HOVER nav link Buy & Rent
+0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -40.8516, 0)
+0/0/1 «div» tf: matrix(1, 0, 0, 1, -40.8516, 0) -> none
+  (after ~80ms) 0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -40.3635, 13.2232) || 0/0/1 «div» tf: matrix(1, 0, 0, 1, -40.8516, 0) -> matrix(1, 0, 0, 1, 0, 13.2232)
+  (after ~160ms) 0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -40.8373, 0.386893) || 0/0/1 «div» tf: matrix(1, 0, 0, 1, -40.8516, 0) -> matrix(1, 0, 0, 1, 0, 0.386893)
+
+===== HOVER nav Talk to us
+0/0 «a» op: 1 -> 0.9
+0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -34.7578, 0)
+0/0/1 «div» tf: matrix(1, 0, 0, 1, -34.7578, 0) -> none
+  (after ~80ms) 0/0 «a» op: 1 -> 0.941967 || 0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -34.7578, 13.7885) || 0/0/1 «div» tf: matrix(1, 0, 0, 1, -34.7578, 0) -> matrix(1, 0, 0, 1, 0, 13.7885)
+  (after ~160ms) 0/0 «a» op: 1 -> 0.900839 || 0/0/0 «div» tf: none -> matrix(1, 0, 0, 1, -34.7578, 0.277286) || 0/0/1 «div» tf: matrix(1, 0, 0, 1, -34.7578, 0) -> matrix(1, 0, 0, 1, 0, 0.277286)
+
+===== HOVER About: More about us button
+0/0/0 «white text» op: 1 -> 0
+0/0/1 «black text» op: 0 -> 1
+0/0/2/0 «circle» bg: rgb(255, 255, 255) -> rgb(8, 8, 8)
+0/0/2/0/0 «Arrow Icon» tf: matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) -> none ; w: 31 -> 22 ; h: 31 -> 22
+0/0/2/0/0/0/0 «svg» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 31 -> 22 ; h: 31 -> 22 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255)
+0/0/2/0/0/0/0/0 «g» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 21 -> 17 ; h: 21 -> 14 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255)
+0/0/2/0/0/0/0/0/0 «path» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 21 -> 17 ; h: 21 -> 14 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255)
+0/0/2/1 «circle transition» tf: none -> matrix(1, 0, 0, 1, -260, -260) ; w: 35 -> 520 ; h: 35 -> 520
+  (after ~80ms) 0/0/0 «white text» op: 1 -> 0.56527 || 0/0/1 «black text» op: 0 -> 0.43473 || 0/0/2/0 «circle» bg: rgb(255, 255, 255) -> rgb(191, 191, 191) || 0/0/2/0/0 «Arrow Icon» tf: matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) -> matrix(0.905601, -0.424131, 0.424131, 0.905601, 0, 0) ; w: 31 -> 29 ; h: 31 -> 29 || 0/0/2/0/0/0/0 «svg» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 31 -> 29 ; h: 31 -> 29 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255) || 0/0/2/0/0/0/0/0 «g» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; h: 21 -> 19 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255)
+  (after ~160ms) 0/0/0 «white text» op: 1 -> 0.108406 || 0/0/1 «black text» op: 0 -> 0.891594 || 0/0/2/0 «circle» bg: rgb(255, 255, 255) -> rgb(84, 84, 84) || 0/0/2/0/0 «Arrow Icon» tf: matrix(0.707107, -0.707107, 0.707107, 0.707107, 0, 0) -> matrix(0.996495, -0.0836534, 0.0836534, 0.996495, 0, 0) ; w: 31 -> 24 ; h: 31 -> 24 || 0/0/2/0/0/0/0 «svg» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 31 -> 24 ; h: 31 -> 24 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255) || 0/0/2/0/0/0/0/0 «g» col: rgb(8, 8, 8) -> rgb(255, 255, 255) ; w: 21 -> 18 ; h: 21 -> 15 ; bd: rgb(8, 8, 8) -> rgb(255, 255, 255)
+
+===== HOVER Listing card 1
+0/0/0 «Image» w: 427 -> 444 ; h: 340 -> 354
+0/0/0/0 «div» w: 427 -> 444 ; h: 340 -> 354
+0/0/0/0/0 «img» w: 427 -> 444 ; h: 340 -> 354
+  (after ~80ms) 0/0/0 «Image» tf: none -> matrix(0.984977, 0, 0, 0.98498, 0, 0) ; w: 427 -> 437 ; h: 340 -> 348 || 0/0/0/0 «div» w: 427 -> 437 ; h: 340 -> 348 || 0/0/0/0/0 «img» w: 427 -> 437 ; h: 340 -> 348
+  (after ~160ms) 0/0/0 «Image» tf: none -> matrix(0.999825, 0, 0, 0.999825, 0, 0) ; w: 427 -> 444 ; h: 340 -> 354 || 0/0/0/0 «div» w: 427 -> 444 ; h: 340 -> 354 || 0/0/0/0/0 «img» w: 427 -> 444 ; h: 340 -> 354
+
+===== HOVER Services row 1
+0/0 «Image» op: 0 -> 1 ; w: 1410 -> 1440 ; h: 220 -> 250
+0/0/0 «div» w: 1410 -> 1440 ; h: 220 -> 250
+0/0/0/0 «img» w: 1410 -> 1440 ; h: 220 -> 250
+0/0/1 «Overlay» w: 1410 -> 1440 ; h: 220 -> 250
+  (after ~80ms) 0/0 «Image» op: 0 -> 1 ; tf: none -> matrix(0.988854, 0, 0, 0.935797, 0, 0) ; w: 1410 -> 1424 ; h: 220 -> 234 || 0/0/0 «div» w: 1410 -> 1424 ; h: 220 -> 234 || 0/0/0/0 «img» w: 1410 -> 1424 ; h: 220 -> 234 || 0/0/1 «Overlay» tf: none -> matrix(1, 0, 0, 1, 0, 0) ; w: 1410 -> 1424 ; h: 220 -> 234 || 0/1/1/1/0 «svg» tf: none -> matrix(1, 0, 0, 1, -37.7691, 0)
+  (after ~160ms) 0/0 «Image» op: 0 -> 1 ; tf: none -> matrix(0.999455, 0, 0, 0.996861, 0, 0) ; w: 1410 -> 1439 ; h: 220 -> 249 || 0/0/0 «div» w: 1410 -> 1439 ; h: 220 -> 249 || 0/0/0/0 «img» w: 1410 -> 1439 ; h: 220 -> 249 || 0/0/1 «Overlay» tf: none -> matrix(1, 0, 0, 1, 0, 0) ; w: 1410 -> 1439 ; h: 220 -> 249 || 0/1/1/1/0 «svg» tf: none -> matrix(1, 0, 0, 1, -1.84656, 0)
+
+===== HOVER Offplan card 1
+0/0/0 «Image» w: 427 -> 444 ; h: 360 -> 374
+0/0/0/0 «div» w: 427 -> 444 ; h: 360 -> 374
+0/0/0/0/0 «img» w: 427 -> 444 ; h: 360 -> 374
+  (after ~80ms) 0/0/0 «Image» tf: none -> matrix(0.984368, 0, 0, 0.984374, 0, 0) ; w: 427 -> 437 ; h: 360 -> 369 || 0/0/0/0 «div» w: 427 -> 437 ; h: 360 -> 369 || 0/0/0/0/0 «img» w: 427 -> 437 ; h: 360 -> 369
+  (after ~160ms) 0/0/0 «Image» tf: none -> matrix(0.998866, 0, 0, 0.998867, 0, 0) ; w: 427 -> 443 ; h: 360 -> 374 || 0/0/0/0 «div» w: 427 -> 443 ; h: 360 -> 374 || 0/0/0/0/0 «img» w: 427 -> 443 ; h: 360 -> 374
+
+===== HOVER Blog card 1
+0/1/0 «div» tf: none -> matrix(1.05, 0, 0, 1.05, 0, 0) ; w: 407 -> 427 ; h: 290 -> 305
+0/1/0/0 «div» w: 407 -> 427 ; h: 290 -> 305
+0/1/0/0/0 «img» w: 407 -> 427 ; h: 290 -> 305
+  (after ~80ms) 0/1/0 «div» tf: none -> matrix(1.01836, 0, 0, 1.01836, 0, 0) ; w: 407 -> 414 ; h: 290 -> 295 || 0/1/0/0 «div» w: 407 -> 414 ; h: 290 -> 295 || 0/1/0/0/0 «img» w: 407 -> 414 ; h: 290 -> 295
+  (after ~160ms) 0/1/0 «div» tf: none -> matrix(1.03268, 0, 0, 1.03268, 0, 0) ; w: 407 -> 420 ; h: 290 -> 299 || 0/1/0/0 «div» w: 407 -> 420 ; h: 290 -> 299 || 0/1/0/0/0 «img» w: 407 -> 420 ; h: 290 -> 299
+hover target missing Sell feature card 1
+
+===== HOVER Testimonial pager 2
+0/1 «2» op: 0.3 -> 1 ; tf: none -> matrix(1.05, 0, 0, 1.05, 0, 0) ; w: 37 -> 39 ; h: 37 -> 39
+0/1/0 «Caption» w: 11 -> 12 ; h: 26 -> 27
+0/1/0/0 «p "2"» w: 11 -> 12 ; h: 26 -> 27
+  (after ~80ms) 0/1 «2» op: 0.3 -> 0.73735 ; tf: none -> matrix(1.03162, 0, 0, 1.03162, 0, 0) ; w: 37 -> 38 ; h: 37 -> 38 || 0/1/0 «Caption» h: 26 -> 27 || 0/1/0/0 «p "2"» h: 26 -> 27
+  (after ~160ms) 0/1 «2» op: 0.3 -> 0.997986 ; tf: none -> matrix(1.04991, 0, 0, 1.04991, 0, 0) ; w: 37 -> 39 ; h: 37 -> 39 || 0/1/0 «Caption» w: 11 -> 12 ; h: 26 -> 27 || 0/1/0/0 «p "2"» w: 11 -> 12 ; h: 26 -> 27
+
+===== HOVER Footer link
+
+  (after ~80ms) 
+  (after ~160ms) 
+
+===== HOVER Contact submit
+0/0 «button» op: 1 -> 0.9
+0/0/1/0 «div» tf: none -> matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0) ; w: 20 -> 28 ; h: 20 -> 28
+0/0/1/0/0/0 «svg» w: 20 -> 28 ; h: 20 -> 28
+0/0/1/0/0/0/0 «g» w: 11 -> 16 ; h: 11 -> 16
+0/0/1/0/0/0/0/0 «path» w: 11 -> 16 ; h: 11 -> 16
+  (after ~80ms) 0/0 «button» op: 1 -> 0.969523 || 0/0/1/0 «div» tf: none -> matrix(0.970396, 0.241519, -0.241519, 0.970396, 0, 0) ; w: 20 -> 24 ; h: 20 -> 24 || 0/0/1/0/0/0 «svg» w: 20 -> 24 ; h: 20 -> 24 || 0/0/1/0/0/0/0 «g» w: 11 -> 14 ; h: 11 -> 14 || 0/0/1/0/0/0/0/0 «path» w: 11 -> 14 ; h: 11 -> 14
+  (after ~160ms) 0/0 «button» op: 1 -> 0.90237 || 0/0/1/0 «div» tf: none -> matrix(0.719311, 0.694688, -0.694688, 0.719311, 0, 0) ; w: 20 -> 28 ; h: 20 -> 28 || 0/0/1/0/0/0 «svg» w: 20 -> 28 ; h: 20 -> 28 || 0/0/1/0/0/0/0 «g» w: 11 -> 16 ; h: 11 -> 16 || 0/0/1/0/0/0/0/0 «path» w: 11 -> 16 ; h: 11 -> 16
+
+===== HOVER Hero filter select
+
+  (after ~80ms) 
+  (after ~160ms) 
+
+===== HOVER Hero See all properties
+0/6 «All properties» op: 1 -> 0.85
+  (after ~80ms) 0/6 «All properties» op: 1 -> 0.909192
+  (after ~160ms) 0/6 «All properties» op: 1 -> 0.850816

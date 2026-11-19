@@ -1,0 +1,36 @@
+# Perspective top=5121 h=910 (viewport tablet 1024px)
+section«Perspective» [x0 y0 1024x910] bg:rgb(255, 255, 255) | flex:column gap10px j:center a:center | ov:hidden | z:1 | tr:all
+  div«Container» [x0 y0 1024x910] pad:120px 0px 100px | flex:row gap10px j:center a:center | z:1 | tr:all
+    div [x0 y-100 0x0] tr:all
+      div«Image» [x0 y0 1024x910] ov:clip | z:1 | tr:all
+        div [x0 y0 1024x910] tr:all
+          img [x0 y0 1024x910] ov:clip | tr:all | IMG PdivMo7OlzGYxaVYxVyRWuyMw.webp fit:cover 0% 50%
+    div«Content» [x0 y120 1024x690] pad:0px 40px 80px | flex:column gap60px j:center a:center | z:1 | tr:all
+      div«Header» [x40 y120 944x170] flex:row gap80px j:center a:flex-end | tr:all
+        div«Line» [x40 y120 1x170] bgi:linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 100%) | ov:clip | z:1 | tr:all
+        div«Content» [x40 y120 554x170] pad:0px 0px 0px 36px | flex:column gap7px j:center a:flex-start | tr:all
+          div [x76 y120 500x20] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+            p [x76 y120 500x20] "Our perspective" | SANSVAR 15px/20.25px w400 ls0.3px rgb(8, 8, 8) uppercase | tr:all
+          div [x76 y147 518x143] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x76 y147 518x143] "Defined by detail, shaped by experience & guided by market understanding" | SERIF 44px/47.52px w300 ls-2.2px rgb(8, 8, 8) | tr:all
+        div [x674 y233 311x57] flex:column gapnormal j:flex-start a:normal | op:0.9 | tr:all
+          p [x674 y233 311x57] "Every property is presented with intent—balancing design, positioning, and timing to achieve the strongest possible outcome." | SANS 14px/18.9px w400 ls-0.28px rgb(8, 8, 8) align:left | tr:all
+      div [x0 y-100 0x0] tr:all
+        div«Images» [x-610 y350 2244x380] flex:row gap28px j:flex-start a:flex-start | ov:clip | z:1 | tr:all
+          ul [x-701 y350 2244x380] flex:row gap28px j:flex-start a:flex-start | tf:matrix(1, 0, 0, 1, -91.002, 0) | tr:all
+            li [x-701 y350 540x380] tr:all
+              div«Image» [x-701 y350 540x380] ov:clip | tr:all
+                div [x-701 y350 540x380] tr:all
+                  img [x-701 y350 540x380] ov:clip | tr:all | IMG JEIynePa5vZ213CM888aa6UKFs.webp fit:cover 50% 50%
+            li [x-133 y350 540x340] tr:all
+              div«Image» [x-133 y350 540x340] ov:clip | tr:all
+                div [x-133 y350 540x340] tr:all
+                  img [x-133 y350 540x340] ov:clip | tr:all | IMG l2LfszYuiVqMJi1st91eEdn5XwY.jpg fit:cover 50% 50%
+            li [x435 y350 540x380] tr:all
+              div«Image» [x435 y350 540x380] ov:clip | tr:all
+                div [x435 y350 540x380] tr:all
+                  img [x435 y350 540x380] ov:clip | tr:all | IMG 92I5bWMB9Kc3QkgN1pO5Nxa1Q.webp fit:cover 50% 50%
+            li [x1003 y350 540x340] tr:all
+              div«Image» [x1003 y350 540x340] ov:clip | tr:all
+                div [x1003 y350 540x340] tr:all
+                  img [x1003 y350 540x340] ov:clip | tr:all | IMG HnSKzpmtu0TiQDp4zoVBVeWLhQ.jpg fit:cover 50% 50%

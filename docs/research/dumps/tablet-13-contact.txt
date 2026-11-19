@@ -1,0 +1,62 @@
+# Contact top=11296 h=971 (viewport tablet 1024px)
+section«Contact» [x0 y0 1024x971] bg:rgb(255, 255, 255) | pad:80px 40px 140px | flex:column gap0px j:center a:center | z:1 | tr:all
+  div«Container» [x40 y80 944x751] pad:120px 0px 0px | flex:column gap60px j:center a:flex-start | z:1 | tr:all
+    div«Line» [x40 y80 944x1] bg:rgba(22, 35, 27, 0.16) | ov:clip | z:1 | tr:all
+    div«Header» [x40 y200 661x115] pad:0px 0px 0px 32px | flex:column gap12px j:center a:flex-start | ov:hidden | tr:all
+      div [x72 y200 629x46] flex:column gapnormal j:flex-start a:normal | tr:all
+        h2 [x72 y200 629x46] "Let’s discuss your next move" | SERIF 46px/46px w300 ls-2.53px rgb(8, 8, 8) align:left | tr:all
+      div [x72 y258 400x57] flex:column gapnormal j:flex-start a:normal | op:0.75 | tr:all
+        p [x72 y258 400x57] "Share your details and we’ll connect with you to understand your goals, timeline, and the opportunities best suited to your next step." | SANS 14px/18.9px w400 ls-0.28px rgb(8, 8, 8) align:left | tr:all
+      div«Line» [x40 y200 1x115] bgi:linear-gradient(rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 100%) | ov:clip | z:1 | tr:all
+    form [x40 y375 800x456] grid:385px 385px rows:40px 40px 40px 170px 46px gap30px | ov:hidden | tr:all
+      div [x40 y375 385x40] flex:row gapnormal j:normal a:center | ov:hidden | tr:background, box-shadow
+        input [x40 y375 385x40] ov:clip | tr:all | INPUT ph="YOUR NAME" SANS 15px rgb(8, 8, 8)
+      div [x455 y375 385x40] flex:row gapnormal j:normal a:center | ov:hidden | tr:background, box-shadow
+        input [x455 y375 385x40] ov:clip | tr:all | INPUT ph="YOUR EMAIL" SANS 15px rgb(8, 8, 8)
+      div [x40 y445 385x40] flex:row gapnormal j:normal a:center | ov:hidden | tr:background, box-shadow
+        input [x40 y445 385x40] ov:clip | tr:all | INPUT ph="CONTACT NUMBER" SANS 15px rgb(8, 8, 8)
+      div [x455 y445 385x40] ov:hidden | tr:background, box-shadow
+        select [x455 y445 385x40] ov:clip | tr:all | SELECT ph="" SANS 15px rgb(8, 8, 8) options=PREFERED CONTACT/Phone/Email/WhatsApp
+          option [x0 y-100 0x0] "PREFERED CONTACT" | SANS 15px/18px w400 ls0.75px rgba(0, 0, 0, 0.4) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Phone" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Email" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "WhatsApp" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+      div [x40 y515 385x40] ov:hidden | tr:background, box-shadow
+        select [x40 y515 385x40] ov:clip | tr:all | SELECT ph="" SANS 15px rgb(8, 8, 8) options=I'M LOOKING TO/Buy a property/Rent a property/Sell a property/Something else
+          option [x0 y-100 0x0] "I'M LOOKING TO" | SANS 15px/18px w400 ls0.75px rgba(0, 0, 0, 0.4) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Buy a property" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Rent a property" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Sell a property" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Something else" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+      div [x455 y515 385x40] ov:hidden | tr:background, box-shadow
+        select [x455 y515 385x40] ov:clip | tr:all | SELECT ph="" SANS 15px rgb(8, 8, 8) options=SELECT LOCATION/Los Angeles/Beverly Hills/Santa Monica/Newport Beach/San Diego/Somewhere else...
+          option [x0 y-100 0x0] "SELECT LOCATION" | SANS 15px/18px w400 ls0.75px rgba(0, 0, 0, 0.4) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Los Angeles" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Beverly Hills" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Santa Monica" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Newport Beach" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "San Diego" | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+          option [x0 y-100 0x0] "Somewhere else..." | SANS 15px/18px w400 ls0.75px rgb(0, 0, 0) | pad:0px 2px 1px | tr:all
+      div [x40 y585 800x170] flex:row gapnormal j:normal a:center | ov:hidden | tr:background, box-shadow
+        textarea [x40 y585 800x170] flex:row gapnormal j:normal a:normal | ov:hidden auto | tr:all | TEXTAREA ph="YOUR ENQUIRY" SANS 15px rgb(8, 8, 8)
+      div«Button» [x40 y785 800x46] flex:column gap10px j:center a:flex-start | ov:clip | tr:all
+        div [x0 y-100 0x0] tr:all
+          div [x40 y785 250x46] tr:all
+            button«Default» [x40 y785 250x46] bg:rgb(8, 8, 8) | rad:40px | pad:5px 5px 5px 24px | flex:row gapnormal j:space-between a:center | tr:all
+              div [x64 y797 55x22] flex:column gapnormal j:flex-start a:normal | tr:all
+                p [x64 y797 55x22] "Submit" | SANS 17px/22.1px w400 ls-0.17px rgb(255, 255, 255) | tr:all
+              div«Icon» [x249 y790 36x36] bg:rgb(255, 255, 255) | rad:40px | pad:8px | flex:row gap10px j:flex-start a:center | ov:hidden | tr:all
+                div [x257 y798 20x20] tr:all
+                  div [x0 y-100 0x0] tr:all
+                    svg [x257 y798 20x20] color:rgb(8, 8, 8)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)
+      input [x117 y385 0x0] bg:rgb(255, 255, 255) | bd:2px 2px 2px 2px rgb(118, 118, 118) inset | pad:1px 2px | tf:matrix(0, 0, 0, 0, 0, 0) | ov:clip | tr:all | INPUT ph="" sans-serif 12px rgb(0, 0, 0)

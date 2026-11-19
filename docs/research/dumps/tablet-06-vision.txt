@@ -1,0 +1,20 @@
+# Vision top=4242 h=879 (viewport tablet 1024px)
+section«Vision» [x0 y0 1024x879] bg:rgb(255, 255, 255) | pad:100px 40px 40px | flex:column gap0px j:center a:center | ov:clip | z:1 | tr:all
+  div«Container» [x40 y100 944x739] pad:0px 16px | flex:column gap80px j:center a:flex-start | ov:clip | z:1 | tr:all
+    div [x0 y-100 0x0] tr:all
+      div [x56 y100 912x48] tr:all
+        div«Light» [x56 y100 912x48] pad:30px 0px 0px | flex:row gap10px j:flex-start a:center | ov:clip | tr:all
+          div [x56 y130 912x18] flex:column gapnormal j:flex-start a:normal | op:0.8 | tr:all
+            p [x56 y130 912x18] "Every move matters" | SANSVAR 15px/18px w400 ls0.3px rgb(8, 8, 8) uppercase | tr:all
+    div«Services Tabs» [x56 y228 912x611] flex:row gap40px j:flex-start a:flex-start | tr:all
+      div«Right» [x56 y228 825x611] pad:0px 0px 120px 40px | flex:column gap55px j:center a:flex-start | ov:clip | tr:all
+        div«Line» [x56 y228 1x611] bgi:linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0) 79.179%) | ov:clip | z:1 | tr:all
+        div«1st» [x96 y228 785x127] pad:0px 30px 55px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x96 y228 755x72] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x96 y228 755x72] "Access exceptional properties across California’s most sought-after neighborhoods with confidence." | SERIF 34px/36.04px w300 ls-1.7px rgb(8, 8, 8) | tr:all
+        div«2nd» [x96 y410 785x127] pad:0px 30px 55px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x96 y410 755x72] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x96 y410 755x72] "Move forward with confidence, supported by insight, discretion, and proven experience." | SERIF 34px/36.04px w300 ls-1.7px rgb(8, 8, 8) | tr:all
+        div«3rd» [x96 y592 785x127] pad:0px 30px 55px 0px | flex:row gap10px j:center a:center | tr:all
+          div«Heading» [x96 y592 755x72] flex:column gapnormal j:flex-start a:normal | tr:all
+            h3 [x96 y592 755x72] "Position every opportunity with strategy, precision, and deep understanding of market dynamics." | SERIF 34px/36.04px w300 ls-1.7px rgb(8, 8, 8) | tr:all
