@@ -36,11 +36,11 @@ function ParallaxPortrait() {
     >
       <motion.div className="absolute inset-x-0 top-[-4.5%] h-[109%]" style={{ y }}>
         <Image
-          src="/images/jacek-wnuk.webp"
+          src="/images/jacek-wnuk-portrait.webp"
           alt="Jacek Wnuk, Geschäftsführer der MSH Sachwerte GmbH"
           fill
           sizes="(min-width: 1200px) 481px, (min-width: 810px) 37vw, 100vw"
-          className="object-cover object-[50%_30%]"
+          className="object-cover object-[50%_5%]"
         />
       </motion.div>
     </div>
