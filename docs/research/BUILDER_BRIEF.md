@@ -1,7 +1,7 @@
 # Builder brief — Ashford & Co clone (read fully before coding)
 
 ## Setup (you are in your own git worktree)
-1. `git reset --hard 66f97e7` (foundation commit on branch `clone/ashford`; worktrees may start on another branch).
+1. `git reset --hard 1f80e52` (foundation commit on branch `clone/ashford`; worktrees may start on another branch).
 2. Link deps instead of installing: `cmd //c "mklink /J node_modules C:\\Users\\Siar\\Projekte\\ashford-clone\\node_modules"`
    (fallback: `npm install`).
 3. Stack: Next.js 16 App Router, React 19, Tailwind v4, TypeScript strict (no `any`), `motion` (import from `"motion/react"`).
