@@ -68,7 +68,7 @@ export function VisionSection() {
 
         <div className="flex w-full items-start gap-10">
           {/* Left: sticky image stack (desktop only) */}
-          <div className="sticky top-[100px] hidden w-[663px] shrink-0 pb-[50px] desktop:block">
+          <div className="sticky top-[100px] hidden h-[900px] w-[663px] shrink-0 pb-[50px] desktop:block">
             <div className="relative h-[660px] w-[597px]">
               {LAYERS.map((layer) => (
                 <div

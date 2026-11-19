@@ -173,7 +173,7 @@ function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
     >
       {/* Desktop (>=1200) */}
       <div className="hidden h-[68px] px-[40px] desktop:flex desktop:items-center desktop:justify-center">
-        <div className="relative mx-auto flex h-full w-full max-w-[1340px] items-center justify-between py-[18px]">
+        <div className="hairline relative mx-auto flex h-full w-full max-w-[1340px] items-center justify-between py-[18px] [--hairline-w:0_0_1px_0]">
           <Logo tone="light" />
           <DesktopLinks />
           <TalkPill />

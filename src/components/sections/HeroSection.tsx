@@ -169,7 +169,7 @@ export function HeroSection() {
   const videoY = useTransform(scrollY, (v) => v * 0.1);
 
   return (
-    <section className="relative flex h-svh w-full items-center justify-center bg-ink">
+    <section className="relative flex h-[97vh] w-full items-center justify-center bg-ink tablet:h-screen">
       <div className="relative flex h-full w-full flex-col items-center justify-end overflow-clip px-[15px] pt-[140px] tablet:px-10">
         {/* Background video + overlays */}
         <div className="absolute inset-0 z-[1] overflow-clip">
