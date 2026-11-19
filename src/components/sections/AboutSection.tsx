@@ -27,20 +27,20 @@ function ParallaxPortrait() {
     target: frameRef,
     offset: ["start end", "end start"],
   });
-  const y = useTransform(scrollYProgress, [0, 1], [-53, 30]);
+  const y = useTransform(scrollYProgress, [0, 1], ["-4%", "3.5%"]);
 
   return (
     <div
       ref={frameRef}
       className="relative aspect-[481/536] w-full overflow-hidden tablet:w-[85.02%] desktop:w-[78.08%]"
     >
-      <motion.div className="absolute inset-x-0 top-0 h-[110.07%]" style={{ y }}>
+      <motion.div className="absolute inset-x-0 top-[-4.5%] h-[109%]" style={{ y }}>
         <Image
-          src="/images/about-portrait.webp"
-          alt="Porträt – MSH Sachwerte"
+          src="/images/jacek-wnuk.webp"
+          alt="Jacek Wnuk, Geschäftsführer der MSH Sachwerte GmbH"
           fill
           sizes="(min-width: 1200px) 481px, (min-width: 810px) 37vw, 100vw"
-          className="object-cover"
+          className="object-cover object-[50%_30%]"
         />
       </motion.div>
     </div>
