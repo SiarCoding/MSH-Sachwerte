@@ -104,34 +104,29 @@ function LinkList({ links }: { links: FooterLink[] }) {
 }
 
 /* ---------------------------------------------------------------------------
- * Architecture image band (sits between the white Contact section and the footer)
- * Wrapper keeps the image's natural ratio (7680×2029 → 1440×380 / 1024×271 / 390×103).
- * Image is 110% tall and parallaxes: translateY = -(wrapper top in viewport) / 18
- * (measured: -50px when the band enters at the viewport bottom, 0 at the top, +5.6px per 100px after).
+ * Heritage roofline (sits between the cream Contact section and the footer)
+ * Cut-out with transparent sky (3840×1440): the contact section's cream runs on behind the dome and the
+ * sandstone facade fades into the navy footer. While the band scrolls in, the building rises from behind the footer.
+ * Phone: fixed height, centred on the dome.
  * ------------------------------------------------------------------------- */
 
-function ImageBand() {
+function HeritageRoofline() {
   const ref = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const y = useTransform(scrollYProgress, (p) => {
-    if (typeof window === "undefined" || !ref.current) return 0;
-    const vh = window.innerHeight;
-    const h = ref.current.offsetHeight;
-    const top = vh - p * (vh + h);
-    return -top / 18;
-  });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end end"] });
+  const y = useTransform(scrollYProgress, [0, 1], ["16%", "0%"]);
 
   return (
-    <div ref={ref} className="relative aspect-[7680/2029] w-full overflow-hidden">
-      <motion.div className="absolute inset-x-0 top-0 h-[110%]" style={{ y }}>
+    <div ref={ref} aria-hidden="true" className="relative h-[270px] w-full overflow-hidden bg-cream tablet:aspect-[3840/1440] tablet:h-auto">
+      <motion.div className="absolute inset-0 motion-reduce:transform-none!" style={{ y }}>
         <Image
-          src="/images/footer-architecture.webp"
+          src="/images/footer-denkmal-kuppel.webp"
           alt=""
           fill
-          sizes="100vw"
-          className="object-cover"
+          sizes="(min-width: 810px) 100vw, 720px"
+          className="object-cover object-bottom"
         />
       </motion.div>
+      <div className="absolute inset-x-0 bottom-0 h-[24%] bg-linear-to-t from-ink via-ink/55 to-ink/0" />
     </div>
   );
 }
@@ -208,7 +203,7 @@ function Kapitalanlagen() {
 export function Footer() {
   return (
     <>
-      <ImageBand />
+      <HeritageRoofline />
       <footer className="flex w-full flex-col items-center overflow-hidden bg-ink tablet:px-10">
         <div className="hairline flex w-full max-w-[1340px] flex-col items-center gap-[60px] px-[15px] pt-[120px] [--hairline-w:1px_0_0_0] tablet:gap-[130px] tablet:px-0 tablet:pt-[140px]">
           {/* Top: newsletter + Kapitalanlagen / Standorte */}

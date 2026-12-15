@@ -20,7 +20,7 @@ const pillars: Pillar[] = [
     text: "Historische Substanz, besondere Abschreibungsmöglichkeiten, Sanierungsqualität und langfristige Vermietbarkeit.",
     chips: ["Sanierungsqualität", "Denkmal-AfA*"],
     href: "/denkmalimmobilien",
-    image: "/images/listing-1.webp",
+    image: "/images/fassade-denkmal.webp",
   },
   {
     slug: "neubau-qng",
@@ -29,7 +29,7 @@ const pillars: Pillar[] = [
     text: "Moderner Wohnraum, Energieeffizienz, aktuelle Abschreibungsmodelle und projektbezogene Förderung.",
     chips: ["Energieeffizienz", "QNG-Förderung*"],
     href: "/neubau-qng",
-    image: "/images/listing-2.webp",
+    image: "/images/fassade-neubau.webp",
   },
   {
     slug: "bestand",
@@ -38,7 +38,7 @@ const pillars: Pillar[] = [
     text: "Bestehende Substanz, laufende Erträge, belastbare Kostenstruktur und nachvollziehbare Wirtschaftlichkeit.",
     chips: ["Laufende Erträge", "Cashflow"],
     href: "/bestandsimmobilien",
-    image: "/images/listing-3.webp",
+    image: "/images/fassade-bestand.webp",
   },
 ];
 
@@ -77,7 +77,7 @@ export function ListingsSection() {
             />
           </div>
 
-          <div className="grid w-full grid-cols-1 items-start gap-[30px] tablet:grid-cols-2 desktop:grid-cols-3">
+          <div className="grid w-full grid-cols-1 items-stretch gap-[30px] tablet:grid-cols-2 desktop:grid-cols-3">
             {pillars.map((p, i) => (
               <PropertyCard
                 key={p.slug}
@@ -91,20 +91,21 @@ export function ListingsSection() {
                     "tablet:col-span-2 tablet:w-[calc(50%-15px)] tablet:justify-self-center desktop:col-span-1 desktop:w-full",
                 )}
               >
-                <div className="flex w-full flex-col items-start gap-[24px] overflow-hidden">
+                <div className="flex w-full flex-1 flex-col items-start justify-between gap-[24px]">
                   <div className="flex w-full flex-col items-start gap-[10px]">
                     <CardHeading category={p.category} title={p.title} />
                     <p className="w-full font-sans text-[14px] leading-[19.6px] tracking-[-0.14px] text-white opacity-70 desktop:text-[15px] desktop:leading-[21px] desktop:tracking-[-0.15px]">
                       {p.text}
                     </p>
                   </div>
-                  <div className="flex w-full flex-wrap items-center justify-between gap-x-[24px] gap-y-[14px]">
-                    <div className="flex items-start gap-[10px]">
+                  {/* Pinned to the card's bottom edge, so chips and link line up across all cards */}
+                  <div className="flex w-full flex-col gap-[18px]">
+                    <div className="flex flex-wrap items-start gap-[10px]">
                       {p.chips.map((c) => (
                         <LabelChip key={c} label={c} />
                       ))}
                     </div>
-                    <MoreLink className="ml-auto" />
+                    <MoreLink className="w-full justify-between border-t border-line-dark pt-[16px]" />
                   </div>
                 </div>
               </PropertyCard>

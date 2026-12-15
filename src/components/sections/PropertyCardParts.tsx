@@ -80,8 +80,8 @@ export function PropertyCard({
 }: PropertyCardProps) {
   return (
     <motion.div initial="rest" animate="rest" whileHover="hover" className={cn("w-full min-w-0 tablet:flex-1", className)}>
-      <Link href={href} className="group flex w-full flex-col items-start justify-end gap-[18px]">
-        <div className={cn("relative w-full overflow-hidden", frameClassName)}>
+      <Link href={href} className="group flex h-full w-full flex-col items-start gap-[18px]">
+        <div className={cn("relative w-full shrink-0 overflow-hidden", frameClassName)}>
           <motion.div
             className="absolute inset-0"
             variants={{ rest: { scale: 1 }, hover: { scale: 1.04 } }}
@@ -101,7 +101,7 @@ export function PropertyCard({
             className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(11,31,54,0)_72%,#0B1F36_100%)]"
           />
         </div>
-        <div className="flex w-full flex-col items-center justify-center px-[12px]">{children}</div>
+        <div className="flex w-full flex-1 flex-col items-center px-[12px]">{children}</div>
       </Link>
     </motion.div>
   );

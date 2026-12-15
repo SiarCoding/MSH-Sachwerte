@@ -1,10 +1,11 @@
 import { Header } from "@/components/sections/Header";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { TrackRecordSection } from "@/components/sections/TrackRecordSection";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { ListingsSection } from "@/components/sections/ListingsSection";
+import { HeritageSection } from "@/components/sections/HeritageSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { VisionSection } from "@/components/sections/VisionSection";
-import { PerspectiveSection } from "@/components/sections/PerspectiveSection";
 import { TestimonialSection } from "@/components/sections/TestimonialSection";
 import { OffPlanSection } from "@/components/sections/OffPlanSection";
 import { VideoSection } from "@/components/sections/VideoSection";
@@ -18,11 +19,12 @@ export default function Home() {
     <main className="relative bg-ink">
       <Header />
       <HeroSection />
+      <TrackRecordSection />
       <AboutSection />
       <ListingsSection />
+      <HeritageSection />
       <ServicesSection />
       <VisionSection />
-      <PerspectiveSection />
       <TestimonialSection />
       <OffPlanSection />
       <VideoSection />

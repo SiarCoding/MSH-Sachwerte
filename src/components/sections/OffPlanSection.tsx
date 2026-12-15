@@ -1,51 +1,50 @@
 import { PillButton } from "@/components/PillButton";
 import { cn } from "@/lib/utils";
-import { CardHeading, Chip, PriceText, PropertyCard, SectionHeader } from "./PropertyCardParts";
+import { CardHeading, Chip, PropertyCard, SectionHeader } from "./PropertyCardParts";
 
 type Project = {
   slug: string;
   location: string;
   title: string;
-  price: string;
   status: string;
   product: string;
   image: string;
 };
 
+/** Examples until MSH supplies real projects (then add name, price via <PriceText> and the actual status). */
 const projects: Project[] = [
   {
     slug: "dresden-sachsen",
     location: "Dresden & Sachsen",
-    title: "[Projektname folgt]",
-    price: "Kaufpreis auf Anfrage",
-    status: "verfügbar",
+    title: "Stadtvilla in Striesen",
+    status: "Beispielprojekt",
     product: "Denkmal",
-    image: "/images/offplan-1.webp",
+    image: "/images/projekt-dresden.webp",
   },
   {
     slug: "leipzig-mitteldeutschland",
     location: "Leipzig / Mitteldeutschland",
-    title: "[Projektname folgt]",
-    price: "Kaufpreis auf Anfrage",
-    status: "vorgemerkt",
+    title: "Klinkerneubau in Plagwitz",
+    status: "Beispielprojekt",
     product: "Neubau & QNG",
-    image: "/images/offplan-2.webp",
+    image: "/images/projekt-leipzig.webp",
   },
   {
     slug: "berlin",
     location: "Berlin",
-    title: "[Projektname folgt]",
-    price: "Kaufpreis auf Anfrage",
-    status: "verfügbar",
+    title: "Wohnhaus der 1930er-Jahre",
+    status: "Beispielprojekt",
     product: "Bestand",
-    image: "/images/offplan-3.webp",
+    image: "/images/projekt-berlin.webp",
   },
 ];
 
-function InfoChip({ label, value }: { label: string; value: string }) {
+function InfoChip({ label, value }: { label?: string; value: string }) {
   return (
     <Chip>
-      <p className="font-sans text-[14px] leading-[16.8px] whitespace-nowrap text-white opacity-70">{label}</p>
+      {label && (
+        <p className="font-sans text-[14px] leading-[16.8px] whitespace-nowrap text-white opacity-70">{label}</p>
+      )}
       <p className="font-sans text-[14px] leading-[16.8px] whitespace-nowrap text-white">{value}</p>
     </Chip>
   );
@@ -78,24 +77,25 @@ export function OffPlanSection() {
                 key={p.slug}
                 href="/projekte"
                 image={p.image}
-                alt={`Projekt in ${p.location}`}
+                alt={`Beispielprojekt: ${p.title}, ${p.location}`}
                 frameClassName="h-[360px]"
-                imageClassName="object-top"
+                imageClassName="object-center"
                 className={cn(i === 2 && "hidden desktop:block")}
               >
                 <div className="flex w-full flex-col items-start gap-[20px] overflow-hidden">
                   <CardHeading location={p.location} title={p.title} />
-                  <div className="flex w-full flex-col items-start justify-center gap-[11px]">
-                    <PriceText className="opacity-90">{p.price}</PriceText>
-                    <div className="flex w-full flex-wrap items-start gap-[10px] overflow-hidden">
-                      <InfoChip label="Status:" value={p.status} />
-                      <InfoChip label="Produktart:" value={p.product} />
-                    </div>
+                  <div className="flex w-full flex-wrap items-start gap-[10px] overflow-hidden">
+                    <InfoChip value={p.status} />
+                    <InfoChip label="Produktart:" value={p.product} />
                   </div>
                 </div>
               </PropertyCard>
             ))}
           </div>
+
+          <p className="w-full font-sans text-[13px] leading-[18px] text-white opacity-55">
+            Beispielhafte Visualisierungen, keine konkreten Angebote.
+          </p>
         </div>
       </div>
     </section>

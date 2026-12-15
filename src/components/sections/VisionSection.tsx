@@ -30,9 +30,21 @@ const BLOCKS = [
 
 /** Bottom→top stacking order; `visibleUntil` = highest active index for which the layer is shown. */
 const LAYERS = [
-  { src: "/images/vision-1.png", visibleUntil: Infinity, position: "object-center" },
-  { src: "/images/vision-2.png", visibleUntil: 1, position: "object-center" },
-  { src: "/images/vision-3.webp", visibleUntil: 0, position: "object-[50%_0%]" },
+  {
+    src: "/images/strategie-3-kalkulation.webp",
+    alt: "Grundriss, Taschenrechner und Architekturmodell auf einem Besprechungstisch",
+    visibleUntil: Infinity,
+  },
+  {
+    src: "/images/strategie-2-beratung.webp",
+    alt: "Jacek Wnuk prüft Unterlagen an einem Besprechungstisch",
+    visibleUntil: 1,
+  },
+  {
+    src: "/images/strategie-1-schreibtisch.webp",
+    alt: "Schreibtisch mit Mappe am Fenster, Blick auf sanierte Altbaufassaden",
+    visibleUntil: 0,
+  },
 ];
 
 export function VisionSection() {
@@ -78,7 +90,7 @@ export function VisionSection() {
                     active <= layer.visibleUntil ? "opacity-100" : "opacity-0",
                   )}
                 >
-                  <Image src={layer.src} alt="" fill sizes="597px" className={cn("object-cover", layer.position)} />
+                  <Image src={layer.src} alt={layer.alt} fill sizes="597px" className="object-cover" />
                 </div>
               ))}
             </div>

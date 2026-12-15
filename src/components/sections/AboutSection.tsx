@@ -21,29 +21,81 @@ const metrics: Metric[] = [
   { amount: "2", title: "Standorte: Ahrensfelde & Dresden", heightClass: "tablet:h-[390px]" },
 ];
 
+/**
+ * Cut-out portrait in front of a champagne-gold panel: head and shoulders rise above the panel, the lower
+ * body is cropped by its bottom edge. Figure and panel drift at different speeds while scrolling.
+ */
 function ParallaxPortrait() {
   const frameRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: frameRef,
     offset: ["start end", "end start"],
   });
-  const y = useTransform(scrollYProgress, [0, 1], ["-4%", "3.5%"]);
+  const figureY = useTransform(scrollYProgress, [0, 1], ["4%", "0%"]);
+  const lineY = useTransform(scrollYProgress, [0, 1], [-14, 14]);
 
   return (
-    <div
-      ref={frameRef}
-      className="relative aspect-[481/536] w-full overflow-hidden tablet:w-[85.02%] desktop:w-[78.08%]"
-    >
-      <motion.div className="absolute inset-x-0 top-[-4.5%] h-[109%]" style={{ y }}>
-        <Image
-          src="/images/jacek-wnuk-portrait.webp"
-          alt="Jacek Wnuk, Geschäftsführer der MSH Sachwerte GmbH"
-          fill
-          sizes="(min-width: 1200px) 481px, (min-width: 810px) 37vw, 100vw"
-          className="object-cover object-[50%_5%]"
-        />
+    <div ref={frameRef} className="relative aspect-[520/620] w-full tablet:w-[88%] desktop:w-[86%]">
+      {/* Panel */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-[17%] bottom-0 overflow-hidden bg-[radial-gradient(ellipse_75%_65%_at_50%_30%,#D8C5A6_0%,#B59A73_60%,#9A8059_100%)]"
+      >
+        <motion.div style={{ y: lineY }} className="absolute inset-[22px] border border-white/35 motion-reduce:transform-none!" />
+      </div>
+
+      {/* Figure, cropped by the panel's bottom edge */}
+      <div className="absolute inset-0 overflow-hidden">
+        <motion.div style={{ y: figureY }} className="absolute inset-x-[7%] top-0 motion-reduce:transform-none!">
+          <Image
+            src="/images/jacek-wnuk-cutout.webp"
+            alt="Jacek Wnuk, Geschäftsführer der MSH Sachwerte GmbH"
+            width={941}
+            height={1592}
+            sizes="(min-width: 1200px) 455px, (min-width: 810px) 35vw, 86vw"
+            className="h-auto w-full"
+          />
+        </motion.div>
+      </div>
+
+      {/* Name tag */}
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.6 }}
+        transition={{ duration: 0.6, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
+        className="absolute right-0 bottom-[28px] flex flex-col gap-[4px] bg-cream px-[22px] py-[16px] text-ink shadow-[0_18px_40px_rgba(0,0,0,0.28)] tablet:right-[-28px] desktop:right-[-44px]"
+      >
+        <p className="font-serif text-[24px] leading-[26.4px] font-light tracking-[-0.9px]">Jacek Wnuk</p>
+        <p className="font-sans text-[13px] leading-[17px] opacity-70">Geschäftsführer</p>
       </motion.div>
     </div>
+  );
+}
+
+/** Typeset signature, written from left to right on scroll. Replace with a scan of the real one when available. */
+function Signature() {
+  return (
+    // The trigger sits on the wrapper: a fully clipped element never counts as "in view".
+    <motion.div
+      aria-hidden="true"
+      initial="hidden"
+      whileInView="shown"
+      viewport={{ once: true, amount: 0.5 }}
+      className="flex flex-col gap-[6px]"
+    >
+      <motion.span
+        variants={{
+          hidden: { clipPath: "inset(-20% 100% -20% -5%)" },
+          shown: { clipPath: "inset(-20% -10% -20% -5%)" },
+        }}
+        transition={{ duration: 1.8, delay: 0.3, ease: [0.45, 0, 0.3, 1] }}
+        className="block w-fit px-[10px] font-signature text-[72px] leading-[1.15] whitespace-nowrap text-white motion-reduce:[clip-path:none]! desktop:text-[92px]"
+      >
+        Jacek Wnuk
+      </motion.span>
+      <span className="font-sans text-[14px] leading-[19px] text-white opacity-60">Ihr fester Ansprechpartner</span>
+    </motion.div>
   );
 }
 
@@ -94,6 +146,7 @@ export function AboutSection() {
               </p>
             </div>
             <PillButton href="/ueber-msh" label="Mehr über MSH" variant="dark" className="w-[275px]" />
+            <Signature />
           </div>
         </div>
 

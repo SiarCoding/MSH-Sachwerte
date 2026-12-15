@@ -30,6 +30,7 @@
   --font-serif: var(--font-source-serif), "Source Serif 4", Georgia, serif;
   --font-sans: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-serif);
+  --font-signature: var(--font-mrs-saint-delafield), cursive;
 
   --breakpoint-tablet: 810px;
   --breakpoint-desktop: 1200px;

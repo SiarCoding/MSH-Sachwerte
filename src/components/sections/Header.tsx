@@ -8,10 +8,11 @@ import { RollText } from "@/components/RollText";
 import { cn } from "@/lib/utils";
 
 /**
- * Header — two navs (Framer "Desktop" / "Tablet/Phone" variants).
+ * Header — fixed nav (Framer "Desktop" / "Tablet/Phone" variants).
  *
- *  - Top nav: absolute over the hero, transparent, white content; scrolls away with the page.
- *  - Sticky nav: fixed, rendered only while scrollY > 2 (instant, no animation).
+ *  - Over the hero (`#hero`): transparent with white content; the hero's dark top shade keeps it
+ *    readable against the bright sky.
+ *  - Solid once the hero has scrolled out from under it:
  *      desktop (>=1200): bg #0B1F36, white content
  *      tablet/phone (<1200): bg white, dark logo + dark hamburger
  *  - <1200: hamburger opens a cream panel (serif 28px links + dark "Investment-Check starten" pill).
@@ -39,7 +40,7 @@ function Logo({ tone }: { tone: Tone }) {
     <Link
       href="/"
       aria-label="MSH Sachwerte – Startseite"
-      className={cn("flex h-[25px] shrink-0 items-center justify-self-start whitespace-nowrap", color)}
+      className={cn("flex h-[25px] shrink-0 items-center justify-self-start whitespace-nowrap transition-colors duration-300", color)}
     >
       <MshLogo />
     </Link>
@@ -55,7 +56,7 @@ function DesktopLinks() {
         <motion.div key={l.href} initial="rest" animate="rest" whileHover="hover" className="flex">
           <Link
             href={l.href}
-            className="flex items-center justify-center overflow-hidden rounded-[8px] px-[10px] py-[4px] font-sans text-[16px] min-[1440px]:px-[12px] leading-[17.6px] whitespace-nowrap text-white"
+            className="flex items-center justify-center overflow-hidden rounded-[8px] px-[10px] py-[4px] font-sans text-[16px] leading-[17.6px] whitespace-nowrap text-white min-[1440px]:px-[12px]"
           >
             <RollText>{l.label}</RollText>
           </Link>
@@ -150,31 +151,29 @@ function MobilePanel({ onNavigate }: { onNavigate: () => void }) {
 }
 
 type NavProps = {
-  sticky: boolean;
+  solid: boolean;
   open: boolean;
   onToggle: () => void;
   onClose: () => void;
 };
 
-function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
-  // Desktop content tone is always light (transparent top / #0B1F36 sticky).
-  // Tablet/phone: top nav light, sticky nav (white bg) dark; open panel is white with dark content.
-  const compactTone: Tone = sticky || open ? "dark" : "light";
+function NavBar({ solid, open, onToggle, onClose }: NavProps) {
+  // Solid bar: light content on navy (desktop), dark content on cream (tablet/phone, also open panel).
+  const onCream = solid || open;
 
   return (
     <header
       className={cn(
-        "inset-x-0 top-0 z-[8]",
-        sticky ? "fixed" : "absolute",
+        "fixed inset-x-0 top-0 z-[8] transition-colors duration-300",
         // compact (<1200) background
-        open ? "bg-cream" : sticky ? "bg-cream" : "bg-transparent",
+        open || solid ? "bg-cream" : "bg-transparent",
         // desktop background
-        sticky ? "desktop:bg-ink" : "desktop:bg-transparent",
+        solid ? "desktop:bg-ink" : "desktop:bg-transparent",
       )}
     >
       {/* Desktop (>=1200) */}
       <div className="hidden h-[68px] px-[40px] desktop:flex desktop:items-center desktop:justify-center">
-        <div className="hairline relative mx-auto grid h-full w-full max-w-[1340px] grid-cols-[1fr_auto_1fr] items-center gap-[16px] py-[18px] [--hairline-w:0_0_1px_0]">
+        <div className="hairline relative grid h-full w-full grid-cols-[1fr_auto_1fr] items-center gap-[16px] py-[18px] [--hairline-w:0_0_1px_0]">
           <Logo tone="light" />
           <DesktopLinks />
           <CtaPill />
@@ -185,8 +184,8 @@ function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
       <div className="px-[15px] tablet:px-[40px] desktop:hidden">
         <div className="flex flex-col py-[12px] tablet:py-[18px]">
           <div className="flex h-[26px] items-center justify-between">
-            <Logo tone={compactTone} />
-            <Burger tone={compactTone} open={open} onClick={onToggle} />
+            <Logo tone={onCream ? "dark" : "light"} />
+            <Burger tone={onCream ? "dark" : "light"} open={open} onClick={onToggle} />
           </div>
           <AnimatePresence initial={false}>{open && <MobilePanel onNavigate={onClose} />}</AnimatePresence>
         </div>
@@ -195,24 +194,37 @@ function NavBar({ sticky, open, onToggle, onClose }: NavProps) {
   );
 }
 
+/** Header height; the bar turns solid when the hero's bottom edge reaches it. */
+const HEADER_HEIGHT = 68;
+
 export function Header() {
-  const [scrolled, setScrolled] = useState(false);
+  const [solid, setSolid] = useState(false);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 2);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const hero = document.getElementById("hero");
+    const update = () => {
+      if (!hero) {
+        setSolid(window.scrollY > 2);
+        return;
+      }
+      setSolid(hero.getBoundingClientRect().bottom <= HEADER_HEIGHT);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
   }, []);
 
-  const toggle = () => setOpen((v) => !v);
-  const close = () => setOpen(false);
-
   return (
-    <>
-      <NavBar sticky={false} open={open && !scrolled} onToggle={toggle} onClose={close} />
-      {scrolled && <NavBar sticky open={open} onToggle={toggle} onClose={close} />}
-    </>
+    <NavBar
+      solid={solid}
+      open={open}
+      onToggle={() => setOpen((v) => !v)}
+      onClose={() => setOpen(false)}
+    />
   );
 }

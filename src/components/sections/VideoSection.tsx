@@ -18,7 +18,7 @@ const roles = [
 /**
  * Video showcase + Partnernetzwerk (6 role cells, 2 cols x 3 rows, 84px cells, replacing the logo grid).
  * desktop: section pad 40/40/80, inner 1340 (pad 20/20/10, gap 120, hairline top/left/right),
- *   video 1300x620, content row (pad 0 24 0 32, gap 80): text + 2x3 role grid (84px cells, gap 24).
+ *   video 16:9 (1300x731), content row (pad 0 24 0 32, gap 80): text + 2x3 role grid (84px cells, gap 24).
  * tablet: inner full width, content stacks (gap 60), role grid 2 cols gap 0, h4 32px.
  * phone: section pad 40/0, inner pad 18 gap 90, video 360 tall, h4 26px, role grid 2 cols gap 16/24.
  */
@@ -46,12 +46,12 @@ export function VideoSection() {
         )}
       >
         {/* Video */}
-        <div className="relative h-[360px] w-full overflow-hidden tablet:h-[620px]">
+        <div className="relative h-[360px] w-full overflow-hidden tablet:aspect-video tablet:h-auto">
           <video
             ref={videoRef}
             className="absolute inset-0 size-full object-cover"
-            src="/videos/showcase.mp4"
-            poster="/images/video-poster.webp"
+            src="/videos/jacek-denkmal.mp4"
+            poster="/images/jacek-denkmal-poster.webp"
             autoPlay
             muted
             loop
